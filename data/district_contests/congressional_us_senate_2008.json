@@ -1,1 +1,113 @@
-{"year":2008,"scope":"congressional","contest_type":"us_senate","meta":{"source":"openelections_precinct_vtd_crosswalk","crosswalk_dir":"crosswalks_2020_2022","method":"OpenElections precinct rows matched to 2020 VTD GEOIDs, then allocated to target districts with local VTD-to-district weights. Existing DRA VTD outputs are preserved.","match_coverage_pct":75.26958732467818,"allocated_coverage_pct":100,"fallback_votes":0},"general":{"results":{"1":{"dem_votes":197155.5258763793,"rep_votes":61486.77463753018,"other_votes":10656.811060628734,"total_votes":269299.1115745382,"dem_candidate":"Mark Udall","rep_candidate":"Bob Schaffer","margin":-135668.75123884913,"margin_pct":-50.378462240599674,"winner":"DEM","color":"D"},"2":{"dem_votes":216609.60166418005,"rep_votes":113612.22260441276,"other_votes":13594.974970147985,"total_votes":343816.7992387408,"dem_candidate":"Mark Udall","rep_candidate":"Bob Schaffer","margin":-102997.37905976729,"margin_pct":-29.95705250232627,"winner":"DEM","color":"D"},"3":{"dem_votes":157763.98416737097,"rep_votes":147112.33903726516,"other_votes":15352.987405173364,"total_votes":320229.3106098095,"dem_candidate":"Mark Udall","rep_candidate":"Bob Schaffer","margin":-10651.645130105811,"margin_pct":-3.3262555229007584,"winner":"DEM","color":"D"},"4":{"dem_votes":135857.55716305444,"rep_votes":193082.5421333548,"other_votes":15729.806042050324,"total_votes":344669.90533845953,"dem_candidate":"Mark Udall","rep_candidate":"Bob Schaffer","margin":57224.98497030034,"margin_pct":16.602837695999728,"winner":"REP","color":"R"},"5":{"dem_votes":81508.13384753962,"rep_votes":120236.60341303564,"other_votes":10761.68902578051,"total_votes":212506.42628635577,"dem_candidate":"Mark Udall","rep_candidate":"Bob Schaffer","margin":38728.46956549602,"margin_pct":18.22461101167303,"winner":"REP","color":"R"},"6":{"dem_votes":248427.66089121142,"rep_votes":196352.56354463604,"other_votes":22310.365389516144,"total_votes":467090.58982536366,"dem_candidate":"Mark Udall","rep_candidate":"Bob Schaffer","margin":-52075.09734657538,"margin_pct":-11.148821766254223,"winner":"DEM","color":"D"},"7":{"dem_votes":70468.4712411685,"rep_votes":66558.07586815073,"other_votes":7620.105558814031,"total_votes":144646.6526681333,"dem_candidate":"Mark Udall","rep_candidate":"Bob Schaffer","margin":-3910.3953730177745,"margin_pct":-2.703412281506092,"winner":"DEM","color":"D"},"8":{"dem_votes":123258.06514909564,"rep_votes":92342.87876161473,"other_votes":13852.260547888953,"total_votes":229453.20445859933,"dem_candidate":"Mark Udall","rep_candidate":"Bob Schaffer","margin":-30915.186387480906,"margin_pct":-13.473416708398592,"winner":"DEM","color":"D"}}}}
+{
+  "year": 2008,
+  "scope": "congressional",
+  "contest_type": "us_senate",
+  "meta": {
+    "source": "openelections_precinct_vtd_crosswalk",
+    "crosswalk_dir": "crosswalks_2020_2022",
+    "method": "OpenElections precinct rows matched to 2020 VTD GEOIDs, then allocated to target districts with local VTD-to-district weights. Existing DRA VTD outputs are preserved.",
+    "match_coverage_pct": 75.26958732467818,
+    "allocated_coverage_pct": 100,
+    "fallback_votes": 0
+  },
+  "general": {
+    "results": {
+      "1": {
+        "dem_votes": 197155.5258763793,
+        "rep_votes": 61486.77463753018,
+        "other_votes": 10656.811060628734,
+        "total_votes": 269299.1115745382,
+        "dem_candidate": "Mark Udall",
+        "rep_candidate": "Bob Schaffer",
+        "margin": -135668.75123884913,
+        "margin_pct": -50.378462240599674,
+        "winner": "DEM",
+        "color": "D"
+      },
+      "2": {
+        "dem_votes": 216609.60166418005,
+        "rep_votes": 113612.22260441276,
+        "other_votes": 13594.974970147985,
+        "total_votes": 343816.7992387408,
+        "dem_candidate": "Mark Udall",
+        "rep_candidate": "Bob Schaffer",
+        "margin": -102997.37905976729,
+        "margin_pct": -29.95705250232627,
+        "winner": "DEM",
+        "color": "D"
+      },
+      "3": {
+        "dem_votes": 157763.98416737097,
+        "rep_votes": 147112.33903726516,
+        "other_votes": 15352.987405173364,
+        "total_votes": 320229.3106098095,
+        "dem_candidate": "Mark Udall",
+        "rep_candidate": "Bob Schaffer",
+        "margin": -10651.645130105811,
+        "margin_pct": -3.3262555229007584,
+        "winner": "DEM",
+        "color": "D"
+      },
+      "4": {
+        "dem_votes": 135857.55716305444,
+        "rep_votes": 193082.5421333548,
+        "other_votes": 15729.806042050324,
+        "total_votes": 344669.90533845953,
+        "dem_candidate": "Mark Udall",
+        "rep_candidate": "Bob Schaffer",
+        "margin": 57224.98497030034,
+        "margin_pct": 16.602837695999728,
+        "winner": "REP",
+        "color": "R"
+      },
+      "5": {
+        "dem_votes": 81508.13384753962,
+        "rep_votes": 120236.60341303564,
+        "other_votes": 10761.68902578051,
+        "total_votes": 212506.42628635577,
+        "dem_candidate": "Mark Udall",
+        "rep_candidate": "Bob Schaffer",
+        "margin": 38728.46956549602,
+        "margin_pct": 18.22461101167303,
+        "winner": "REP",
+        "color": "R"
+      },
+      "6": {
+        "dem_votes": 248427.66089121142,
+        "rep_votes": 196352.56354463604,
+        "other_votes": 22310.365389516144,
+        "total_votes": 467090.58982536366,
+        "dem_candidate": "Mark Udall",
+        "rep_candidate": "Bob Schaffer",
+        "margin": -52075.09734657538,
+        "margin_pct": -11.148821766254223,
+        "winner": "DEM",
+        "color": "D"
+      },
+      "7": {
+        "dem_votes": 70468.4712411685,
+        "rep_votes": 66558.07586815073,
+        "other_votes": 7620.105558814031,
+        "total_votes": 144646.6526681333,
+        "dem_candidate": "Mark Udall",
+        "rep_candidate": "Bob Schaffer",
+        "margin": -3910.3953730177745,
+        "margin_pct": -2.703412281506092,
+        "winner": "DEM",
+        "color": "D"
+      },
+      "8": {
+        "dem_votes": 123258.06514909564,
+        "rep_votes": 92342.87876161473,
+        "other_votes": 13852.260547888953,
+        "total_votes": 229453.20445859933,
+        "dem_candidate": "Mark Udall",
+        "rep_candidate": "Bob Schaffer",
+        "margin": -30915.186387480906,
+        "margin_pct": -13.473416708398592,
+        "winner": "DEM",
+        "color": "D"
+      }
+    }
+  }
+}
