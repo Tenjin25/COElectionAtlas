@@ -170,7 +170,16 @@ def update_manifest(generated_entries: list[dict[str, object]]) -> None:
 def main() -> None:
     parser = argparse.ArgumentParser()
     parser.add_argument("input", nargs="?", type=Path, default=DEFAULT_INPUT)
+    parser.add_argument("--allow-overwrite-certified", action="store_true",
+                        help="Explicitly replace the certified county slices with the older election-night snapshot")
     args = parser.parse_args()
+
+    existing_manifest = json.loads(MANIFEST_PATH.read_text(encoding="utf-8"))
+    if not args.allow_overwrite_certified and any(
+        entry.get("year") == YEAR and entry.get("status") == "certified"
+        for entry in existing_manifest.get("files", [])
+    ):
+        raise SystemExit("Certified 2026 county slices exist; use --allow-overwrite-certified to replace them")
 
     lines = read_detail_text(args.input)
     generated_entries: list[dict[str, object]] = []

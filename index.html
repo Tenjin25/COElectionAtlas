@@ -867,13 +867,13 @@ body.focus-active.hover-preview-active .vote-counter {
 }
 
 #hover-tooltip[data-context="votehub-results"] .vhr-row.other .vhr-dot {
-  background: #6b7280;
+  background: #7c3aed;
 }
 
 #hover-tooltip[data-context="votehub-results"] .vhr-name {
-  overflow: hidden;
-  text-overflow: ellipsis;
-  white-space: nowrap;
+  min-width: 0;
+  white-space: normal;
+  overflow-wrap: anywhere;
   font-weight: 800;
 }
 
@@ -915,6 +915,10 @@ body.focus-active.hover-preview-active .vote-counter {
 
 #hover-tooltip[data-context="votehub-results"] .vhr-flip.dem {
   color: #93c5fd;
+}
+
+#hover-tooltip[data-context="votehub-results"] .vhr-flip.other {
+  color: #c4b5fd;
 }
 
 #hover-tooltip[data-context="votehub-results"] .vhr-flip.tie {
@@ -3107,6 +3111,12 @@ body.focus-active #hover-tooltip[data-context="preview"] {
     color: #fee2e2;
   }
 
+  .meta-chip.flip.other {
+    border-color: rgba(124, 58, 237, 0.75);
+    background: rgba(124, 58, 237, 0.2);
+    color: #ede9fe;
+  }
+
 	  .meta-chip.flip {
 	    border-width: 2px;
 	    box-shadow: 0 10px 22px rgba(15, 23, 42, 0.18);
@@ -4677,6 +4687,11 @@ body.focus-active #hover-tooltip[data-context="preview"] {
     background: rgba(219, 234, 254, 0.82);
   }
 
+  .focus-trend-summary-badge.other {
+    color: #6d28d9;
+    background: rgba(237, 233, 254, 0.9);
+  }
+
   .focus-trend-summary-badge.tie {
     color: #475569;
     background: rgba(226, 232, 240, 0.86);
@@ -5624,6 +5639,10 @@ body.focus-active #hover-tooltip[data-context="preview"] {
     background: linear-gradient(180deg, rgba(239, 246, 255, 0.98) 0%, rgba(248, 250, 252, 0.94) 100%);
   }
 
+  .focus-trend-entry-card[data-party="other"] {
+    background: linear-gradient(180deg, rgba(245, 243, 255, 0.98) 0%, rgba(248, 250, 252, 0.94) 100%);
+  }
+
   .focus-trend-entry-head {
     display: flex;
     align-items: flex-start;
@@ -5664,6 +5683,13 @@ body.focus-active #hover-tooltip[data-context="preview"] {
     background: rgba(254, 226, 226, 0.82);
   }
 
+  .focus-trend-entry-badge.other {
+    color: #6d28d9;
+    background: rgba(237, 233, 254, 0.9);
+    white-space: normal;
+    overflow-wrap: anywhere;
+  }
+
   .focus-trend-entry-call {
     font-size: 13px;
     font-weight: 900;
@@ -5678,6 +5704,10 @@ body.focus-active #hover-tooltip[data-context="preview"] {
 
   .focus-trend-entry-call.rep {
     color: #b91c1c;
+  }
+
+  .focus-trend-entry-call.other {
+    color: #6d28d9;
   }
 
   .focus-trend-entry-call.tie {
@@ -10472,7 +10502,7 @@ document.addEventListener('DOMContentLoaded', function() {
 
     // Cache destroyer token for static data requests.
     // Bump this value when you want browsers/CDNs to fetch fresh files immediately.
-    const DATA_CACHE_BUSTER = '2027-01-01-2026-district-races-tancredo-v2';
+    const DATA_CACHE_BUSTER = '2027-01-02-certified-counties-tancredo-flips-v3';
     const APP_BUILD_ID = '2026-10-06-mobile-contest-ready-v4';
 
     function withCacheBuster(path) {
@@ -14034,6 +14064,9 @@ document.addEventListener('DOMContentLoaded', function() {
     function getTrendWinnerMeta(item, contestMeta = null) {
       const repVotes = Number(item?.rep_votes || 0);
       const demVotes = Number(item?.dem_votes || 0);
+      if (winnerFromVotes(demVotes, repVotes, item?.other_candidate_votes, item?.winner) === 'O') {
+        return { partyClass: 'other', label: `${shortCandidateLabel(item?.other_candidate || 'Tom Tancredo', 'Other')} (ACN)` };
+      }
       if (repVotes > demVotes) {
         const repShort = getCandidateLastName(item, 'Republican', contestMeta);
         return {
@@ -14664,9 +14697,16 @@ document.addEventListener('DOMContentLoaded', function() {
           year: Number(item?.year),
           office: contestTypeHint ? formatContestName(contestTypeHint, Number(item?.year)) : ''
         });
-        const leadLabel = leadMarginLabelFn(repVotes, demVotes, totalVotes);
+        const otherCandidateVotes = Number(item?.other_candidate_votes || 0);
+        const actualWinner = winnerFromVotes(demVotes, repVotes, otherCandidateVotes, item?.winner);
+        const prevWinner = prev
+          ? winnerFromVotes(prev.dem_votes, prev.rep_votes, prev.other_candidate_votes, prev.winner)
+          : 'T';
+        const leadLabel = actualWinner === 'O'
+          ? `${shortCandidateLabel(item?.other_candidate || 'Tom Tancredo', 'Other')} +${formatMarginPctForDisplay((otherCandidateVotes - Math.max(demVotes, repVotes)) / totalVotes * 100)}%`
+          : leadMarginLabelFn(repVotes, demVotes, totalVotes);
         const shiftMeta = describeTrendShift(signedPct, prevSignedPct, prev ? prev.year : '');
-        const flip = prev ? flipInfo(prevSignedPct, signedPct) : { flipped: false, from: 'T', to: 'T' };
+        const flip = prev ? flipInfo(prevSignedPct, signedPct, prevWinner, actualWinner) : { flipped: false, from: 'T', to: 'T' };
         return {
           item,
           prev,
@@ -14731,7 +14771,7 @@ document.addEventListener('DOMContentLoaded', function() {
       }
       if (summaryEntry.flip && summaryEntry.flip.flipped) {
         summaryBadges.push(
-          `<span class="focus-trend-summary-badge ${summaryEntry.flip.to === 'R' ? 'rep' : 'dem'}">${escapeHtml(`Flip ${summaryEntry.flip.from}->${summaryEntry.flip.to}`)}</span>`
+          `<span class="focus-trend-summary-badge ${summaryEntry.flip.to === 'R' ? 'rep' : (summaryEntry.flip.to === 'O' ? 'other' : 'dem')}">${escapeHtml(`Flip ${summaryEntry.flip.from}->${summaryEntry.flip.to}`)}</span>`
         );
       }
       if (fallbackBadge) {
@@ -14802,7 +14842,7 @@ document.addEventListener('DOMContentLoaded', function() {
         .map(entry => {
           const winnerLabel = entry.winnerMeta.partyClass === 'rep'
             ? 'Republican'
-            : (entry.winnerMeta.partyClass === 'dem' ? 'Democratic' : 'Tie');
+            : (entry.winnerMeta.partyClass === 'dem' ? 'Democratic' : (entry.winnerMeta.partyClass === 'other' ? 'American Constitution' : 'Tie'));
           const totalVotesLabel = `${formatCompactVoteTotal(entry.totalVotes)} votes`;
           const flipChip = entry.flip && entry.flip.flipped
             ? `<span class="focus-trend-chip flip">${escapeHtml(`Flip ${entry.flip.from}->${entry.flip.to}`)}</span>`
@@ -14894,13 +14934,14 @@ document.addEventListener('DOMContentLoaded', function() {
         if (!bundle) continue;
         const year = Number(bundle.year);
         const rows = bundle.rows || [];
-        let dem = 0, rep = 0, oth = 0, tot = 0;
+        let dem = 0, rep = 0, oth = 0, tot = 0, otherCandidateVotes = 0;
         let demCand = '', repCand = '';
         rows.forEach(r => {
           dem += Number(r[`${contestType}_dem`]) || 0;
           rep += Number(r[`${contestType}_rep`]) || 0;
           oth += Number(r[`${contestType}_other`]) || 0;
           tot += Number(r[`${contestType}_total`]) || 0;
+          otherCandidateVotes += Number(r[`${contestType}_other_candidate_votes`]) || 0;
           if (!demCand) demCand = r[`${contestType}_dem_candidate`] || '';
           if (!repCand) repCand = r[`${contestType}_rep_candidate`] || '';
         });
@@ -14914,7 +14955,9 @@ document.addEventListener('DOMContentLoaded', function() {
           total_votes: tot,
           dem_candidate: demCand,
           rep_candidate: repCand,
-          winner: margin > 0 ? 'REP' : (margin < 0 ? 'DEM' : 'TIE'),
+          other_candidate: otherCandidateVotes ? 'Tom Tancredo' : '',
+          other_candidate_votes: otherCandidateVotes,
+          winner: winnerFromVotes(dem, rep, otherCandidateVotes),
           margin_pct: signedMarginPctFromVotes(dem, rep, tot)
         });
       }
@@ -21199,9 +21242,25 @@ document.addEventListener('DOMContentLoaded', function() {
       return 'T';
     }
 
-    function flipInfo(prevSignedPct, curSignedPct) {
-      const from = winnerFromSignedMarginPct(prevSignedPct);
-      const to = winnerFromSignedMarginPct(curSignedPct);
+    function winnerFromVotes(demVotes, repVotes, otherCandidateVotes = 0, declaredWinner = '') {
+      const dem = Number(demVotes) || 0;
+      const rep = Number(repVotes) || 0;
+      const other = Number(otherCandidateVotes) || 0;
+      if (other > Math.max(dem, rep) || String(declaredWinner).toUpperCase() === 'OTHER') return 'O';
+      return rep > dem ? 'R' : (dem > rep ? 'D' : 'T');
+    }
+
+    function flipInfo(prevSignedPct, curSignedPct, prevWinner = '', curWinner = '') {
+      const normalizeWinner = (value, signed) => {
+        const winner = String(value || '').toUpperCase();
+        if (winner === 'O' || winner === 'OTHER') return 'O';
+        if (winner === 'R' || winner === 'REP') return 'R';
+        if (winner === 'D' || winner === 'DEM') return 'D';
+        if (winner === 'T' || winner === 'TIE') return 'T';
+        return winnerFromSignedMarginPct(signed);
+      };
+      const from = normalizeWinner(prevWinner, prevSignedPct);
+      const to = normalizeWinner(curWinner, curSignedPct);
       const flipped = (from !== 'T' && to !== 'T' && from !== to);
       return { flipped, from, to };
     }
@@ -21478,8 +21537,9 @@ document.addEventListener('DOMContentLoaded', function() {
       return `
         ${buildColorblindLegendNote()}
         <div class="legend-tier-list" role="list">
-          <div class="legend-tier-row" role="listitem"><span class="legend-color" style="background: ${colorForFlipMode('D')};"></span><span class="legend-tier-label dem">Flip to Democratic</span><span class="legend-tier-range">R → D</span></div>
-          <div class="legend-tier-row" role="listitem"><span class="legend-color" style="background: ${colorForFlipMode('R')};"></span><span class="legend-tier-label rep">Flip to Republican</span><span class="legend-tier-range">D → R</span></div>
+          <div class="legend-tier-row" role="listitem"><span class="legend-color" style="background: ${colorForFlipMode('D')};"></span><span class="legend-tier-label dem">Flip to Democratic</span><span class="legend-tier-range">R/O → D</span></div>
+          <div class="legend-tier-row" role="listitem"><span class="legend-color" style="background: ${colorForFlipMode('R')};"></span><span class="legend-tier-label rep">Flip to Republican</span><span class="legend-tier-range">D/O → R</span></div>
+          <div class="legend-tier-row" role="listitem"><span class="legend-color" style="background: ${colorForFlipMode('O')};"></span><span class="legend-tier-label">Flip to Other</span><span class="legend-tier-range">D/R → O</span></div>
           <div class="legend-tier-row" role="listitem"><span class="legend-color" style="background: ${colorForFlipMode('T')}; border: 1px solid rgba(15,23,42,0.18);"></span><span class="legend-tier-label tie">No flip or no prior</span><span class="legend-tier-range">Unchanged / missing</span></div>
         </div>
       `;
@@ -22130,21 +22190,21 @@ document.addEventListener('DOMContentLoaded', function() {
       }
     }
 
-    function flipChipHTML(prevSignedPct, curSignedPct) {
-      const f = flipInfo(prevSignedPct, curSignedPct);
+    function flipChipHTML(prevSignedPct, curSignedPct, prevWinner = '', curWinner = '') {
+      const f = flipInfo(prevSignedPct, curSignedPct, prevWinner, curWinner);
       if (!f.flipped) return '';
-      const labelFrom = f.from === 'R' ? 'R' : 'D';
-      const labelTo = f.to === 'R' ? 'R' : 'D';
-      const cls = f.to === 'R' ? 'rep' : 'dem';
+      const labelFrom = f.from;
+      const labelTo = f.to;
+      const cls = f.to === 'R' ? 'rep' : (f.to === 'O' ? 'other' : 'dem');
       return `<span class="meta-chip flip ${cls}"><span class="dot"></span>Flip ${labelFrom}\u2192${labelTo}</span>`;
     }
 
-    function flipLineHTML(prevSignedPct, curSignedPct, fromYear = null, toYear = null) {
-      const f = flipInfo(prevSignedPct, curSignedPct);
+    function flipLineHTML(prevSignedPct, curSignedPct, fromYear = null, toYear = null, prevWinner = '', curWinner = '') {
+      const f = flipInfo(prevSignedPct, curSignedPct, prevWinner, curWinner);
       if (!f.flipped) return '';
-      const labelFrom = f.from === 'R' ? 'R' : 'D';
-      const labelTo = f.to === 'R' ? 'R' : 'D';
-      const cls = f.to === 'R' ? 'rep' : 'dem';
+      const labelFrom = f.from;
+      const labelTo = f.to;
+      const cls = f.to === 'R' ? 'rep' : (f.to === 'O' ? 'other' : 'dem');
       const fy = Number(fromYear);
       const ty = Number(toYear);
       const hasYears = Number.isFinite(fy) && Number.isFinite(ty);
@@ -22253,6 +22313,8 @@ document.addEventListener('DOMContentLoaded', function() {
           dem_candidate: demCand,
           rep_candidate: repCand,
           winner: r.winner || '',
+          other_candidate: r.other_candidate || '',
+          other_candidate_votes: Number(r.other_candidate_votes) || 0,
           margin_pct: Number(r.margin_pct) || 0,
           coverage_pct: payload?.meta?.match_coverage_pct
         });
@@ -22305,7 +22367,16 @@ document.addEventListener('DOMContentLoaded', function() {
         if (!totals || !(Number(totals.total || 0) > 0)) return null;
         let candidates = null;
         try { candidates = await getContestCandidates(contestType, year); } catch (_) { candidates = null; }
-        return { year, totals, candidates };
+        let otherCandidateVotes = 0;
+        if (contestType === 'governor' && year === 2010) {
+          const rows = await loadContestSlice(contestType, year);
+          for (const row of rows || []) {
+            if (normalizeCountyToken(row.county) === target) {
+              otherCandidateVotes += Number(row[`${contestType}_other_candidate_votes`] || 0);
+            }
+          }
+        }
+        return { year, totals, candidates, otherCandidateVotes };
       });
       for (const bundle of loaded) {
         if (!bundle) continue;
@@ -22327,7 +22398,9 @@ document.addEventListener('DOMContentLoaded', function() {
           total_votes: tot,
           dem_candidate: demCand,
           rep_candidate: repCand,
-          winner: signed > 0 ? 'REP' : (signed < 0 ? 'DEM' : 'TIE'),
+          other_candidate: bundle.otherCandidateVotes ? 'Tom Tancredo' : '',
+          other_candidate_votes: bundle.otherCandidateVotes || 0,
+          winner: winnerFromVotes(dem, rep, bundle.otherCandidateVotes),
           margin_pct: signed
         });
       }
@@ -26164,9 +26237,11 @@ document.addEventListener('DOMContentLoaded', function() {
 
       const chips = [];
       let prevSignedForFlip = null;
+      let prevWinnerForFlip = 'T';
       if (vizPrevCache?.prevYear && vizPrevCache?.prevCountyTotals) {
         const prev = vizPrevCache.prevCountyTotals[norm] || null;
         prevSignedForFlip = prev ? signedMarginPctFromVotes(prev.dem, prev.rep, prev.total) : 0;
+        if (prev) prevWinnerForFlip = winnerFromVotes(prev.dem, prev.rep, prev.otherCandidateVotes);
       }
 
       const signedDisplayMarginPct = signedCountyMarginPctDisplayValue(demVotes, repVotes, totalVotes);
@@ -26190,7 +26265,7 @@ document.addEventListener('DOMContentLoaded', function() {
       chips.push(tierChipHTML(tierMeta));
 
       if (prevSignedForFlip !== null) {
-        const flipChip = flipChipHTML(prevSignedForFlip, signedMarginPct);
+        const flipChip = flipChipHTML(prevSignedForFlip, signedMarginPct, prevWinnerForFlip, winner);
         if (flipChip) chips.push(flipChip);
       }
 
@@ -26205,7 +26280,7 @@ document.addEventListener('DOMContentLoaded', function() {
 
       const marginCall = winnerMarginCall(repVotes, demVotes, totalVotes, repCandidate, demCandidate, signedMarginPct, { precision: 'county' });
       const flipLine = (prevSignedForFlip !== null)
-        ? flipLineHTML(prevSignedForFlip, signedMarginPct, vizPrevCache?.prevYear || null, Number(year))
+        ? flipLineHTML(prevSignedForFlip, signedMarginPct, vizPrevCache?.prevYear || null, Number(year), prevWinnerForFlip, winner)
         : '';
       const shiftDelta = Number.isFinite(shiftDeltaForTooltip)
         ? shiftDeltaForTooltip
@@ -26280,6 +26355,8 @@ document.addEventListener('DOMContentLoaded', function() {
         winnerMarginVotes: otherWins ? otherLeadVotes : undefined,
         prevSignedMarginPct: prevSignedForFlip,
         currentSignedMarginPct: signedMarginPct,
+        prevWinner: prevWinnerForFlip,
+        currentWinner: winner,
         flipYearLabel: vizPrevCache?.prevYear || null,
         districtType: 'County',
         showWinnerLine: !(currentVizMode === 'demographics' && demoLine),
@@ -26435,6 +26512,11 @@ document.addEventListener('DOMContentLoaded', function() {
       if (prevPrecinctMargins?.has(precinctNorm)) {
         const prevMargin = Number(prevPrecinctMargins.get(precinctNorm));
         if (Number.isFinite(prevMargin)) prevSignedForFlip = prevMargin;
+      }
+      // The older precinct slice has no individual Tancredo vote field.
+      // Do not label a 2006→2010 or 2010→2014 precinct comparison as a two-party flip.
+      if (contestType === 'governor' && (Number(year) === 2010 || Number(vizPrevCache?.prevYear) === 2010)) {
+        prevSignedForFlip = null;
       }
       const winnerName = curSigned > 0
         ? shortCandidateLabel(repCandidate, 'Republican')
@@ -26746,6 +26828,7 @@ document.addEventListener('DOMContentLoaded', function() {
       const signedMarginPct = ('margin_pct' in row) ? Number(row.margin_pct || 0) : signedMarginPctFromVotes(demVotes, repVotes, totalVotes);
       let prevSignedForFlip = null;
       let prevYearForFlip = null;
+      let prevWinnerForFlip = 'T';
       try {
         const prevCached = await ensurePrevDistrictCache(scope, contestType, Number(year));
         prevYearForFlip = prevCached?.prevYear || null;
@@ -26755,6 +26838,7 @@ document.addEventListener('DOMContentLoaded', function() {
           if (prevRow) {
             const prevSignedRaw = Number(prevRow.margin_pct);
             if (Number.isFinite(prevSignedRaw)) prevSignedForFlip = prevSignedRaw;
+            prevWinnerForFlip = winnerFromVotes(prevRow.dem_votes, prevRow.rep_votes, prevRow.other_candidate_votes, prevRow.winner);
           }
         }
       } catch (_) {}
@@ -26800,6 +26884,8 @@ document.addEventListener('DOMContentLoaded', function() {
         winnerMarginVotes: otherWins ? otherLeadVotes : undefined,
         prevSignedMarginPct: prevSignedForFlip,
         currentSignedMarginPct: signedMarginPct,
+        prevWinner: prevWinnerForFlip,
+        currentWinner: otherWins ? 'O' : winnerFromSignedMarginPct(signedMarginPct),
         flipYearLabel: prevYearForFlip,
         districtType: subtitleByScope,
         showWinnerLine: !(currentVizMode === 'demographics' && _demoHTML),
@@ -28247,15 +28333,13 @@ document.addEventListener('DOMContentLoaded', function() {
           const absStep = sorted.slice(1).map((s, idx) => Math.abs(Number(s.margin_pct) - Number(sorted[idx].margin_pct))).filter(n => Number.isFinite(n));
           const avgStep = absStep.length ? (absStep.reduce((a, b) => a + b, 0) / absStep.length) : 0;
           const flips = (() => {
-            let lastSign = 0;
+            let lastWinner = 'T';
             let count = 0;
             for (const s of sorted) {
-              const m = Number(s?.margin_pct);
-              if (!Number.isFinite(m)) continue;
-              if (Math.abs(m) < 0.5) continue;
-              const sign = m > 0 ? 1 : -1;
-              if (lastSign && sign !== lastSign) count += 1;
-              lastSign = sign;
+              const winner = winnerFromVotes(s?.dem_votes, s?.rep_votes, s?.other_candidate_votes, s?.winner);
+              if (winner === 'T') continue;
+              if (lastWinner !== 'T' && winner !== lastWinner) count += 1;
+              lastWinner = winner;
             }
             return count;
           })();
@@ -28683,6 +28767,8 @@ document.addEventListener('DOMContentLoaded', function() {
       winnerMarginVotes,
       prevSignedMarginPct,
       currentSignedMarginPct,
+      prevWinner,
+      currentWinner,
       flipYearLabel,
       districtType,
       showWinnerLine,
@@ -28748,13 +28834,13 @@ document.addEventListener('DOMContentLoaded', function() {
       const prevSigned = Number(prevSignedMarginPct);
       const curSigned = Number(currentSignedMarginPct);
       const flipMeta = (Number.isFinite(prevSigned) && Number.isFinite(curSigned))
-        ? flipInfo(prevSigned, curSigned)
+        ? flipInfo(prevSigned, curSigned, prevWinner, currentWinner)
         : null;
       const flipToneClass = (flipMeta && flipMeta.flipped)
-        ? (flipMeta.to === 'R' ? 'rep' : (flipMeta.to === 'D' ? 'dem' : 'tie'))
+        ? (flipMeta.to === 'R' ? 'rep' : (flipMeta.to === 'O' ? 'other' : 'dem'))
         : 'tie';
       const flipLabel = (flipMeta && flipMeta.flipped)
-        ? `Flipped ${flipMeta.from === 'R' ? 'R→D' : 'D→R'}${flipYearLabel ? ` since ${String(flipYearLabel)}` : ''}`
+        ? `Flipped ${flipMeta.from}→${flipMeta.to}${flipYearLabel ? ` since ${String(flipYearLabel)}` : ''}`
         : '';
       const flipLine = flipLabel ? `<div class="vhr-flip ${flipToneClass}">${escapeHtml(flipLabel)}</div>` : '';
       const shiftTone = String(shiftToneClass || '').toLowerCase();
@@ -32082,6 +32168,7 @@ document.addEventListener('DOMContentLoaded', function() {
     function colorForFlipMode(toWinner) {
       if (toWinner === 'R') return isColorblindModeActive() ? '#d65300' : '#dc2626';
       if (toWinner === 'D') return isColorblindModeActive() ? '#0072b2' : '#2563eb';
+      if (toWinner === 'O') return '#7c3aed';
       return '#e2e8f0';
     }
 
@@ -32396,10 +32483,12 @@ document.addEventListener('DOMContentLoaded', function() {
         const dem = Number(r[`${contestType}_dem`] || 0);
         const rep = Number(r[`${contestType}_rep`] || 0);
         const total = Number(r[`${contestType}_total`] || 0);
-        if (!prevCountyTotals[countyNorm]) prevCountyTotals[countyNorm] = { dem: 0, rep: 0, total: 0 };
+        const otherCandidateVotes = Number(r[`${contestType}_other_candidate_votes`] || 0);
+        if (!prevCountyTotals[countyNorm]) prevCountyTotals[countyNorm] = { dem: 0, rep: 0, total: 0, otherCandidateVotes: 0 };
         prevCountyTotals[countyNorm].dem += dem;
         prevCountyTotals[countyNorm].rep += rep;
         prevCountyTotals[countyNorm].total += total;
+        prevCountyTotals[countyNorm].otherCandidateVotes += otherCandidateVotes;
 
         if (includePrecinctMargins) {
           const mPct = Number(r[`${contestType}_margin_pct`] || 0);
@@ -33289,7 +33378,8 @@ document.addEventListener('DOMContentLoaded', function() {
           if (mode === 'flips') {
             const prev = vizPrevCache?.prevCountyTotals?.[countyName] || null;
             const prevSigned = prev ? signedMarginPctFromVotes(prev.dem, prev.rep, prev.total) : 0;
-            const f = flipInfo(prevSigned, signedMarginPct);
+            const prevWinner = prev ? winnerFromVotes(prev.dem, prev.rep, prev.otherCandidateVotes) : 'T';
+            const f = flipInfo(prevSigned, signedMarginPct, prevWinner, winner);
             color = f.flipped ? colorForFlipMode(f.to) : colorForFlipMode('T');
           } else if (mode === 'winners') {
             color = colorForWinnerMode(winner);
@@ -33362,7 +33452,11 @@ document.addEventListener('DOMContentLoaded', function() {
           const curSigned = signedMarginPctFromVotes(demVotes, repVotes, totalVotes);
           const prev = vizPrevCache.prevCountyTotals?.[countyNorm] || null;
           const prevSigned = prev ? signedMarginPctFromVotes(prev.dem, prev.rep, prev.total) : 0;
-          const f = flipInfo(prevSigned, curSigned);
+          const prevWinner = prev ? winnerFromVotes(prev.dem, prev.rep, prev.otherCandidateVotes) : 'T';
+          const otherCandidateVotes = contestType === 'governor' && Number(year) === 2010
+            ? Number(row[`${contestType}_other_candidate_votes`] || 0) : 0;
+          const currentWinner = winnerFromVotes(demVotes, repVotes, otherCandidateVotes);
+          const f = flipInfo(prevSigned, curSigned, prevWinner, currentWinner);
           if (!f.flipped) continue;
           const toColor = colorForFlipMode(f.to);
           flipColorExpr.push(['==', ['upcase', ['coalesce', ['get', 'NAME20'], ['get', 'CountyName'], ['get', 'COUNTYNAME'], ['get', 'county_nam'], ['get', 'NAME']]], countyNorm]);
@@ -33440,6 +33534,9 @@ document.addEventListener('DOMContentLoaded', function() {
             let color = '#d1d5db';
 
             if (mode === 'flips') {
+              if (contestType === 'governor' && (Number(year) === 2010 || Number(vizPrevCache?.prevYear) === 2010)) {
+                color = colorForFlipMode('T');
+              } else {
               const curSigned = isNaN(signedMarginPct) ? signedMarginPctFromVotes(demVotes, repVotes, totalVotes) : signedMarginPct;
               let prevSigned = 0;
               for (const n of precinctNames) {
@@ -33447,6 +33544,7 @@ document.addEventListener('DOMContentLoaded', function() {
               }
               const f = flipInfo(prevSigned, curSigned);
               color = f.flipped ? colorForFlipMode(f.to) : colorForFlipMode('T');
+              }
             } else if (mode === 'winners') {
               color = colorForWinnerMode(winner);
             } else if (mode === 'shift' && prevPrecinctMarginByNorm) {
@@ -33708,7 +33806,10 @@ document.addEventListener('DOMContentLoaded', function() {
             } else if (mode === 'flips') {
               const prevRow = prevResults ? (prevResults[String(districtId)] || prevResults[String(Number(districtId))] || null) : null;
               const prevSigned = prevRow ? Number(prevRow.margin_pct || 0) : 0;
-              const f = flipInfo(prevSigned, signed);
+              const prevWinner = prevRow
+                ? winnerFromVotes(prevRow.dem_votes, prevRow.rep_votes, prevRow.other_candidate_votes, prevRow.winner)
+                : 'T';
+              const f = flipInfo(prevSigned, signed, prevWinner, winner);
               color = f.flipped ? colorForFlipMode(f.to) : colorForFlipMode('T');
             } else if (mode === 'winners') {
               color = colorForWinnerMode(winner);

@@ -29,7 +29,8 @@ Note: Use `http://localhost` (not `file://`) so JSON/CSV fetches work correctly.
 ## Data Build Scripts
 
 - `scripts/build_co_elections_aggregated.py`
-- `scripts/build_2026_unofficial_county_contests.py` - converts `data/detailtxt.zip` from Colorado Election Night Reporting into county-only unofficial 2026 contest slices
+- `scripts/build_2026_certified_county_contests.py` - rebuilds the five certified statewide county slices from the canvassed precinct export
+- `scripts/build_2026_unofficial_county_contests.py` - preserves the older November 6 election-night snapshot workflow for comparison
 - `scripts/build_2026_statewide_district_contests.py` - builds 2026 district slices for the five statewide partisan races from statewide precinct and district exports
 - `scripts/build_crosswalks_co.py`
 - `scripts/build_district_contests_from_dra_vtd.mjs` - builds district slices from DRA's VTD election data instead of the weak precinct-ID bridge
@@ -78,6 +79,13 @@ reported outside a precinct. For the five statewide partisan races, the
 district totals exactly match the downloadable precinct rows after excluding
 those countywide buckets (about 4,000 votes per race).
 
+Colorado certified the 2026 general election on November 27. The five
+statewide county slices now use the later county canvass export, including
+countywide `STATE` buckets, and are marked certified. Run
+`python scripts/build_2026_certified_county_contests.py` to rebuild them.
+The older election-night builder requires `--allow-overwrite-certified` before
+it can replace these live slices.
+
 The filtered source exports are `data/precinct_2026/cpd_2026_general_precinct.csv.gz`
 and `data/precinct_2026/cpd_2026_general_district.csv`. Run
 `python scripts/build_2026_statewide_district_contests.py` to validate and
@@ -99,7 +107,10 @@ results. His plurality counties use the purple Other color. The three 2010
 governor district slices also show Tancredo pluralities; those district votes
 are crosswalk estimates on current district lines, rounded to whole votes by
 `python scripts/normalize_2010_governor_districts.py`. They are not official
-2010 district totals. `python scripts/apply_nc_party_colors.py` applies the
+2010 district totals. Flip comparisons involving 2010 governor use the
+individual winner where candidate votes are available; the precinct overlay
+does not label flips involving 2010 because its older rows lack Tancredo votes.
+`python scripts/apply_nc_party_colors.py` applies the
 NC atlas margin hex palette to every county and district contest JSON.
 
 The same [downloads page](https://coloradopoliticaldata.com/data/) offers
