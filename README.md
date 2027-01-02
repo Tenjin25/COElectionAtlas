@@ -216,3 +216,12 @@ Shift retains its 15-step diverging spectrum and separates Democratic and Republ
 ## Change history
 
 See [CHANGELOG.md](CHANGELOG.md) for dated interface and data updates.
+
+## Legislative historical comparisons (v7)
+
+Historical loading now checks county and district manifests before requesting slices. Actual legislative comparisons use the latest available result for each district on the 2022 baseline (including staggered Senate races); missing prior rows remain neutral in Shift and Flips. Cache identifiers updated to v7. Live browser testing remains pending.
+
+
+## State Senate election cycles (v8)
+
+Actual State Senate races use the latest available positive-vote result for each district on compatible lines. The 2022–2026 cycle labels distinguish seats not up for election from unavailable results. The 2026 archive contains 17 comparisons to 2022 and four to 2024 (SD-17, 21, 29, 31); SD-30 compares to 2022 in this archive. Fourteen seats have no 2026 race. Hover cards show the comparison year or missing-history status. No raw vote totals changed. Browser testing remains pending. Official 2026 schedule: https://www.sos.state.co.us/pubs/elections/vote/officeUpForElection.html. Cache: `2027-01-02-senate-cycles-v8`.

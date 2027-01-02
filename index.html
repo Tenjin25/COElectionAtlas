@@ -10513,8 +10513,8 @@ document.addEventListener('DOMContentLoaded', function() {
 
     // Cache destroyer token for static data requests.
     // Bump this value when you want browsers/CDNs to fetch fresh files immediately.
-    const DATA_CACHE_BUSTER = '2027-01-02-tancredo-gray-other-v5';
-    const APP_BUILD_ID = '2027-01-02-tancredo-gray-other-v5';
+    const DATA_CACHE_BUSTER = '2027-01-02-senate-cycles-v6';
+    const APP_BUILD_ID = '2027-01-02-senate-cycles-v6';
 
     function withCacheBuster(path) {
       const p = (path || '').toString().trim();
@@ -18858,7 +18858,10 @@ document.addEventListener('DOMContentLoaded', function() {
 
       const p = atlasPerf(`slice.district:${cacheKey}`, async () => {
 
-        const candidatePaths = getPreferredDistrictSlicePaths(scope, contestType, year, linesYear);
+        const entries = getActiveDistrictManifest(linesYear);
+        const entry = entries.find(e => e.scope === scope && e.contest_type === contestType && Number(e.year) === Number(year));
+        if (entries.length && !entry) return null;
+        const candidatePaths = entry?.file ? [`${getActiveDistrictContestsDir(linesYear, scope)}/${entry.file}`] : getPreferredDistrictSlicePaths(scope, contestType, year, linesYear);
         for (const path of candidatePaths) {
           try {
             const payload = await loadJSON(path);
@@ -20226,7 +20229,11 @@ document.addEventListener('DOMContentLoaded', function() {
       try {
         const payload = await loadDistrictSlice(scope, contestType, year);
         const row = pickDistrictSliceRow(payload, districtId);
-        if (!row) return true;
+        if (!row || !(Number(row.total_votes)>0)) {
+          const missingLabel = senateRaceStatus(scope, contestType, year, districtId, row);
+          pinVoteCounterState(`Selected: ${title}`, missingLabel, 0, 0, 0, {kind:'district',scope,districtNum:districtId,contestType,year:Number(year),missingLabel});
+          return true;
+        }
         pinVoteCounterState(
           `Selected: ${title}`,
           `${formatContestLabel(contestType, year)}`,
@@ -21667,17 +21674,19 @@ document.addEventListener('DOMContentLoaded', function() {
         if (badge) badge.textContent = 'Flips';
         if (footer) footer.textContent = 'Neutral areas either did not flip or do not have a usable prior result.';
         content.innerHTML = buildFlipsLegendHTML();
+        if (currentView === 'state_senate' && currentContestMeta?.contestType === 'state_senate' && footer) footer.textContent = 'Each seat uses its latest available prior election. Light gray: no current result; slate gray: no comparable prior result.';
       } else if (mode === 'shift') {
         const shiftRange = meta?.fromYear ? `${meta.fromYear}-${meta.toYear || 'current'}` : 'Shift';
         if (header) header.textContent = meta?.fromYear ? `Shift (${shiftRange})` : 'Shift';
         if (subtitle) {
           subtitle.textContent = meta?.fromYear
-            ? `Shows the change in two-party margin from ${meta.fromYear} to ${meta.toYear || 'the current contest'}.`
-            : 'Shows the change in two-party margin relative to the prior comparable election.';
+            ? `Shows the change in signed R–D margin (total-vote denominator) from ${meta.fromYear} to ${meta.toYear || 'the current contest'}.`
+            : 'Shows the change in signed R–D margin (total-vote denominator) relative to the prior comparable election.';
         }
         if (badge) badge.textContent = `${meta?.fromYear ? shiftRange : 'Shift'}${colorblind ? ' · CB' : ''}`;
         if (footer) footer.textContent = `Blue means movement toward Democrats; ${colorblind ? 'orange' : 'red'} means movement toward Republicans.`;
         content.innerHTML = buildShiftLegendHTML();
+        if (currentView === 'state_senate' && currentContestMeta?.contestType === 'state_senate' && footer) footer.textContent += ' Light gray: no current result; slate gray: no comparable prior result.';
       } else if (mode === 'demographics') {
         if (header) header.textContent = 'Demographics';
         if (subtitle) {
@@ -21731,7 +21740,7 @@ document.addEventListener('DOMContentLoaded', function() {
       if (total <= 0) {
         const contestKey = (document.getElementById('contestSelect')?.value || '').toString().trim();
         const noContest = !contestKey;
-        winnerEl.textContent = noContest ? 'Choose a contest' : 'No results';
+        winnerEl.textContent = noContest ? 'Choose a contest' : (meta?.missingLabel || 'No results');
         winnerEl.className = 'focus-pill-value tie';
         marginEl.textContent = '—';
         marginEl.className = 'focus-pill-value tie';
@@ -26766,7 +26775,9 @@ document.addEventListener('DOMContentLoaded', function() {
         }
       }
 
+      const missingLabel = senateRaceStatus(scope, contestType, year, districtNum, row);
       if (!row) {
+        setVoteCounterHoverState(`Hover: ${districtLabel} ${districtNum}`, missingLabel, 0, 0, 0, null, {kind:"district",scope,districtNum:Number(districtNum),contestType,year:Number(year),missingLabel});
         const pinnedShell = !!(tooltipPinned || (forceTooltip && isTouchInteractionMode()));
         const copyText = `${districtLabel} ${districtNum} (Lines ${currentDistrictLinesYear})`;
         if (isDesktopTooltipMode()) {
@@ -26775,7 +26786,7 @@ document.addEventListener('DOMContentLoaded', function() {
             e.point.y,
             buildTooltipShell(
               `${districtLabel} ${districtNum}`,
-              _demoHTML + '<div style="color:#94a3b8;margin-top:6px;">No data for this contest</div>',
+              _demoHTML + '<div style="color:#94a3b8;margin-top:6px;">' + escapeHtml(missingLabel) + '</div>',
               { pinned: pinnedShell, copyText }
             ),
             { force: !!forceTooltip, pinned: pinnedShell, context: pinnedShell ? 'pinned' : 'detail', copyText }
@@ -26788,7 +26799,7 @@ document.addEventListener('DOMContentLoaded', function() {
           e.point.y,
           buildTooltipShell(
             `${districtLabel} ${districtNum}`,
-            _demoHTML + '<div class="tooltip-kicker" style="margin-top:6px;">No data</div><div style="color:rgba(226,232,240,0.92);margin-top:6px;">No results for this contest.</div>',
+            _demoHTML + '<div class="tooltip-kicker" style="margin-top:6px;">No data</div><div style="color:rgba(226,232,240,0.92);margin-top:6px;">' + escapeHtml(missingLabel) + '</div>',
             { pinned: pinnedShell, copyText }
           ),
           { force: !!forceTooltip, pinned: pinnedShell, context: pinnedShell ? 'pinned' : 'detail', copyText }
@@ -26813,7 +26824,7 @@ document.addEventListener('DOMContentLoaded', function() {
             e.point.y,
             buildTooltipShell(
               `${districtLabel} ${districtNum}`,
-              _demoHTML + '<div style="color:#94a3b8;margin-top:6px;">No data for this contest</div>',
+              _demoHTML + '<div style="color:#94a3b8;margin-top:6px;">' + escapeHtml(missingLabel) + '</div>',
               { pinned: pinnedShell, copyText }
             ),
             { force: !!forceTooltip, pinned: pinnedShell, context: pinnedShell ? 'pinned' : 'detail', copyText }
@@ -26826,7 +26837,7 @@ document.addEventListener('DOMContentLoaded', function() {
           e.point.y,
           buildTooltipShell(
             `${districtLabel} ${districtNum}`,
-            _demoHTML + '<div class="tooltip-kicker" style="margin-top:6px;">No data</div><div style="color:rgba(226,232,240,0.92);margin-top:6px;">No results for this contest.</div>',
+            _demoHTML + '<div class="tooltip-kicker" style="margin-top:6px;">No data</div><div style="color:rgba(226,232,240,0.92);margin-top:6px;">' + escapeHtml(missingLabel) + '</div>',
             { pinned: pinnedShell, copyText }
           ),
           { force: !!forceTooltip, pinned: pinnedShell, context: pinnedShell ? 'pinned' : 'detail', copyText }
@@ -26865,7 +26876,7 @@ document.addEventListener('DOMContentLoaded', function() {
       let prevWinnerForFlip = 'T';
       try {
         const prevCached = await ensurePrevDistrictCache(scope, contestType, Number(year));
-        prevYearForFlip = prevCached?.prevYear || null;
+        prevYearForFlip = prevCached?.yearByDistrict ? (prevCached.yearByDistrict[String(Number(districtNum))] || null) : (prevCached?.prevYear || null);
         const prevResults = prevCached?.prevNode?.general?.results || null;
         if (prevResults) {
           const prevRow = prevResults[String(districtNum)] || prevResults[String(Number(districtNum))] || null;
@@ -26898,6 +26909,7 @@ document.addEventListener('DOMContentLoaded', function() {
         shiftDelta = Number(signedMarginPct) - Number(prevSignedForFlip);
         shiftClass = Math.abs(shiftDelta) < 0.01 ? 'tie' : (shiftDelta > 0 ? 'rep' : 'dem');
       }
+      const comparisonNote = actualLegislativeContest(scope, contestType) && ['flips','shift'].includes(currentVizMode) ? (prevYearForFlip ? `Compared with ${prevYearForFlip}` : 'Historical data unavailable') : '';
       const inner = buildVotehubResultsTooltip({
         title: districtTitle,
         subtitle: currentVizMode === 'demographics' && _demoHTML ? 'Demographics' : subtitleByScope,
@@ -26929,7 +26941,7 @@ document.addEventListener('DOMContentLoaded', function() {
         showShiftLine: currentVizMode === 'shift' && Number.isFinite(shiftDelta) && !!prevYearForFlip,
         leadingContent: currentVizMode === 'demographics' && _demoHTML
           ? `<div class="vhr-demographics">${_demoHTML}<div class="vhr-demographics-divider"></div></div>`
-          : ''
+          : (comparisonNote ? `<div class="vhr-subtitle">${escapeHtml(comparisonNote)}</div>` : '')
       });
       const copyText = `${districtLabel} ${districtNum} (Lines ${currentDistrictLinesYear})`;
       showHoverTooltip(
@@ -28869,7 +28881,7 @@ document.addEventListener('DOMContentLoaded', function() {
         : '';
       const prevSigned = Number(prevSignedMarginPct);
       const curSigned = Number(currentSignedMarginPct);
-      const flipMeta = (Number.isFinite(prevSigned) && Number.isFinite(curSigned))
+      const flipMeta = (prevSignedMarginPct != null && currentSignedMarginPct != null && Number.isFinite(prevSigned) && Number.isFinite(curSigned))
         ? flipInfo(prevSigned, curSigned, prevWinner, currentWinner)
         : null;
       const flipToneClass = (flipMeta && flipMeta.flipped)
@@ -32305,27 +32317,10 @@ document.addEventListener('DOMContentLoaded', function() {
     }
 
 	    async function tryLoadContestSliceStrict(contestType, year) {
-	      const key = `${contestType}_${year}`;
-	      try {
-	        const payload = await loadJSON(`${CONFIG.paths.contests_dir}/${key}.json`);
-	        return (payload.rows || []).map(r => ({
-	          year: Number(year),
-	          county: r.county,
-	          [`${contestType}_dem`]: Number(r.dem_votes) || 0,
-	          [`${contestType}_rep`]: Number(r.rep_votes) || 0,
-	          [`${contestType}_other`]: Number(r.other_votes) || 0,
-	          [`${contestType}_total`]: Number(r.total_votes) || 0,
-	          [`${contestType}_dem_candidate`]: r.dem_candidate || '',
-	          [`${contestType}_rep_candidate`]: r.rep_candidate || '',
-	          [`${contestType}_margin`]: Number(r.margin) || 0,
-	          [`${contestType}_margin_pct`]: Number(r.margin_pct) || 0,
-	          [`${contestType}_winner`]: r.winner || '',
-	          [`${contestType}_color`]: r.color || ''
-	        }));
-	      } catch (_) {
-	        return null;
-	      }
-	    }
+      const entry = (contestManifest || []).find(e => !e.scope && e.contest_type === contestType && Number(e.year) === Number(year));
+      if (!entry?.file) return null;
+      return await loadContestSlice(contestType, year);
+    }
 
     async function getPreviousContestSlice(contestType, year) {
       const y = Number(year);
@@ -32554,41 +32549,51 @@ document.addEventListener('DOMContentLoaded', function() {
       return vizPrevCache;
     }
 
+    function senateRaceStatus(scope, contestType, year, district, row) {
+      if (scope !== 'state_senate' || contestType !== 'state_senate') return 'No results';
+      const schedules = {
+        2022: [1,3,4,7,8,9,11,15,20,22,24,25,27,30,32,34,35],
+        2024: [2,5,6,10,12,13,14,16,17,18,19,21,23,26,28,29,31,33],
+        2026: [1,3,4,7,8,9,11,15,17,20,21,22,24,25,27,29,30,31,32,34,35]
+      };
+      const seats = schedules[Number(year)];
+      return seats && !seats.includes(Number(district)) ? 'Not up for election' : 'Results unavailable';
+    }
+
+    function actualLegislativeContest(scope, contestType) {
+      return (scope === 'congressional' && contestType === 'us_house') ||
+        (scope === 'state_house' && contestType === 'state_house') ||
+        (scope === 'state_senate' && contestType === 'state_senate');
+    }
+
     async function tryLoadDistrictSliceStrict(scope, contestType, year, linesYear = currentDistrictLinesYear) {
-      const candidatePaths = getPreferredDistrictSlicePaths(scope, contestType, year, linesYear);
-      for (const path of candidatePaths) {
-        try {
-          const payload = await loadJSON(path);
-          if (payload && payload.general && payload.general.results && typeof payload.general.results === 'object') {
-            return payload;
-          }
-        } catch (_) {}
-      }
-      return null;
+      const entry = getActiveDistrictManifest(linesYear).find(e => e.scope === scope && e.contest_type === contestType && Number(e.year) === Number(year));
+      if (!entry?.file) return null;
+      try {
+        const payload = await loadJSON(`${getActiveDistrictContestsDir(linesYear, scope)}/${entry.file}`);
+        return payload?.general?.results ? payload : null;
+      } catch (_) { return null; }
     }
 
     async function getPreviousDistrictSlice(scope, contestType, year, linesYear = currentDistrictLinesYear) {
       const y = Number(year);
-      const modeledDef = getModeledContestDefinition(contestType, y);
-      if (modeledDef) {
-        const node = await buildModeledBaselineDistrictSliceNode(scope, modeledDef, normalizeDistrictLinesYear(linesYear));
-        const results = node?.general?.results || null;
-        if (results && Object.keys(results).length) return { year: modeledDef.baseYear, node };
-        return null;
-      }
-      const candidates = (() => {
-        const base = [y - 4, y - 6, y - 2, y - 8, y - 12].filter(v => v >= 2000);
-        if (String(contestType || '').trim() !== 'us_senate') return base;
-        const preferred = [y - 6, y - 12].filter(v => v >= 2000);
-        const rest = base.filter(v => !preferred.includes(v));
-        return [...preferred, ...rest];
-      })();
-      for (const cy of candidates) {
+      const actual = actualLegislativeContest(scope, contestType);
+      const years = [...new Set(getActiveDistrictManifest(linesYear)
+        .filter(e => e.scope === scope && e.contest_type === contestType && Number(e.year) < y && (!actual || Number(e.year) >= 2022))
+        .map(e => Number(e.year)))].sort((a,b) => b-a);
+      if (contestType === 'us_senate' && years.includes(y-6)) years.unshift(...years.splice(years.indexOf(y-6),1));
+      const results = {}, yearByDistrict = {};
+      let firstYear = null;
+      for (const cy of years) {
         const node = await tryLoadDistrictSliceStrict(scope, contestType, cy, linesYear);
-        const results = node?.general?.results || null;
-        if (results && Object.keys(results).length) return { year: cy, node };
+        if (!node?.general?.results) continue;
+        if (!actual) return {year:cy,node};
+        for (const [id,row] of Object.entries(node.general.results)) {
+          const key = String(Number(id));
+          if (!results[key] && Number(row.total_votes)>0) { results[key]=row; yearByDistrict[key]=cy; firstYear ??= cy; }
+        }
       }
-      return null;
+      return firstYear === null ? null : {year:firstYear,node:{general:{results}},yearByDistrict};
     }
 
     async function ensurePrevDistrictCache(scope, contestType, year) {
@@ -32597,7 +32602,7 @@ document.addEventListener('DOMContentLoaded', function() {
       const key = `${linesYear}_${scope}_${contestType}_${y}`;
       if (vizPrevDistrictCache.has(key)) return vizPrevDistrictCache.get(key);
       const prev = await getPreviousDistrictSlice(scope, contestType, y, linesYear);
-      const cached = prev ? { prevYear: prev.year, prevNode: prev.node } : { prevYear: null, prevNode: null };
+      const cached = prev ? { prevYear: prev.year, prevNode: prev.node, yearByDistrict: prev.yearByDistrict || null } : { prevYear: null, prevNode: null };
       vizPrevDistrictCache.set(key, cached);
       return cached;
     }
@@ -33800,9 +33805,9 @@ document.addEventListener('DOMContentLoaded', function() {
             setVizModeUI('margins');
             renderLegendForVizMode('margins');
           } else if (mode === 'shift' && prevYear) {
-            renderLegendForVizMode('shift', { fromYear: prevYear, toYear: Number(year) });
+            renderLegendForVizMode('shift', actualLegislativeContest(districtScope, contestType) ? {} : { fromYear: prevYear, toYear: Number(year) });
           } else if (mode === 'flips') {
-            renderLegendForVizMode('flips', prevYear ? { fromYear: prevYear, toYear: Number(year) } : {});
+            renderLegendForVizMode('flips', actualLegislativeContest(districtScope, contestType) ? {} : (prevYear ? { fromYear: prevYear, toYear: Number(year) } : {}));
           } else {
             renderLegendForVizMode(mode);
           }
@@ -33837,8 +33842,7 @@ document.addEventListener('DOMContentLoaded', function() {
             const winnerRaw = (row.winner || '').toString().toUpperCase();
             const otherCandidateVotes = contestType === 'governor' && Number(year) === 2010
               ? Number(row.other_candidate_votes || 0) : 0;
-            const winner = otherCandidateVotes > Math.max(demVotes, repVotes)
-              ? 'O' : (winnerRaw.startsWith('REP') ? 'R' : (winnerRaw.startsWith('DEM') ? 'D' : winnerFromSignedMarginPct(signed)));
+            const winner = winnerFromVotes(demVotes, repVotes, otherCandidateVotes, winnerRaw);
             let color = '#e0e0e0';
             const districtNum = Number(districtId);
             if (mode === 'demographics') {
@@ -33854,18 +33858,18 @@ document.addEventListener('DOMContentLoaded', function() {
               );
             } else if (mode === 'flips') {
               const prevRow = prevResults ? (prevResults[String(districtId)] || prevResults[String(Number(districtId))] || null) : null;
-              const prevSigned = prevRow ? Number(prevRow.margin_pct || 0) : 0;
+              const prevSigned = prevRow ? Number(prevRow.margin_pct) : NaN;
               const prevWinner = prevRow
                 ? winnerFromVotes(prevRow.dem_votes, prevRow.rep_votes, prevRow.other_candidate_votes, prevRow.winner)
                 : 'T';
               const f = flipInfo(prevSigned, signed, prevWinner, winner);
-              color = f.flipped ? colorForFlipMode(f.to) : colorForFlipMode('T');
+              color = prevRow ? (f.flipped ? colorForFlipMode(f.to) : colorForFlipMode('T')) : '#94a3b8';
             } else if (mode === 'winners') {
               color = colorForWinnerMode(winner);
             } else if (mode === 'shift' && prevResults && prevYear) {
               const prevRow = prevResults[String(districtId)] || prevResults[String(Number(districtId))] || null;
-              const prevSigned = prevRow ? Number(prevRow.margin_pct || 0) : 0;
-              color = colorForShiftMode(signed - prevSigned);
+              const prevSigned = prevRow ? Number(prevRow.margin_pct) : NaN;
+              color = prevRow && Number.isFinite(prevSigned) ? colorForShiftMode(signed - prevSigned) : '#94a3b8';
             } else {
               color = colorForMarginMode(threeCandidateLead(demVotes,repVotes,otherCandidateVotes,rowTotalVotes)?.pct ?? Math.abs(signed), winner === 'T' ? 'R' : winner);
             }
@@ -33876,7 +33880,7 @@ document.addEventListener('DOMContentLoaded', function() {
             }
           });
 
-          expr.push('#e0e0e0');
+          expr.push(districtScope === 'state_senate' && contestType === 'state_senate' ? '#cbd5e1' : '#e0e0e0');
 
           const layerName = currentView === 'districts'
             ? 'district-fill'
