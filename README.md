@@ -1,6 +1,6 @@
 # CO Election Atlas
 
-Interactive Colorado election atlas (2000-2024) with county, congressional, state house, and state senate views.
+Interactive Colorado election atlas (2000–2026) with county, congressional, state house, and state senate views.
 
 ## Features
 
@@ -8,6 +8,8 @@ Interactive Colorado election atlas (2000-2024) with county, congressional, stat
 - County and district map views with margins, winners, and trend context
 - District contest slices in `data/district_contests`
 - Crosswalk-based district aggregation workflow scripts in `scripts/`
+- Total-vote partisan margins and NC-aligned competitiveness colors
+- Candidate-aware results for the 2010 three-way gubernatorial race
 
 ## Local Run
 
@@ -38,6 +40,7 @@ Note: Use `http://localhost` (not `file://`) so JSON/CSV fetches work correctly.
 - `scripts/build_district_statewide_from_crosswalks.mjs`
 - `scripts/build_precinct_id_bridge_report.mjs`
 - `scripts/validate_contest_manifests.mjs`
+- `scripts/normalize_margins_and_colors.py` - dry-run-first historical margin and palette normalization
 
 ## 2026 precinct-to-district pilot
 
@@ -101,17 +104,78 @@ export. There are 8 congressional, 65 House, and 21 Senate races. These
 contests are available only in the corresponding district views. The six
 2022 and 2024 U.S. House and legislative county slices have been removed.
 
+## Historical margins and 2010 governor
+
+County and district JSONs use signed Republican-minus-Democratic margins:
+`margin_pct = 100 * (rep_votes - dem_votes) / total_votes`, with zero for
+zero-vote rows. Total votes include third-party votes. The signed margin is
+retained for partisan shift comparisons. Where individual third-party candidate
+votes are available, `winner_margin_pct` records the actual winner's lead over
+the runner-up as a percentage of all votes.
+
 For 2010 governor, `python scripts/annotate_2010_governor_tancredo.py`
-adds Tom Tancredo's American Constitution Party votes to the exact county
-results. His plurality counties use the purple Other color. The three 2010
-governor district slices also show Tancredo pluralities; those district votes
-are crosswalk estimates on current district lines, rounded to whole votes by
-`python scripts/normalize_2010_governor_districts.py`. They are not official
-2010 district totals. Flip comparisons involving 2010 governor use the
-individual winner where candidate votes are available; the precinct overlay
-does not label flips involving 2010 because its older rows lack Tancredo votes.
-`python scripts/apply_nc_party_colors.py` applies the
-NC atlas margin hex palette to every county and district contest JSON.
+adds Tom Tancredo's American Constitution Party (ACN) votes to the exact county
+results. Tancredo is distinct from Dan Maes (R) and John Hickenlooper (D);
+his votes remain included in `other_votes` and must be subtracted from that
+aggregate when displaying remaining candidates. The updated frontend is intended
+to show individual candidate rows and actual winning margins in hover results
+and the top-right vote panel, using the existing partisan layout: selected
+geography, total votes, candidate surname and lead, and Winner / Lead / Total
+Votes fields. Tancredo uses the ACN label and purple (`#7c3aed`); ordinary
+Other and residual third-party hover dots use gray (`#9ca3af`), including
+non-2010 contests. Remaining third-party votes have a separate gray bar
+segment when Tancredo is shown individually.
+The three district slices are crosswalk estimates on current district lines,
+not official 2010 district totals. Whole-vote rounding is handled by
+`python scripts/normalize_2010_governor_districts.py`. Flip comparisons use
+individual winners where available; older precinct rows lacking Tancredo votes
+do not support reliable three-way flip labels.
+
+### Normalize existing contest JSONs
+
+```sh
+python scripts/normalize_margins_and_colors.py
+python scripts/normalize_margins_and_colors.py --apply
+python scripts/normalize_margins_and_colors.py
+```
+
+The first and last commands are dry runs. The normalizer updates margins and
+colors without rebuilding geographic allocations or changing raw votes. The
+January 2027 local run reported 4,696 proposed row changes across 165 files;
+a subsequent dry run reported zero changes and one skipped record in
+`state_house_state_house_2026.json` because remaining other votes could alter
+the runner-up. Review skipped rows rather than guessing candidate totals.
+
+### Competitiveness colors
+
+The standard palette follows the NC Election Atlas category colors, with
+classification at two-decimal precision.
+
+| Category | Margin (%) | Democratic | Republican |
+| --- | --- | --- | --- |
+| Annihilation | 40+ | `#08306b` | `#67000d` |
+| Dominant | 30–39.99 | `#08519c` | `#a50f15` |
+| Stronghold | 20–29.99 | `#2876b5` | `#cb181d` |
+| Safe | 10–19.99 | `#3f8fc9` | `#e93a2d` |
+| Likely | 5.50–9.99 | `#5b9fd0` | `#f7634b` |
+| Lean | 1–5.49 | `#9ecae1` | `#fcae91` |
+| Tilt | 0.50–0.99 | `#c7ddf0` | `#f4c9c5` |
+| Tossup | Below 0.50 | `#f7f7f7` | `#f7f7f7` |
+
+The revised frontend introduces a graduated purple scale for ACN wins;
+the current JSON normalizer still uses `#7c3aed` for those winners. Full purple
+palette synchronization, conditional ACN legend, trend integration and browser
+verification remain follow-up work. Use the updated `apply_nc_party_colors.py`
+only; older versions can restore legacy colors. Recheck normalization after
+running any upstream builder.
+
+### Frontend cache identifiers
+
+Both `DATA_CACHE_BUSTER` and `APP_BUILD_ID` in `index.html` are set to
+`2027-01-02-tancredo-gray-other-v6`. Refresh the deployed page with Ctrl+F5
+after GitHub Pages finishes publishing. Live browser testing of the hover
+card, selected-area panel and switching between 2010 and other years remains
+pending.
 
 The same [downloads page](https://coloradopoliticaldata.com/data/) offers
 precinct results for general elections back to 2004 and district aggregates
