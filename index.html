@@ -866,7 +866,12 @@ body.focus-active.hover-preview-active .vote-counter {
   background: #0284c7;
 }
 
-#hover-tooltip[data-context="votehub-results"] .vhr-row.other .vhr-dot {
+#hover-tooltip[data-context="votehub-results"] .vhr-row.other .vhr-dot,
+#hover-tooltip[data-context="votehub-results"] .vhr-row.residual .vhr-dot {
+  background: #9ca3af;
+}
+
+#hover-tooltip[data-context="votehub-results"] .vhr-row.acn .vhr-dot {
   background: #7c3aed;
 }
 
@@ -9422,6 +9427,11 @@ body.focus-active #hover-tooltip[data-context="preview"] {
       border: 1px solid rgba(43, 108, 176, 0.35) !important;
     }
   </style>
+<style>
+#hover-tooltip .vhr-row.residual .vhr-dot{background:#9ca3af}
+.vote-lead[data-party="other"], .focus-bar-label.midpoint.acn, .vote-item.acn .vote-label, .vote-item.acn .vote-count {color:#7c3aed}
+.focus-bar-segment.other.acn, .vote-item.acn .vote-swatch, .vote-item.acn .vote-share-fill {background:#7c3aed}
+</style>
 </head>
 <body>
 <!-- Move JS to script block -->
@@ -10346,11 +10356,12 @@ document.addEventListener('DOMContentLoaded', function() {
         </div>
         <div class="focus-bar" aria-label="Vote share split">
           <div class="focus-bar-segment dem" id="focus-bar-dem" style="width:0%;"></div>
-          <div class="focus-bar-segment other" id="focus-bar-other" style="width:0%;"></div>
+          <div class="focus-bar-segment other" id="focus-bar-other" style="width:0%;"></div><div class="focus-bar-segment" id="focus-bar-residual" style="width:0%;background:#94a3b8"></div>
           <div class="focus-bar-segment rep" id="focus-bar-rep" style="width:0%;"></div>
           <div class="focus-bar-midpoint" aria-hidden="true"></div>
         </div>
       </div>
+      <div id="focus-residual" hidden style="font-size:11px;color:#94a3b8;margin-top:4px"></div>
       <div class="focus-insights" id="focus-insights" aria-label="At a glance"></div>
       <div class="focus-trend" id="focus-trend">
         <div class="focus-trend-head">
@@ -10502,8 +10513,8 @@ document.addEventListener('DOMContentLoaded', function() {
 
     // Cache destroyer token for static data requests.
     // Bump this value when you want browsers/CDNs to fetch fresh files immediately.
-    const DATA_CACHE_BUSTER = '2027-01-02-certified-counties-tancredo-flips-v4';
-    const APP_BUILD_ID = '2027-01-02-certified-counties-tancredo-flips-v4';
+    const DATA_CACHE_BUSTER = '2027-01-02-tancredo-gray-other-v5';
+    const APP_BUILD_ID = '2027-01-02-tancredo-gray-other-v5';
 
     function withCacheBuster(path) {
       const p = (path || '').toString().trim();
@@ -14104,8 +14115,10 @@ document.addEventListener('DOMContentLoaded', function() {
         repLabelEl.classList.toggle('candidate', repText !== 'Rep');
       }
       if (otherLabelEl) {
-        otherLabelEl.textContent = 'Other';
-        otherLabelEl.classList.remove('candidate');
+        const acn = isTancredoContext(meta) && Number(meta?.otherCandidateVotes)>0;
+        otherLabelEl.textContent = acn ? 'Tancredo (ACN)' : 'Other';
+        otherLabelEl.classList.toggle('candidate', acn);
+        otherLabelEl.closest('.vote-item')?.classList.toggle('acn', acn);
       }
 
       queueVoteBreakdownLayoutMeasure();
@@ -14264,11 +14277,14 @@ document.addEventListener('DOMContentLoaded', function() {
 
       animateCounter('dem-count', demVotes);
       animateCounter('rep-count', repVotes);
-      animateCounter('other-count', otherVotes);
+      const named = isTancredoContext(meta) ? Math.min(otherVotes, normalizeWholeVoteCount(meta?.otherCandidateVotes)) : 0;
+      animateCounter('other-count', named || otherVotes);
+      const residual = document.getElementById('focus-residual');
+      if (residual) { residual.hidden = !named || otherVotes === named; residual.textContent = `Other candidates: ${(otherVotes-named).toLocaleString()} (${((otherVotes-named)/totalVotes*100).toFixed(2)}%)`; }
 
       document.getElementById('dem-percent').textContent = pctFormatter(demPct, marginPct) + '%';
       document.getElementById('rep-percent').textContent = pctFormatter(repPct, marginPct) + '%';
-      document.getElementById('other-percent').textContent = pctFormatter(otherPct, marginPct) + '%';
+      document.getElementById('other-percent').textContent = pctFormatter(named ? named/totalVotes*100 : otherPct, marginPct) + '%';
       updateVoteCounterSummary(demVotes, repVotes, otherVotes, candidates, meta);
 
       showVoteCounter();
@@ -15228,7 +15244,8 @@ document.addEventListener('DOMContentLoaded', function() {
           kind: 'county',
           county: countyDisplay.toUpperCase(),
           contestType,
-          year: Number(year)
+          year: Number(year),
+          ...tancredoMeta(contestType, year, row[`${contestType}_other_candidate_votes`])
         },
         {
           demCandidate: row[`${contestType}_dem_candidate`] || pinned?.candidates?.demCandidate || '',
@@ -20216,7 +20233,7 @@ document.addEventListener('DOMContentLoaded', function() {
           Number(row.dem_votes || 0),
           Number(row.rep_votes || 0),
           Number(row.other_votes || 0),
-          { kind: 'district', scope, districtNum: districtId, contestType, year: Number(year) },
+          { kind: 'district', scope, districtNum: districtId, contestType, year: Number(year), ...tancredoMeta(contestType, year, row.other_candidate_votes) },
           { demCandidate: row.dem_candidate || '', repCandidate: row.rep_candidate || '' }
         );
       } catch (err) {
@@ -21722,6 +21739,10 @@ document.addEventListener('DOMContentLoaded', function() {
         try { renderVoteContextTierBadge(meta, NaN); } catch (_) {}
         barDem.style.width = '0%';
         barOther.style.width = '0%';
+        document.getElementById('focus-bar-residual').style.width = '0%';
+        barOther.classList.remove('acn');
+        barMidLabelEl.classList.remove('acn');
+        document.getElementById('focus-residual').hidden = true;
         barRep.style.width = '0%';
         barDemLabelEl.textContent = `${shortCandidateLabel(resolvedCandidates.demCandidate, 'Dem')} —`;
         barMidLabelEl.textContent = '—';
@@ -21741,19 +21762,19 @@ document.addEventListener('DOMContentLoaded', function() {
       const repPct = (r / total) * 100;
       const otherPct = (o / total) * 100;
       const marginPct = competitivenessMarginValue(marginPctValue(r, d, total));
-      const namedOtherVotes = Math.min(o, normalizeWholeVoteCount(meta?.otherCandidateVotes));
+      const namedOtherVotes = isTancredoContext(meta) ? Math.min(o, normalizeWholeVoteCount(meta?.otherCandidateVotes)) : 0;
       const otherWins = namedOtherVotes > Math.max(d, r);
       const winnerParty = otherWins ? 'other' : (repPct > demPct ? 'rep' : (demPct > repPct ? 'dem' : 'tie'));
       const winnerLabel = winnerParty === 'rep'
         ? formatVoteCounterWinnerLabel(resolvedCandidates.repCandidate, 'R', 'Republican')
         : (winnerParty === 'dem'
           ? formatVoteCounterWinnerLabel(resolvedCandidates.demCandidate, 'D', 'Democratic')
-          : (otherWins ? `${shortCandidateLabel(meta.otherCandidateName, 'Other')} (${meta.otherCandidateParty || 'Other'})` : 'Tie'));
+          : (otherWins ? `Tom Tancredo (ACN)` : 'Tie'));
       const winnerTitle = winnerParty === 'rep'
         ? formatVoteCounterCandidateLabel(resolvedCandidates.repCandidate, 'R', 'Republican')
         : (winnerParty === 'dem'
           ? formatVoteCounterCandidateLabel(resolvedCandidates.demCandidate, 'D', 'Democratic')
-          : (otherWins ? `${fullCandidateLabel(meta.otherCandidateName, 'Other')} (${meta.otherCandidateParty || 'Other'})` : 'Tie'));
+          : (otherWins ? `Tom Tancredo (ACN)` : 'Tie'));
       const leadLabel = isCountyContext
         ? leadCountyMarginPctLabel(r, d, total)
         : focusLeadMarginLabel(r, d, total);
@@ -21767,18 +21788,23 @@ document.addEventListener('DOMContentLoaded', function() {
         { precision: isCountyContext ? 'county' : 'default' }
       );
       const otherLeadVotes = namedOtherVotes - Math.max(d, r);
-      const leadDisplayLabel = otherWins ? `${shortCandidateLabel(meta.otherCandidateName, 'Other')} +${(otherLeadVotes / total * 100).toFixed(2)}%`
+      const actualLead = threeCandidateLead(d,r,namedOtherVotes,total);
+      const actualName = actualLead?.party === 'other' ? shortCandidateLabel(meta?.otherCandidateName,'Other') : actualLead?.party === 'dem' ? shortCandidateLabel(resolvedCandidates.demCandidate,'Dem') : shortCandidateLabel(resolvedCandidates.repCandidate,'Rep');
+      const leadDisplayLabel = actualLead ? (actualLead.party === 'tie' ? 'Tie' : `${actualName} +${formatMarginPctForDisplay(actualLead.pct)}%`) : otherWins ? `${shortCandidateLabel(meta.otherCandidateName, 'Other')} +${(otherLeadVotes / total * 100).toFixed(2)}%`
         : (winnerCallMeta?.uncontested ? winnerCallMeta.shortLabel : leadLabel);
 
       winnerEl.textContent = winnerLabel;
       winnerEl.className = `focus-pill-value ${winnerParty}`;
       winnerEl.title = winnerTitle;
-      marginEl.textContent = leadDisplayLabel;
+      marginEl.textContent = actualLead ? (actualLead.party === 'tie' ? 'Tie' : `${formatMarginPctForDisplay(actualLead.pct)}%`) : leadDisplayLabel;
       marginEl.className = `focus-pill-value ${winnerParty}`;
-      marginEl.title = leadDisplayLabel;
+      marginEl.title = marginEl.textContent;
       totalEl.textContent = total.toLocaleString();
       barDem.style.width = `${demPct.toFixed(4)}%`;
-      barOther.style.width = `${otherPct.toFixed(4)}%`;
+      barOther.style.width = `${(namedOtherVotes ? namedOtherVotes / total * 100 : otherPct).toFixed(4)}%`;
+      barOther.classList.toggle('acn', namedOtherVotes > 0);
+      barMidLabelEl.classList.toggle('acn', namedOtherVotes > 0);
+      document.getElementById('focus-bar-residual').style.width = `${namedOtherVotes ? (o-namedOtherVotes)/total*100 : 0}%`;
       barRep.style.width = `${repPct.toFixed(4)}%`;
       barDemLabelEl.textContent = isCountyContext
         ? `${shortCandidateLabel(resolvedCandidates.demCandidate, 'Dem')} ${formatPctForCountyCloseRace(demPct, marginPct)}%`
@@ -21790,7 +21816,7 @@ document.addEventListener('DOMContentLoaded', function() {
         : formatFocusBarLabel(resolvedCandidates.repCandidate, repPct, 'Rep', marginPct);
       if (totalMetaEl) totalMetaEl.textContent = `${total.toLocaleString()} total votes`;
       if (leadMetaEl) {
-        leadMetaEl.textContent = otherWins ? leadDisplayLabel : winnerParty === 'tie'
+        leadMetaEl.textContent = actualLead ? leadDisplayLabel : otherWins ? leadDisplayLabel : winnerParty === 'tie'
           ? 'Even race'
           : (winnerCallMeta?.text || (isCountyContext
             ? compactCountyWinnerMarginLabel(r, d, total, resolvedCandidates.repCandidate, resolvedCandidates.demCandidate)
@@ -21799,7 +21825,7 @@ document.addEventListener('DOMContentLoaded', function() {
       }
       if (demShareFill) demShareFill.style.width = `${demPct.toFixed(2)}%`;
       if (repShareFill) repShareFill.style.width = `${repPct.toFixed(2)}%`;
-      if (otherShareFill) otherShareFill.style.width = `${otherPct.toFixed(2)}%`;
+      if (otherShareFill) otherShareFill.style.width = `${(namedOtherVotes ? namedOtherVotes/total*100 : otherPct).toFixed(2)}%`;
     }
     function isModeledSenateEnhancementContest(contestType, year) {
       if (!MODELED_SENATE_UX_FEATURES.historicalAnalogEnabled && !MODELED_SENATE_UX_FEATURES.baselineVsCandidateEnabled) return false;
@@ -22051,6 +22077,14 @@ document.addEventListener('DOMContentLoaded', function() {
         demCandidate = stripRunningMateName(demCandidate);
         repCandidate = stripRunningMateName(repCandidate);
 
+        const acn = Number(opts?.otherCandidateVotes || 0);
+        const three = threeCandidateLead(demVotes,repVotes,acn,totalVotes);
+        if (three && contestType === 'governor' && Number(year) === 2010) {
+          const entries = [{name:demCandidate,party:'D',votes:demVotes,color:'#2563eb'},{name:'Tom Tancredo',party:'ACN',votes:acn,color:'#7c3aed'},{name:repCandidate,party:'R',votes:repVotes,color:'#dc2626'},{name:'Other candidates',party:'Other',votes:Math.max(0,otherVotes-acn),color:'#6b7280'}].sort((a,b)=>b.votes-a.votes);
+          const leader = entries.find(x=>x.party === ({dem:'D',rep:'R',other:'ACN'})[three.party]);
+          setStatewideResultsMarkup(`<div class="statewide-card"><div class="statewide-kicker">Statewide leader</div><div class="statewide-call" style="color:${leader?.color || '#64748b'}">${leader ? escapeHtml(shortCandidateLabel(leader.name,leader.party))+' +'+formatMarginPctForDisplay(three.pct)+'%' : 'Tie'}</div><div class="statewide-subline">${three.votes.toLocaleString()} vote margin · ${totalVotes.toLocaleString()} total votes</div><div class="statewide-breakdown-grid">${entries.filter(x=>x.votes>0).map(x=>`<div class="statewide-breakdown-item"><div class="statewide-breakdown-label" style="color:${x.color}">${escapeHtml(x.name)} (${x.party})</div><div class="statewide-breakdown-value">${x.votes.toLocaleString()} <span>${(x.votes/totalVotes*100).toFixed(2)}%</span></div></div>`).join('')}</div></div>`);
+          return;
+        }
         const winnerCall = winnerMarginCall(repVotes, demVotes, totalVotes, repCandidate, demCandidate);
         let compLabel = '';
         let compColor = '#6b7280';
@@ -27718,7 +27752,7 @@ document.addEventListener('DOMContentLoaded', function() {
         demVotes,
         repVotes,
         otherVotes,
-        { kind: 'county', county: countyDisplay.toUpperCase(), contestType, year: Number(year) },
+        { kind: 'county', county: countyDisplay.toUpperCase(), contestType, year: Number(year), ...tancredoMeta(contestType, year, countyData[`${contestType}_other_candidate_votes`]) },
         { demCandidate, repCandidate }
       );
       if (!sidebarReady) return;
@@ -28811,8 +28845,8 @@ document.addEventListener('DOMContentLoaded', function() {
         { partyClass: 'rep', label: repLabel, votes: rVotes, pct: repPct },
         { partyClass: 'dem', label: demLabel, votes: dVotes, pct: demPct }
       ];
-      if (namedOtherVotes > 0) candidateRows.push({ partyClass: 'other', label: namedOtherLabel, votes: namedOtherVotes, pct: safeTotal > 0 ? namedOtherVotes / safeTotal * 100 : 0 });
-      if (oVotes > namedOtherVotes) candidateRows.push({ partyClass: 'other', label: otherLabel, votes: oVotes - namedOtherVotes, pct: safeTotal > 0 ? (oVotes - namedOtherVotes) / safeTotal * 100 : 0 });
+      if (namedOtherVotes > 0) candidateRows.push({ partyClass: /\btancredo\b/i.test(String(otherCandidateName || '')) && /^(ACN|American Constitution(?: Party)?)$/i.test(String(otherCandidateParty || '').trim()) ? 'acn' : 'other', label: namedOtherLabel, votes: namedOtherVotes, pct: safeTotal > 0 ? namedOtherVotes / safeTotal * 100 : 0 });
+      if (oVotes > namedOtherVotes) candidateRows.push({ partyClass: 'residual', label: otherLabel, votes: oVotes - namedOtherVotes, pct: safeTotal > 0 ? (oVotes - namedOtherVotes) / safeTotal * 100 : 0 });
       candidateRows.sort((a, b) => (Number(b.votes || 0) - Number(a.votes || 0)));
       candidateRows.forEach(row => {
         rows.push(`<div class="vhr-row ${row.partyClass}"><span class="vhr-dot"></span><span class="vhr-name">${escapeHtml(row.label)}</span><span class="vhr-votes">${escapeHtml(formatVotehubVotes(row.votes))}</span><span class="vhr-pct">${escapeHtml(pctFormatter(row.pct))}%</span></div>`);
@@ -28821,15 +28855,17 @@ document.addEventListener('DOMContentLoaded', function() {
       const winnerPartyKey = String(winnerParty || '').toLowerCase();
       const winnerShort = winnerPartyKey === 'rep' ? repLabel : (winnerPartyKey === 'dem' ? demLabel : (winnerPartyKey === 'other' ? namedOtherLabel : 'Tie'));
       const winnerText = normalizeCandidateLabel(winnerName || winnerShort, winnerShort || 'Tie');
-      const winnerToneClass = winnerPartyKey === 'rep' ? 'rep' : (winnerPartyKey === 'dem' ? 'dem' : (winnerPartyKey === 'other' ? 'other' : 'tie'));
-      const winnerDisplayText = (winnerLineText || '').toString().trim() || `${winnerText} +${marginFormatter(marginAbs)}%`;
+      const actualLead = threeCandidateLead(dVotes, rVotes, namedOtherVotes, safeTotal);
+      const winnerToneClass = actualLead?.party || (winnerPartyKey === 'rep' ? 'rep' : (winnerPartyKey === 'dem' ? 'dem' : (winnerPartyKey === 'other' ? 'other' : 'tie')));
+      const actualName = actualLead?.party === "other" ? shortCandidateLabel(otherCandidateName, "Other") : actualLead?.party === "dem" ? shortCandidateLabel(demName,"Democratic") : shortCandidateLabel(repName,"Republican");
+      const winnerDisplayText = actualLead ? (actualLead.party === "tie" ? "Tie" : `${actualName} +${marginFormatter(actualLead.pct)}%`) : (winnerLineText || '').toString().trim() || `${winnerText} +${marginFormatter(marginAbs)}%`;
       const voteLeadStyle = winnerToneClass === 'rep'
         ? 'font-size:12px;font-weight:800;opacity:0.96;color:#fecaca;font-family:\"JetBrains Mono\",\"Consolas\",\"SFMono-Regular\",monospace;'
         : (winnerToneClass === 'dem'
           ? 'font-size:12px;font-weight:800;opacity:0.96;color:#bfdbfe;font-family:\"JetBrains Mono\",\"Consolas\",\"SFMono-Regular\",monospace;'
           : `font-size:12px;font-weight:800;opacity:0.92;color:${winnerToneClass === 'other' ? '#c4b5fd' : '#e2e8f0'};font-family:\"JetBrains Mono\",\"Consolas\",\"SFMono-Regular\",monospace;`);
       const winnerLine = showWinnerLine
-        ? `<div class="vhr-winner ${winnerToneClass}" style="display:flex;align-items:baseline;justify-content:space-between;gap:10px;${winnerToneClass === 'other' ? 'color:#c4b5fd;' : ''}"><span>${escapeHtml(winnerDisplayText)}</span><span class="vhr-raw-lead ${winnerToneClass}" style="${voteLeadStyle}">${escapeHtml(`${formatVotehubVotes(Math.abs(Number.isFinite(Number(winnerMarginVotes)) ? Number(winnerMarginVotes) : rVotes - dVotes))} votes`)}</span></div>`
+        ? `<div class="vhr-winner ${winnerToneClass}" style="display:flex;align-items:baseline;justify-content:space-between;gap:10px;${winnerToneClass === 'other' ? 'color:#c4b5fd;' : ''}"><span>${escapeHtml(winnerDisplayText)}</span><span class="vhr-raw-lead ${winnerToneClass}" style="${voteLeadStyle}">${escapeHtml(`${formatVotehubVotes(Math.abs(actualLead ? actualLead.votes : Number.isFinite(Number(winnerMarginVotes)) ? Number(winnerMarginVotes) : rVotes - dVotes))} votes`)}</span></div>`
         : '';
       const prevSigned = Number(prevSignedMarginPct);
       const curSigned = Number(currentSignedMarginPct);
@@ -29797,7 +29833,7 @@ document.addEventListener('DOMContentLoaded', function() {
                     demVotes,
                     repVotes,
                     otherVotes,
-                    { kind: 'district', scope: 'congressional', districtNum: Number(districtNum), contestType, year: Number(year) },
+                    { kind: 'district', scope: 'congressional', districtNum: Number(districtNum), contestType, year: Number(year), ...tancredoMeta(contestType, year, row.other_candidate_votes) },
                     { demCandidate: row.dem_candidate || '', repCandidate: row.rep_candidate || '' }
                   );
                 }).catch(() => {});
@@ -29915,7 +29951,7 @@ document.addEventListener('DOMContentLoaded', function() {
                     demVotes,
                     repVotes,
                     otherVotes,
-                    { kind: 'district', scope: 'state_house', districtNum: Number(districtNum), contestType, year: Number(year) },
+                    { kind: 'district', scope: 'state_house', districtNum: Number(districtNum), contestType, year: Number(year), ...tancredoMeta(contestType, year, row.other_candidate_votes) },
                     { demCandidate: row.dem_candidate || '', repCandidate: row.rep_candidate || '' }
                   );
                 }).catch(() => {});
@@ -30032,7 +30068,7 @@ document.addEventListener('DOMContentLoaded', function() {
                     demVotes,
                     repVotes,
                     otherVotes,
-                    { kind: 'district', scope: 'state_senate', districtNum: Number(districtNum), contestType, year: Number(year) },
+                    { kind: 'district', scope: 'state_senate', districtNum: Number(districtNum), contestType, year: Number(year), ...tancredoMeta(contestType, year, row.other_candidate_votes) },
                     { demCandidate: row.dem_candidate || '', repCandidate: row.rep_candidate || '' }
                   );
                 }).catch(() => {});
@@ -31296,7 +31332,7 @@ document.addEventListener('DOMContentLoaded', function() {
           <div style="margin-top:8px;font-size:14px;">
             <div class="tooltip-vote-line"><span style="color:#2563eb;font-weight:800;">${fullCandidateLabel(demCandidate, 'Democratic')} (D)</span>: <span class="tooltip-vote-pct">${toFixedForDisplay(demPct, 2)}%</span> (${demVotes.toLocaleString()})</div>
             <div class="tooltip-vote-line"><span style="color:#dc2626;font-weight:800;">${fullCandidateLabel(repCandidate, 'Republican')} (R)</span>: <span class="tooltip-vote-pct">${toFixedForDisplay(repPct, 2)}%</span> (${repVotes.toLocaleString()})</div>
-            ${namedOtherVotes > 0 ? `<div class="tooltip-vote-line"><span style="color:#7c3aed;font-weight:800;">Tom Tancredo (American Constitution)</span>: <span class="tooltip-vote-pct">${toFixedForDisplay(namedOtherVotes / totalVotes * 100, 2)}%</span> (${namedOtherVotes.toLocaleString()})</div>` : ''}
+            ${namedOtherVotes > 0 ? `<div class="tooltip-vote-line"><span style="color:#7c3aed;font-weight:800;">Tom Tancredo (ACN)</span>: <span class="tooltip-vote-pct">${toFixedForDisplay(namedOtherVotes / totalVotes * 100, 2)}%</span> (${namedOtherVotes.toLocaleString()})</div>` : ''}
             ${otherVotes > namedOtherVotes ? `<div class="tooltip-vote-line"><span style="color:#6b7280;font-weight:800;">Other</span>: <span class="tooltip-vote-pct">${toFixedForDisplay((otherVotes - namedOtherVotes) / totalVotes * 100, 2)}%</span> (${(otherVotes - namedOtherVotes).toLocaleString()})</div>` : ''}
             <div style="margin-top:6px;color:#374151;font-weight:700;">Total Votes: ${totalVotes.toLocaleString()}</div>
           </div>
@@ -32150,8 +32186,19 @@ document.addEventListener('DOMContentLoaded', function() {
       return winner === 'R' ? repRamp[tier] : demRamp[tier];
     }
 
+    function tancredoMeta(contestType, year, votes) {
+      const active = contestType === 'governor' && Number(year) === 2010;
+      return {otherCandidateVotes: active ? normalizeWholeVoteCount(votes) : 0, otherCandidateName: active ? 'Tom Tancredo' : '', otherCandidateParty: active ? 'ACN' : ''};
+    }
+    function isTancredoContext(meta) { return meta?.contestType === 'governor' && Number(meta?.year) === 2010; }
+    function threeCandidateLead(d, r, o, total) {
+      if (!(o > 0 && total > 0)) return null;
+      const ranked = [{party:'dem',votes:d},{party:'rep',votes:r},{party:'other',votes:o}].sort((a,b)=>b.votes-a.votes);
+      const votes = ranked[0].votes-ranked[1].votes;
+      return {party:votes ? ranked[0].party : 'tie', votes, pct:votes/total*100};
+    }
     function colorForMarginMode(marginPctAbs, winner) {
-      if (winner === 'O') return '#7c3aed';
+      if (winner === 'O') { const p = competitivenessMarginValue(marginPctAbs); return p >= 40 ? '#3b0764' : p >= 30 ? '#581c87' : p >= 20 ? '#6b21a8' : p >= 10 ? '#7c3aed' : p >= 5.5 ? '#a78bfa' : p >= 1 ? '#c4b5fd' : p >= .5 ? '#ede9fe' : '#f7f7f7'; }
       return isColorblindModeActive()
         ? accessibilityMarginColor(marginPctAbs, winner)
         : categoryColorForMargin(marginPctAbs, winner);
@@ -33178,9 +33225,11 @@ document.addEventListener('DOMContentLoaded', function() {
       }
       modeledSenateLatestInsights = modeledSenateInsights;
 
+      const statewideTancredoVotes = contestType === 'governor' && Number(year) === 2010 ? Object.values(countyAgg).reduce((sum,row)=>sum+Number(row[`${contestType}_other_candidate_votes`]||0),0) : 0;
       // Update statewide results display
       updateStatewideResults(contestType, year, statewidedemVotes, statewidrepVotes, statewidTotalVotes, {
         otherVotes: statewidotherVotes,
+        otherCandidateVotes: statewideTancredoVotes,
         demCandidate: statewideDemCandidate,
         repCandidate: statewideRepCandidate,
         modeledSenateInsights
@@ -33198,7 +33247,7 @@ document.addEventListener('DOMContentLoaded', function() {
         statewidedemVotes,
         statewidrepVotes,
         statewidotherVotes,
-        { kind: 'statewide', contestType, year: Number(year) },
+        { kind: 'statewide', contestType, year: Number(year), otherCandidateVotes: statewideTancredoVotes, otherCandidateName: 'Tom Tancredo', otherCandidateParty: 'ACN' },
         { demCandidate: statewideDemCandidate, repCandidate: statewideRepCandidate }
       );
       if (staleCheck()) return;
@@ -33372,7 +33421,7 @@ document.addEventListener('DOMContentLoaded', function() {
           const winner = otherCandidateVotes > Math.max(demVotes, repVotes)
             ? 'O' : (repPct > demPct ? 'R' : (demPct > repPct ? 'D' : 'T'));
           const signedMarginPct = signedMarginPctFromVotes(demVotes, repVotes, totalVotes);
-          const marginPctAbs = Math.abs(signedMarginPct);
+          const marginPctAbs = threeCandidateLead(demVotes,repVotes,otherCandidateVotes,totalVotes)?.pct ?? Math.abs(signedMarginPct);
           let color = '#e0e0e0';
 
           if (mode === 'flips') {
@@ -33818,7 +33867,7 @@ document.addEventListener('DOMContentLoaded', function() {
               const prevSigned = prevRow ? Number(prevRow.margin_pct || 0) : 0;
               color = colorForShiftMode(signed - prevSigned);
             } else {
-              color = colorForMarginMode(Math.abs(signed), winner === 'T' ? 'R' : winner);
+              color = colorForMarginMode(threeCandidateLead(demVotes,repVotes,otherCandidateVotes,rowTotalVotes)?.pct ?? Math.abs(signed), winner === 'T' ? 'R' : winner);
             }
 
             if (!isNaN(districtNum)) {
