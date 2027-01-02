@@ -46,7 +46,7 @@
         "margin": 50190.484582844656,
         "margin_pct": 13.934186078450535,
         "winner": "REP",
-        "color": "#ef3b2c"
+        "color": "#e93a2d"
       },
       "4": {
         "dem_votes": 116966.14789260796,
@@ -82,7 +82,7 @@
         "margin": -44039.43194602945,
         "margin_pct": -13.207237179520135,
         "winner": "DEM",
-        "color": "#6baed6"
+        "color": "#3f8fc9"
       },
       "7": {
         "dem_votes": 185606.5545156367,
@@ -94,7 +94,7 @@
         "margin": -11704.006004635274,
         "margin_pct": -2.964674552818562,
         "winner": "DEM",
-        "color": "#c6dbef"
+        "color": "#9ecae1"
       },
       "8": {
         "dem_votes": 125415.46068407284,

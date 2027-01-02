@@ -9,9 +9,9 @@
       "dem_candidate": "Kamala D. Harris / Tim Walz",
       "rep_candidate": "Donald J. Trump / JD Vance",
       "margin": -21033,
-      "margin_pct": -9.262333704713296,
+      "margin_pct": -9.00805598502726,
       "winner": "DEM",
-      "color": "#9ecae1"
+      "color": "#5b9fd0"
     },
     {
       "county": "Alamosa",
@@ -22,9 +22,9 @@
       "dem_candidate": "Kamala D. Harris / Tim Walz",
       "rep_candidate": "Donald J. Trump / JD Vance",
       "margin": 813,
-      "margin_pct": 11.135460895767704,
+      "margin_pct": 10.798246779120733,
       "winner": "REP",
-      "color": "#ef3b2c"
+      "color": "#e93a2d"
     },
     {
       "county": "Arapahoe",
@@ -35,9 +35,9 @@
       "dem_candidate": "Kamala D. Harris / Tim Walz",
       "rep_candidate": "Donald J. Trump / JD Vance",
       "margin": -65414,
-      "margin_pct": -20.69827488007695,
+      "margin_pct": -20.088382248618835,
       "winner": "DEM",
-      "color": "#3182bd"
+      "color": "#2876b5"
     },
     {
       "county": "Archuleta",
@@ -48,9 +48,9 @@
       "dem_candidate": "Kamala D. Harris / Tim Walz",
       "rep_candidate": "Donald J. Trump / JD Vance",
       "margin": 1314,
-      "margin_pct": 14.404735803551851,
+      "margin_pct": 14.042962487976915,
       "winner": "REP",
-      "color": "#ef3b2c"
+      "color": "#e93a2d"
     },
     {
       "county": "Baca",
@@ -61,7 +61,7 @@
       "dem_candidate": "Kamala D. Harris / Tim Walz",
       "rep_candidate": "Donald J. Trump / JD Vance",
       "margin": 1411,
-      "margin_pct": 71.95308516063234,
+      "margin_pct": 70.40918163672654,
       "winner": "REP",
       "color": "#67000d"
     },
@@ -74,7 +74,7 @@
       "dem_candidate": "Kamala D. Harris / Tim Walz",
       "rep_candidate": "Donald J. Trump / JD Vance",
       "margin": 851,
-      "margin_pct": 39.74778141055582,
+      "margin_pct": 38.87619917770672,
       "winner": "REP",
       "color": "#a50f15"
     },
@@ -87,7 +87,7 @@
       "dem_candidate": "Kamala D. Harris / Tim Walz",
       "rep_candidate": "Donald J. Trump / JD Vance",
       "margin": -109391,
-      "margin_pct": -57.30067519787122,
+      "margin_pct": -55.725303610726215,
       "winner": "DEM",
       "color": "#08306b"
     },
@@ -100,9 +100,9 @@
       "dem_candidate": "Kamala D. Harris / Tim Walz",
       "rep_candidate": "Donald J. Trump / JD Vance",
       "margin": -13355,
-      "margin_pct": -29.35358375277491,
+      "margin_pct": -28.50708674863388,
       "winner": "DEM",
-      "color": "#3182bd"
+      "color": "#2876b5"
     },
     {
       "county": "Chaffee",
@@ -113,9 +113,9 @@
       "dem_candidate": "Kamala D. Harris / Tim Walz",
       "rep_candidate": "Donald J. Trump / JD Vance",
       "margin": -1958,
-      "margin_pct": -13.959788963353773,
+      "margin_pct": -13.575539069541703,
       "winner": "DEM",
-      "color": "#6baed6"
+      "color": "#3f8fc9"
     },
     {
       "county": "Cheyenne",
@@ -126,7 +126,7 @@
       "dem_candidate": "Kamala D. Harris / Tim Walz",
       "rep_candidate": "Donald J. Trump / JD Vance",
       "margin": 822,
-      "margin_pct": 79.1907514450867,
+      "margin_pct": 77.91469194312796,
       "winner": "REP",
       "color": "#67000d"
     },
@@ -139,9 +139,9 @@
       "dem_candidate": "Kamala D. Harris / Tim Walz",
       "rep_candidate": "Donald J. Trump / JD Vance",
       "margin": -1012,
-      "margin_pct": -17.106152805949968,
+      "margin_pct": -16.584726319239593,
       "winner": "DEM",
-      "color": "#6baed6"
+      "color": "#3f8fc9"
     },
     {
       "county": "Conejos",
@@ -152,9 +152,9 @@
       "dem_candidate": "Kamala D. Harris / Tim Walz",
       "rep_candidate": "Donald J. Trump / JD Vance",
       "margin": 731,
-      "margin_pct": 18.34378920953576,
+      "margin_pct": 17.807551766138854,
       "winner": "REP",
-      "color": "#ef3b2c"
+      "color": "#e93a2d"
     },
     {
       "county": "Costilla",
@@ -165,9 +165,9 @@
       "dem_candidate": "Kamala D. Harris / Tim Walz",
       "rep_candidate": "Donald J. Trump / JD Vance",
       "margin": -305,
-      "margin_pct": -15.211970074812967,
+      "margin_pct": -14.663461538461538,
       "winner": "DEM",
-      "color": "#6baed6"
+      "color": "#3f8fc9"
     },
     {
       "county": "Crowley",
@@ -178,7 +178,7 @@
       "dem_candidate": "Kamala D. Harris / Tim Walz",
       "rep_candidate": "Donald J. Trump / JD Vance",
       "margin": 809,
-      "margin_pct": 48.941318814277075,
+      "margin_pct": 47.42086752637749,
       "winner": "REP",
       "color": "#67000d"
     },
@@ -191,7 +191,7 @@
       "dem_candidate": "Kamala D. Harris / Tim Walz",
       "rep_candidate": "Donald J. Trump / JD Vance",
       "margin": 1395,
-      "margin_pct": 36.9928400954654,
+      "margin_pct": 36.074476338246704,
       "winner": "REP",
       "color": "#a50f15"
     },
@@ -204,7 +204,7 @@
       "dem_candidate": "Kamala D. Harris / Tim Walz",
       "rep_candidate": "Donald J. Trump / JD Vance",
       "margin": 6918,
-      "margin_pct": 36.45273474549479,
+      "margin_pct": 35.516993531163365,
       "winner": "REP",
       "color": "#a50f15"
     },
@@ -217,7 +217,7 @@
       "dem_candidate": "Kamala D. Harris / Tim Walz",
       "rep_candidate": "Donald J. Trump / JD Vance",
       "margin": -203870,
-      "margin_pct": -57.68817204301075,
+      "margin_pct": -56.082350578649255,
       "winner": "DEM",
       "color": "#08306b"
     },
@@ -230,7 +230,7 @@
       "dem_candidate": "Kamala D. Harris / Tim Walz",
       "rep_candidate": "Donald J. Trump / JD Vance",
       "margin": 751,
-      "margin_pct": 53.604568165596,
+      "margin_pct": 52.924594785059895,
       "winner": "REP",
       "color": "#67000d"
     },
@@ -243,9 +243,9 @@
       "dem_candidate": "Kamala D. Harris / Tim Walz",
       "rep_candidate": "Donald J. Trump / JD Vance",
       "margin": 17043,
-      "margin_pct": 7.165169280960569,
+      "margin_pct": 6.987929083364768,
       "winner": "REP",
-      "color": "#fb6a4a"
+      "color": "#f7634b"
     },
     {
       "county": "Eagle",
@@ -256,9 +256,9 @@
       "dem_candidate": "Kamala D. Harris / Tim Walz",
       "rep_candidate": "Donald J. Trump / JD Vance",
       "margin": -6795,
-      "margin_pct": -25.08213059687719,
+      "margin_pct": -24.4380507103039,
       "winner": "DEM",
-      "color": "#3182bd"
+      "color": "#2876b5"
     },
     {
       "county": "El Paso",
@@ -269,9 +269,9 @@
       "dem_candidate": "Kamala D. Harris / Tim Walz",
       "rep_candidate": "Donald J. Trump / JD Vance",
       "margin": 37336,
-      "margin_pct": 10.076377081477883,
+      "margin_pct": 9.799835164546728,
       "winner": "REP",
-      "color": "#ef3b2c"
+      "color": "#f7634b"
     },
     {
       "county": "Elbert",
@@ -282,7 +282,7 @@
       "dem_candidate": "Kamala D. Harris / Tim Walz",
       "rep_candidate": "Donald J. Trump / JD Vance",
       "margin": 10441,
-      "margin_pct": 52.265104870601185,
+      "margin_pct": 51.12623641171285,
       "winner": "REP",
       "color": "#67000d"
     },
@@ -295,7 +295,7 @@
       "dem_candidate": "Kamala D. Harris / Tim Walz",
       "rep_candidate": "Donald J. Trump / JD Vance",
       "margin": 9787,
-      "margin_pct": 39.401747252304844,
+      "margin_pct": 38.42559874361994,
       "winner": "REP",
       "color": "#a50f15"
     },
@@ -308,9 +308,9 @@
       "dem_candidate": "Kamala D. Harris / Tim Walz",
       "rep_candidate": "Donald J. Trump / JD Vance",
       "margin": -635,
-      "margin_pct": -2.1437493670031396,
+      "margin_pct": -2.0904661574927577,
       "winner": "DEM",
-      "color": "#c6dbef"
+      "color": "#9ecae1"
     },
     {
       "county": "Gilpin",
@@ -321,9 +321,9 @@
       "dem_candidate": "Kamala D. Harris / Tim Walz",
       "rep_candidate": "Donald J. Trump / JD Vance",
       "margin": -525,
-      "margin_pct": -13.181019332161686,
+      "margin_pct": -12.711864406779661,
       "winner": "DEM",
-      "color": "#6baed6"
+      "color": "#3f8fc9"
     },
     {
       "county": "Grand",
@@ -334,9 +334,9 @@
       "dem_candidate": "Kamala D. Harris / Tim Walz",
       "rep_candidate": "Donald J. Trump / JD Vance",
       "margin": 79,
-      "margin_pct": 0.8259278619968635,
+      "margin_pct": 0.7992715499797652,
       "winner": "REP",
-      "color": "#fee8c8"
+      "color": "#f4c9c5"
     },
     {
       "county": "Gunnison",
@@ -347,9 +347,9 @@
       "dem_candidate": "Kamala D. Harris / Tim Walz",
       "rep_candidate": "Donald J. Trump / JD Vance",
       "margin": -3198,
-      "margin_pct": -30.238275340393344,
+      "margin_pct": -29.226832388959973,
       "winner": "DEM",
-      "color": "#08519c"
+      "color": "#2876b5"
     },
     {
       "county": "Hinsdale",
@@ -360,9 +360,9 @@
       "dem_candidate": "Kamala D. Harris / Tim Walz",
       "rep_candidate": "Donald J. Trump / JD Vance",
       "margin": 75,
-      "margin_pct": 12.73344651952462,
+      "margin_pct": 12.355848434925864,
       "winner": "REP",
-      "color": "#ef3b2c"
+      "color": "#e93a2d"
     },
     {
       "county": "Huerfano",
@@ -373,9 +373,9 @@
       "dem_candidate": "Kamala D. Harris / Tim Walz",
       "rep_candidate": "Donald J. Trump / JD Vance",
       "margin": 381,
-      "margin_pct": 8.83785664578984,
+      "margin_pct": 8.577217469608286,
       "winner": "REP",
-      "color": "#fb6a4a"
+      "color": "#f7634b"
     },
     {
       "county": "Jackson",
@@ -386,7 +386,7 @@
       "dem_candidate": "Kamala D. Harris / Tim Walz",
       "rep_candidate": "Donald J. Trump / JD Vance",
       "margin": 461,
-      "margin_pct": 57.125154894671624,
+      "margin_pct": 55.275779376498804,
       "winner": "REP",
       "color": "#67000d"
     },
@@ -399,9 +399,9 @@
       "dem_candidate": "Kamala D. Harris / Tim Walz",
       "rep_candidate": "Donald J. Trump / JD Vance",
       "margin": -70370,
-      "margin_pct": -20.02675166486425,
+      "margin_pct": -19.454489157239383,
       "winner": "DEM",
-      "color": "#3182bd"
+      "color": "#3f8fc9"
     },
     {
       "county": "Kiowa",
@@ -412,7 +412,7 @@
       "dem_candidate": "Kamala D. Harris / Tim Walz",
       "rep_candidate": "Donald J. Trump / JD Vance",
       "margin": 642,
-      "margin_pct": 75.88652482269504,
+      "margin_pct": 74.39165701042873,
       "winner": "REP",
       "color": "#67000d"
     },
@@ -425,7 +425,7 @@
       "dem_candidate": "Kamala D. Harris / Tim Walz",
       "rep_candidate": "Donald J. Trump / JD Vance",
       "margin": 2527,
-      "margin_pct": 69.44215443803242,
+      "margin_pct": 68.33423472147106,
       "winner": "REP",
       "color": "#67000d"
     },
@@ -438,9 +438,9 @@
       "dem_candidate": "Kamala D. Harris / Tim Walz",
       "rep_candidate": "Donald J. Trump / JD Vance",
       "margin": -6653,
-      "margin_pct": -19.172358145298407,
+      "margin_pct": -18.64003137958086,
       "winner": "DEM",
-      "color": "#6baed6"
+      "color": "#3f8fc9"
     },
     {
       "county": "Lake",
@@ -451,9 +451,9 @@
       "dem_candidate": "Kamala D. Harris / Tim Walz",
       "rep_candidate": "Donald J. Trump / JD Vance",
       "margin": -642,
-      "margin_pct": -17.0926517571885,
+      "margin_pct": -16.406848964988498,
       "winner": "DEM",
-      "color": "#6baed6"
+      "color": "#3f8fc9"
     },
     {
       "county": "Larimer",
@@ -464,9 +464,9 @@
       "dem_candidate": "Kamala D. Harris / Tim Walz",
       "rep_candidate": "Donald J. Trump / JD Vance",
       "margin": -39696,
-      "margin_pct": -18.121393616244248,
+      "margin_pct": -17.591533941343826,
       "winner": "DEM",
-      "color": "#6baed6"
+      "color": "#3f8fc9"
     },
     {
       "county": "Las Animas",
@@ -477,9 +477,9 @@
       "dem_candidate": "Kamala D. Harris / Tim Walz",
       "rep_candidate": "Donald J. Trump / JD Vance",
       "margin": 1052,
-      "margin_pct": 13.834823776959496,
+      "margin_pct": 13.499294238419093,
       "winner": "REP",
-      "color": "#ef3b2c"
+      "color": "#e93a2d"
     },
     {
       "county": "Lincoln",
@@ -490,7 +490,7 @@
       "dem_candidate": "Kamala D. Harris / Tim Walz",
       "rep_candidate": "Donald J. Trump / JD Vance",
       "margin": 1658,
-      "margin_pct": 65.74147501982553,
+      "margin_pct": 64.48852586542202,
       "winner": "REP",
       "color": "#67000d"
     },
@@ -503,7 +503,7 @@
       "dem_candidate": "Kamala D. Harris / Tim Walz",
       "rep_candidate": "Donald J. Trump / JD Vance",
       "margin": 5757,
-      "margin_pct": 57.84185672661509,
+      "margin_pct": 56.62994294707849,
       "winner": "REP",
       "color": "#67000d"
     },
@@ -516,7 +516,7 @@
       "dem_candidate": "Kamala D. Harris / Tim Walz",
       "rep_candidate": "Donald J. Trump / JD Vance",
       "margin": 22266,
-      "margin_pct": 24.902697624479934,
+      "margin_pct": 24.30255402750491,
       "winner": "REP",
       "color": "#cb181d"
     },
@@ -529,9 +529,9 @@
       "dem_candidate": "Kamala D. Harris / Tim Walz",
       "rep_candidate": "Donald J. Trump / JD Vance",
       "margin": 100,
-      "margin_pct": 13.623978201634879,
+      "margin_pct": 13.280212483399733,
       "winner": "REP",
-      "color": "#ef3b2c"
+      "color": "#e93a2d"
     },
     {
       "county": "Moffat",
@@ -542,7 +542,7 @@
       "dem_candidate": "Kamala D. Harris / Tim Walz",
       "rep_candidate": "Donald J. Trump / JD Vance",
       "margin": 4191,
-      "margin_pct": 64.22988505747126,
+      "margin_pct": 62.824164293209414,
       "winner": "REP",
       "color": "#67000d"
     },
@@ -555,7 +555,7 @@
       "dem_candidate": "Kamala D. Harris / Tim Walz",
       "rep_candidate": "Donald J. Trump / JD Vance",
       "margin": 3179,
-      "margin_pct": 21.530646799864545,
+      "margin_pct": 20.998744963339718,
       "winner": "REP",
       "color": "#cb181d"
     },
@@ -568,7 +568,7 @@
       "dem_candidate": "Kamala D. Harris / Tim Walz",
       "rep_candidate": "Donald J. Trump / JD Vance",
       "margin": 8350,
-      "margin_pct": 33.32269135605396,
+      "margin_pct": 32.58409427924764,
       "winner": "REP",
       "color": "#a50f15"
     },
@@ -581,7 +581,7 @@
       "dem_candidate": "Kamala D. Harris / Tim Walz",
       "rep_candidate": "Donald J. Trump / JD Vance",
       "margin": 6539,
-      "margin_pct": 49.83614053806875,
+      "margin_pct": 48.56294095803936,
       "winner": "REP",
       "color": "#67000d"
     },
@@ -594,7 +594,7 @@
       "dem_candidate": "Kamala D. Harris / Tim Walz",
       "rep_candidate": "Donald J. Trump / JD Vance",
       "margin": 2356,
-      "margin_pct": 27.130354675264854,
+      "margin_pct": 26.39480170289043,
       "winner": "REP",
       "color": "#cb181d"
     },
@@ -607,9 +607,9 @@
       "dem_candidate": "Kamala D. Harris / Tim Walz",
       "rep_candidate": "Donald J. Trump / JD Vance",
       "margin": -869,
-      "margin_pct": -21.643835616438356,
+      "margin_pct": -21.20546608101513,
       "winner": "DEM",
-      "color": "#3182bd"
+      "color": "#2876b5"
     },
     {
       "county": "Park",
@@ -620,9 +620,9 @@
       "dem_candidate": "Kamala D. Harris / Tim Walz",
       "rep_candidate": "Donald J. Trump / JD Vance",
       "margin": 1987,
-      "margin_pct": 17.028022966835206,
+      "margin_pct": 16.490995103328075,
       "winner": "REP",
-      "color": "#ef3b2c"
+      "color": "#e93a2d"
     },
     {
       "county": "Phillips",
@@ -633,7 +633,7 @@
       "dem_candidate": "Kamala D. Harris / Tim Walz",
       "rep_candidate": "Donald J. Trump / JD Vance",
       "margin": 1476,
-      "margin_pct": 64.17391304347827,
+      "margin_pct": 62.67515923566879,
       "winner": "REP",
       "color": "#67000d"
     },
@@ -646,7 +646,7 @@
       "dem_candidate": "Kamala D. Harris / Tim Walz",
       "rep_candidate": "Donald J. Trump / JD Vance",
       "margin": -4940,
-      "margin_pct": -45.221530574880994,
+      "margin_pct": -44.2295639717074,
       "winner": "DEM",
       "color": "#08306b"
     },
@@ -659,7 +659,7 @@
       "dem_candidate": "Kamala D. Harris / Tim Walz",
       "rep_candidate": "Donald J. Trump / JD Vance",
       "margin": 2606,
-      "margin_pct": 51.501976284584984,
+      "margin_pct": 50.651117589893104,
       "winner": "REP",
       "color": "#67000d"
     },
@@ -672,7 +672,7 @@
       "dem_candidate": "Kamala D. Harris / Tim Walz",
       "rep_candidate": "Donald J. Trump / JD Vance",
       "margin": 4360,
-      "margin_pct": 5.251999614532139,
+      "margin_pct": 5.12218045112782,
       "winner": "REP",
       "color": "#fcae91"
     },
@@ -685,7 +685,7 @@
       "dem_candidate": "Kamala D. Harris / Tim Walz",
       "rep_candidate": "Donald J. Trump / JD Vance",
       "margin": 2351,
-      "margin_pct": 64.8551724137931,
+      "margin_pct": 63.67822318526544,
       "winner": "REP",
       "color": "#67000d"
     },
@@ -698,7 +698,7 @@
       "dem_candidate": "Kamala D. Harris / Tim Walz",
       "rep_candidate": "Donald J. Trump / JD Vance",
       "margin": 1437,
-      "margin_pct": 23.755992726070424,
+      "margin_pct": 23.19987084275105,
       "winner": "REP",
       "color": "#cb181d"
     },
@@ -711,9 +711,9 @@
       "dem_candidate": "Kamala D. Harris / Tim Walz",
       "rep_candidate": "Donald J. Trump / JD Vance",
       "margin": -4532,
-      "margin_pct": -28.53185595567867,
+      "margin_pct": -27.744107744107744,
       "winner": "DEM",
-      "color": "#3182bd"
+      "color": "#2876b5"
     },
     {
       "county": "Saguache",
@@ -724,9 +724,9 @@
       "dem_candidate": "Kamala D. Harris / Tim Walz",
       "rep_candidate": "Donald J. Trump / JD Vance",
       "margin": -127,
-      "margin_pct": -3.870771106370009,
+      "margin_pct": -3.734195824757424,
       "winner": "DEM",
-      "color": "#c6dbef"
+      "color": "#9ecae1"
     },
     {
       "county": "San Juan",
@@ -737,7 +737,7 @@
       "dem_candidate": "Kamala D. Harris / Tim Walz",
       "rep_candidate": "Donald J. Trump / JD Vance",
       "margin": -188,
-      "margin_pct": -33.33333333333333,
+      "margin_pct": -31.918505942275043,
       "winner": "DEM",
       "color": "#08519c"
     },
@@ -750,7 +750,7 @@
       "dem_candidate": "Kamala D. Harris / Tim Walz",
       "rep_candidate": "Donald J. Trump / JD Vance",
       "margin": -2375,
-      "margin_pct": -50.71535340593637,
+      "margin_pct": -49.43796835970025,
       "winner": "DEM",
       "color": "#08306b"
     },
@@ -763,7 +763,7 @@
       "dem_candidate": "Kamala D. Harris / Tim Walz",
       "rep_candidate": "Donald J. Trump / JD Vance",
       "margin": 765,
-      "margin_pct": 57.475582268970705,
+      "margin_pct": 56.33284241531664,
       "winner": "REP",
       "color": "#67000d"
     },
@@ -776,7 +776,7 @@
       "dem_candidate": "Kamala D. Harris / Tim Walz",
       "rep_candidate": "Donald J. Trump / JD Vance",
       "margin": -6518,
-      "margin_pct": -38.32764906503587,
+      "margin_pct": -37.15018523795953,
       "winner": "DEM",
       "color": "#08519c"
     },
@@ -789,7 +789,7 @@
       "dem_candidate": "Kamala D. Harris / Tim Walz",
       "rep_candidate": "Donald J. Trump / JD Vance",
       "margin": 5791,
-      "margin_pct": 36.37334338295333,
+      "margin_pct": 35.44497490512914,
       "winner": "REP",
       "color": "#a50f15"
     },
@@ -802,7 +802,7 @@
       "dem_candidate": "Kamala D. Harris / Tim Walz",
       "rep_candidate": "Donald J. Trump / JD Vance",
       "margin": 2107,
-      "margin_pct": 76.20253164556962,
+      "margin_pct": 75.08909479686386,
       "winner": "REP",
       "color": "#67000d"
     },
@@ -815,7 +815,7 @@
       "dem_candidate": "Kamala D. Harris / Tim Walz",
       "rep_candidate": "Donald J. Trump / JD Vance",
       "margin": 37717,
-      "margin_pct": 21.52538793866032,
+      "margin_pct": 20.96308935588397,
       "winner": "REP",
       "color": "#cb181d"
     },
@@ -828,7 +828,7 @@
       "dem_candidate": "Kamala D. Harris / Tim Walz",
       "rep_candidate": "Donald J. Trump / JD Vance",
       "margin": 3049,
-      "margin_pct": 66.7907995618839,
+      "margin_pct": 65.38708985631567,
       "winner": "REP",
       "color": "#67000d"
     }

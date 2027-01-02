@@ -9,9 +9,9 @@
       "dem_candidate": "Ken Salazar",
       "rep_candidate": "Pete Coors",
       "margin": -20659,
-      "margin_pct": -15.705130641691309,
+      "margin_pct": -15.305003630113646,
       "winner": "DEM",
-      "color": "#6baed6"
+      "color": "#3f8fc9"
     },
     {
       "county": "Alamosa",
@@ -22,9 +22,9 @@
       "dem_candidate": "Ken Salazar",
       "rep_candidate": "Pete Coors",
       "margin": -1779,
-      "margin_pct": -29.187858900738313,
+      "margin_pct": -28.716707021791766,
       "winner": "DEM",
-      "color": "#3182bd"
+      "color": "#2876b5"
     },
     {
       "county": "Arapahoe",
@@ -35,9 +35,9 @@
       "dem_candidate": "Ken Salazar",
       "rep_candidate": "Pete Coors",
       "margin": -14297,
-      "margin_pct": -6.321826374180311,
+      "margin_pct": -6.2063456921961615,
       "winner": "DEM",
-      "color": "#9ecae1"
+      "color": "#5b9fd0"
     },
     {
       "county": "Archuleta",
@@ -48,9 +48,9 @@
       "dem_candidate": "Ken Salazar",
       "rep_candidate": "Pete Coors",
       "margin": 520,
-      "margin_pct": 9.315657470440703,
+      "margin_pct": 9.001211701575212,
       "winner": "REP",
-      "color": "#fb6a4a"
+      "color": "#f7634b"
     },
     {
       "county": "Baca",
@@ -61,9 +61,9 @@
       "dem_candidate": "Ken Salazar",
       "rep_candidate": "Pete Coors",
       "margin": 400,
-      "margin_pct": 19.083969465648856,
+      "margin_pct": 18.6219739292365,
       "winner": "REP",
-      "color": "#ef3b2c"
+      "color": "#e93a2d"
     },
     {
       "county": "Bent",
@@ -74,9 +74,9 @@
       "dem_candidate": "Ken Salazar",
       "rep_candidate": "Pete Coors",
       "margin": -162,
-      "margin_pct": -7.766059443911794,
+      "margin_pct": -7.5524475524475525,
       "winner": "DEM",
-      "color": "#9ecae1"
+      "color": "#5b9fd0"
     },
     {
       "county": "Boulder",
@@ -87,7 +87,7 @@
       "dem_candidate": "Ken Salazar",
       "rep_candidate": "Pete Coors",
       "margin": -58581,
-      "margin_pct": -37.94573166387055,
+      "margin_pct": -37.214606070616334,
       "winner": "DEM",
       "color": "#08519c"
     },
@@ -100,9 +100,9 @@
       "dem_candidate": "Ken Salazar",
       "rep_candidate": "Pete Coors",
       "margin": -1352,
-      "margin_pct": -6.001420454545454,
+      "margin_pct": -5.882097019795519,
       "winner": "DEM",
-      "color": "#9ecae1"
+      "color": "#5b9fd0"
     },
     {
       "county": "Chaffee",
@@ -113,9 +113,9 @@
       "dem_candidate": "Ken Salazar",
       "rep_candidate": "Pete Coors",
       "margin": 57,
-      "margin_pct": 0.6694069289489137,
+      "margin_pct": 0.6550971152741064,
       "winner": "REP",
-      "color": "#fee8c8"
+      "color": "#f4c9c5"
     },
     {
       "county": "Cheyenne",
@@ -126,7 +126,7 @@
       "dem_candidate": "Ken Salazar",
       "rep_candidate": "Pete Coors",
       "margin": 432,
-      "margin_pct": 39.56043956043956,
+      "margin_pct": 38.297872340425535,
       "winner": "REP",
       "color": "#a50f15"
     },
@@ -139,9 +139,9 @@
       "dem_candidate": "Ken Salazar",
       "rep_candidate": "Pete Coors",
       "margin": -933,
-      "margin_pct": -17.198156682027648,
+      "margin_pct": -16.699480937891533,
       "winner": "DEM",
-      "color": "#6baed6"
+      "color": "#3f8fc9"
     },
     {
       "county": "Conejos",
@@ -152,7 +152,7 @@
       "dem_candidate": "Ken Salazar",
       "rep_candidate": "Pete Coors",
       "margin": -1447,
-      "margin_pct": -38.06892922915022,
+      "margin_pct": -37.457934247993784,
       "winner": "DEM",
       "color": "#08519c"
     },
@@ -165,7 +165,7 @@
       "dem_candidate": "Ken Salazar",
       "rep_candidate": "Pete Coors",
       "margin": -991,
-      "margin_pct": -57.11815561959654,
+      "margin_pct": -55.17817371937639,
       "winner": "DEM",
       "color": "#08306b"
     },
@@ -178,9 +178,9 @@
       "dem_candidate": "Ken Salazar",
       "rep_candidate": "Pete Coors",
       "margin": 215,
-      "margin_pct": 15.024458420684836,
+      "margin_pct": 14.546684709066307,
       "winner": "REP",
-      "color": "#ef3b2c"
+      "color": "#e93a2d"
     },
     {
       "county": "Custer",
@@ -191,7 +191,7 @@
       "dem_candidate": "Ken Salazar",
       "rep_candidate": "Pete Coors",
       "margin": 547,
-      "margin_pct": 23.266695023394302,
+      "margin_pct": 22.753743760399335,
       "winner": "REP",
       "color": "#cb181d"
     },
@@ -204,7 +204,7 @@
       "dem_candidate": "Ken Salazar",
       "rep_candidate": "Pete Coors",
       "margin": 3538,
-      "margin_pct": 25.904231951969543,
+      "margin_pct": 25.11535458223894,
       "winner": "REP",
       "color": "#cb181d"
     },
@@ -217,7 +217,7 @@
       "dem_candidate": "Ken Salazar",
       "rep_candidate": "Pete Coors",
       "margin": -109188,
-      "margin_pct": -47.47882350894891,
+      "margin_pct": -46.7038513525074,
       "winner": "DEM",
       "color": "#08306b"
     },
@@ -230,9 +230,9 @@
       "dem_candidate": "Ken Salazar",
       "rep_candidate": "Pete Coors",
       "margin": 83,
-      "margin_pct": 7.6923076923076925,
+      "margin_pct": 7.364685004436557,
       "winner": "REP",
-      "color": "#fb6a4a"
+      "color": "#f7634b"
     },
     {
       "county": "Douglas",
@@ -243,7 +243,7 @@
       "dem_candidate": "Ken Salazar",
       "rep_candidate": "Pete Coors",
       "margin": 27489,
-      "margin_pct": 23.22902846905923,
+      "margin_pct": 22.90845451893829,
       "winner": "REP",
       "color": "#cb181d"
     },
@@ -256,9 +256,9 @@
       "dem_candidate": "Ken Salazar",
       "rep_candidate": "Pete Coors",
       "margin": -2472,
-      "margin_pct": -13.928329952670722,
+      "margin_pct": -13.593621116304647,
       "winner": "DEM",
-      "color": "#6baed6"
+      "color": "#3f8fc9"
     },
     {
       "county": "El Paso",
@@ -269,9 +269,9 @@
       "dem_candidate": "Ken Salazar",
       "rep_candidate": "Pete Coors",
       "margin": 70040,
-      "margin_pct": 30.07996701682657,
+      "margin_pct": 29.339935237664367,
       "winner": "REP",
-      "color": "#a50f15"
+      "color": "#cb181d"
     },
     {
       "county": "Elbert",
@@ -282,7 +282,7 @@
       "dem_candidate": "Ken Salazar",
       "rep_candidate": "Pete Coors",
       "margin": 3980,
-      "margin_pct": 36.26754146163659,
+      "margin_pct": 35.4470965443534,
       "winner": "REP",
       "color": "#a50f15"
     },
@@ -295,7 +295,7 @@
       "dem_candidate": "Ken Salazar",
       "rep_candidate": "Pete Coors",
       "margin": 3903,
-      "margin_pct": 21.672497084790937,
+      "margin_pct": 21.03249447647788,
       "winner": "REP",
       "color": "#cb181d"
     },
@@ -308,9 +308,9 @@
       "dem_candidate": "Ken Salazar",
       "rep_candidate": "Pete Coors",
       "margin": -119,
-      "margin_pct": -0.6010404565887165,
+      "margin_pct": -0.5817648496700073,
       "winner": "DEM",
-      "color": "#e1f5fe"
+      "color": "#c7ddf0"
     },
     {
       "county": "Gilpin",
@@ -321,9 +321,9 @@
       "dem_candidate": "Ken Salazar",
       "rep_candidate": "Pete Coors",
       "margin": -594,
-      "margin_pct": -19.565217391304348,
+      "margin_pct": -18.72045382918374,
       "winner": "DEM",
-      "color": "#6baed6"
+      "color": "#3f8fc9"
     },
     {
       "county": "Grand",
@@ -334,7 +334,7 @@
       "dem_candidate": "Ken Salazar",
       "rep_candidate": "Pete Coors",
       "margin": 229,
-      "margin_pct": 3.116070213634508,
+      "margin_pct": 3.0351225977468523,
       "winner": "REP",
       "color": "#fcae91"
     },
@@ -347,9 +347,9 @@
       "dem_candidate": "Ken Salazar",
       "rep_candidate": "Pete Coors",
       "margin": -2408,
-      "margin_pct": -29.538763493621197,
+      "margin_pct": -28.845232390991853,
       "winner": "DEM",
-      "color": "#3182bd"
+      "color": "#2876b5"
     },
     {
       "county": "Hinsdale",
@@ -360,7 +360,7 @@
       "dem_candidate": "Ken Salazar",
       "rep_candidate": "Pete Coors",
       "margin": 17,
-      "margin_pct": 2.9565217391304346,
+      "margin_pct": 2.828618968386023,
       "winner": "REP",
       "color": "#fcae91"
     },
@@ -373,9 +373,9 @@
       "dem_candidate": "Ken Salazar",
       "rep_candidate": "Pete Coors",
       "margin": -605,
-      "margin_pct": -18.151815181518153,
+      "margin_pct": -17.659077641564508,
       "winner": "DEM",
-      "color": "#6baed6"
+      "color": "#3f8fc9"
     },
     {
       "county": "Jackson",
@@ -386,7 +386,7 @@
       "dem_candidate": "Ken Salazar",
       "rep_candidate": "Pete Coors",
       "margin": 195,
-      "margin_pct": 21.69076751946607,
+      "margin_pct": 20.945220193340493,
       "winner": "REP",
       "color": "#cb181d"
     },
@@ -399,9 +399,9 @@
       "dem_candidate": "Ken Salazar",
       "rep_candidate": "Pete Coors",
       "margin": -10496,
-      "margin_pct": -3.966862187821249,
+      "margin_pct": -3.886630081391129,
       "winner": "DEM",
-      "color": "#c6dbef"
+      "color": "#9ecae1"
     },
     {
       "county": "Kiowa",
@@ -412,7 +412,7 @@
       "dem_candidate": "Ken Salazar",
       "rep_candidate": "Pete Coors",
       "margin": 279,
-      "margin_pct": 32.105868814729575,
+      "margin_pct": 31.348314606741575,
       "winner": "REP",
       "color": "#a50f15"
     },
@@ -425,7 +425,7 @@
       "dem_candidate": "Ken Salazar",
       "rep_candidate": "Pete Coors",
       "margin": 1178,
-      "margin_pct": 34.749262536873154,
+      "margin_pct": 33.94812680115274,
       "winner": "REP",
       "color": "#a50f15"
     },
@@ -438,9 +438,9 @@
       "dem_candidate": "Ken Salazar",
       "rep_candidate": "Pete Coors",
       "margin": -3428,
-      "margin_pct": -13.963340122199593,
+      "margin_pct": -13.661724852542642,
       "winner": "DEM",
-      "color": "#6baed6"
+      "color": "#3f8fc9"
     },
     {
       "county": "Lake",
@@ -451,9 +451,9 @@
       "dem_candidate": "Ken Salazar",
       "rep_candidate": "Pete Coors",
       "margin": -716,
-      "margin_pct": -25.211267605633804,
+      "margin_pct": -24.271186440677965,
       "winner": "DEM",
-      "color": "#3182bd"
+      "color": "#2876b5"
     },
     {
       "county": "Larimer",
@@ -464,9 +464,9 @@
       "dem_candidate": "Ken Salazar",
       "rep_candidate": "Pete Coors",
       "margin": -5607,
-      "margin_pct": -3.9822160353974763,
+      "margin_pct": -3.8792298272438583,
       "winner": "DEM",
-      "color": "#c6dbef"
+      "color": "#9ecae1"
     },
     {
       "county": "Las Animas",
@@ -477,9 +477,9 @@
       "dem_candidate": "Ken Salazar",
       "rep_candidate": "Pete Coors",
       "margin": -1133,
-      "margin_pct": -17.61231151873154,
+      "margin_pct": -17.081260364842453,
       "winner": "DEM",
-      "color": "#6baed6"
+      "color": "#3f8fc9"
     },
     {
       "county": "Lincoln",
@@ -490,7 +490,7 @@
       "dem_candidate": "Ken Salazar",
       "rep_candidate": "Pete Coors",
       "margin": 898,
-      "margin_pct": 39.699381078691424,
+      "margin_pct": 38.857637386412804,
       "winner": "REP",
       "color": "#a50f15"
     },
@@ -503,7 +503,7 @@
       "dem_candidate": "Ken Salazar",
       "rep_candidate": "Pete Coors",
       "margin": 2301,
-      "margin_pct": 26.978543791769262,
+      "margin_pct": 26.417910447761194,
       "winner": "REP",
       "color": "#cb181d"
     },
@@ -516,7 +516,7 @@
       "dem_candidate": "Ken Salazar",
       "rep_candidate": "Pete Coors",
       "margin": 16362,
-      "margin_pct": 27.36211913441921,
+      "margin_pct": 26.716958949740377,
       "winner": "REP",
       "color": "#cb181d"
     },
@@ -529,9 +529,9 @@
       "dem_candidate": "Ken Salazar",
       "rep_candidate": "Pete Coors",
       "margin": -71,
-      "margin_pct": -11.735537190082644,
+      "margin_pct": -11.582381729200652,
       "winner": "DEM",
-      "color": "#6baed6"
+      "color": "#3f8fc9"
     },
     {
       "county": "Moffat",
@@ -542,7 +542,7 @@
       "dem_candidate": "Ken Salazar",
       "rep_candidate": "Pete Coors",
       "margin": 1528,
-      "margin_pct": 27.985347985347985,
+      "margin_pct": 26.835265191429574,
       "winner": "REP",
       "color": "#cb181d"
     },
@@ -555,9 +555,9 @@
       "dem_candidate": "Ken Salazar",
       "rep_candidate": "Pete Coors",
       "margin": 951,
-      "margin_pct": 9.059731351814804,
+      "margin_pct": 8.764169200995301,
       "winner": "REP",
-      "color": "#fb6a4a"
+      "color": "#f7634b"
     },
     {
       "county": "Montrose",
@@ -568,9 +568,9 @@
       "dem_candidate": "Ken Salazar",
       "rep_candidate": "Pete Coors",
       "margin": 4830,
-      "margin_pct": 30.11973060613619,
+      "margin_pct": 29.308252427184467,
       "winner": "REP",
-      "color": "#a50f15"
+      "color": "#cb181d"
     },
     {
       "county": "Morgan",
@@ -581,9 +581,9 @@
       "dem_candidate": "Ken Salazar",
       "rep_candidate": "Pete Coors",
       "margin": 1807,
-      "margin_pct": 18.661571826913146,
+      "margin_pct": 18.221236260966016,
       "winner": "REP",
-      "color": "#ef3b2c"
+      "color": "#e93a2d"
     },
     {
       "county": "Otero",
@@ -594,9 +594,9 @@
       "dem_candidate": "Ken Salazar",
       "rep_candidate": "Pete Coors",
       "margin": 74,
-      "margin_pct": 0.9249999999999999,
+      "margin_pct": 0.9038719921827287,
       "winner": "REP",
-      "color": "#fee8c8"
+      "color": "#f4c9c5"
     },
     {
       "county": "Ouray",
@@ -607,9 +607,9 @@
       "dem_candidate": "Ken Salazar",
       "rep_candidate": "Pete Coors",
       "margin": 17,
-      "margin_pct": 0.6422364941443143,
+      "margin_pct": 0.6300963676797628,
       "winner": "REP",
-      "color": "#fee8c8"
+      "color": "#f4c9c5"
     },
     {
       "county": "Park",
@@ -620,9 +620,9 @@
       "dem_candidate": "Ken Salazar",
       "rep_candidate": "Pete Coors",
       "margin": 635,
-      "margin_pct": 7.91080104646817,
+      "margin_pct": 7.644155531479475,
       "winner": "REP",
-      "color": "#fb6a4a"
+      "color": "#f7634b"
     },
     {
       "county": "Phillips",
@@ -633,7 +633,7 @@
       "dem_candidate": "Ken Salazar",
       "rep_candidate": "Pete Coors",
       "margin": 639,
-      "margin_pct": 28.437917222963954,
+      "margin_pct": 27.964989059080963,
       "winner": "REP",
       "color": "#cb181d"
     },
@@ -646,7 +646,7 @@
       "dem_candidate": "Ken Salazar",
       "rep_candidate": "Pete Coors",
       "margin": -3352,
-      "margin_pct": -37.58690289302534,
+      "margin_pct": -36.83111745961982,
       "winner": "DEM",
       "color": "#08519c"
     },
@@ -659,9 +659,9 @@
       "dem_candidate": "Ken Salazar",
       "rep_candidate": "Pete Coors",
       "margin": 641,
-      "margin_pct": 13.889490790899242,
+      "margin_pct": 13.571882278213,
       "winner": "REP",
-      "color": "#ef3b2c"
+      "color": "#e93a2d"
     },
     {
       "county": "Pueblo",
@@ -672,9 +672,9 @@
       "dem_candidate": "Ken Salazar",
       "rep_candidate": "Pete Coors",
       "margin": -13527,
-      "margin_pct": -20.543077133354597,
+      "margin_pct": -20.133359131974935,
       "winner": "DEM",
-      "color": "#3182bd"
+      "color": "#2876b5"
     },
     {
       "county": "Rio Blanco",
@@ -685,7 +685,7 @@
       "dem_candidate": "Ken Salazar",
       "rep_candidate": "Pete Coors",
       "margin": 1133,
-      "margin_pct": 39.40869565217391,
+      "margin_pct": 37.94373744139317,
       "winner": "REP",
       "color": "#a50f15"
     },
@@ -698,9 +698,9 @@
       "dem_candidate": "Ken Salazar",
       "rep_candidate": "Pete Coors",
       "margin": -283,
-      "margin_pct": -5.216589861751152,
+      "margin_pct": -5.102776776054814,
       "winner": "DEM",
-      "color": "#c6dbef"
+      "color": "#9ecae1"
     },
     {
       "county": "Routt",
@@ -711,9 +711,9 @@
       "dem_candidate": "Ken Salazar",
       "rep_candidate": "Pete Coors",
       "margin": -2249,
-      "margin_pct": -19.9149915877092,
+      "margin_pct": -19.381247845570492,
       "winner": "DEM",
-      "color": "#6baed6"
+      "color": "#3f8fc9"
     },
     {
       "county": "Saguache",
@@ -724,7 +724,7 @@
       "dem_candidate": "Ken Salazar",
       "rep_candidate": "Pete Coors",
       "margin": -928,
-      "margin_pct": -34.29416112342942,
+      "margin_pct": -33.297452457839974,
       "winner": "DEM",
       "color": "#08519c"
     },
@@ -737,7 +737,7 @@
       "dem_candidate": "Ken Salazar",
       "rep_candidate": "Pete Coors",
       "margin": -170,
-      "margin_pct": -36.17021276595745,
+      "margin_pct": -34.83606557377049,
       "winner": "DEM",
       "color": "#08519c"
     },
@@ -750,7 +750,7 @@
       "dem_candidate": "Ken Salazar",
       "rep_candidate": "Pete Coors",
       "margin": -1856,
-      "margin_pct": -48.082901554404145,
+      "margin_pct": -46.73885671115588,
       "winner": "DEM",
       "color": "#08306b"
     },
@@ -763,7 +763,7 @@
       "dem_candidate": "Ken Salazar",
       "rep_candidate": "Pete Coors",
       "margin": 288,
-      "margin_pct": 21.951219512195124,
+      "margin_pct": 21.44452717795979,
       "winner": "REP",
       "color": "#cb181d"
     },
@@ -776,9 +776,9 @@
       "dem_candidate": "Ken Salazar",
       "rep_candidate": "Pete Coors",
       "margin": -3183,
-      "margin_pct": -24.06441369925153,
+      "margin_pct": -23.46479911537044,
       "winner": "DEM",
-      "color": "#3182bd"
+      "color": "#2876b5"
     },
     {
       "county": "Teller",
@@ -789,7 +789,7 @@
       "dem_candidate": "Ken Salazar",
       "rep_candidate": "Pete Coors",
       "margin": 3877,
-      "margin_pct": 34.137536321211584,
+      "margin_pct": 33.066098081023455,
       "winner": "REP",
       "color": "#a50f15"
     },
@@ -802,7 +802,7 @@
       "dem_candidate": "Ken Salazar",
       "rep_candidate": "Pete Coors",
       "margin": 975,
-      "margin_pct": 39.65026433509557,
+      "margin_pct": 38.70583564906709,
       "winner": "REP",
       "color": "#a50f15"
     },
@@ -815,9 +815,9 @@
       "dem_candidate": "Ken Salazar",
       "rep_candidate": "Pete Coors",
       "margin": 10666,
-      "margin_pct": 12.503223688837831,
+      "margin_pct": 12.197241726322531,
       "winner": "REP",
-      "color": "#ef3b2c"
+      "color": "#e93a2d"
     },
     {
       "county": "Yuma",
@@ -828,7 +828,7 @@
       "dem_candidate": "Ken Salazar",
       "rep_candidate": "Pete Coors",
       "margin": 1422,
-      "margin_pct": 32.33287858117326,
+      "margin_pct": 31.6,
       "winner": "REP",
       "color": "#a50f15"
     }

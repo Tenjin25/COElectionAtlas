@@ -2,6 +2,7 @@
 """Build 2026 unofficial county contest slices from Colorado's ENR detail TXT."""
 
 from __future__ import annotations
+from apply_nc_party_colors import color_for_row
 
 import argparse
 import json
@@ -125,9 +126,8 @@ def parse_contest(lines: list[str], config: dict[str, str]) -> list[dict[str, ob
         rep_votes = votes[config["rep_candidate"]]
         total_votes = sum(votes.values())
         other_votes = total_votes - dem_votes - rep_votes
-        major_party_total = dem_votes + rep_votes
         margin = rep_votes - dem_votes
-        margin_pct = (margin / major_party_total * 100) if major_party_total else 0.0
+        margin_pct = (margin / total_votes * 100) if total_votes else 0.0
         winner = "REP" if margin > 0 else ("DEM" if margin < 0 else "TIE")
 
         rows.append(
@@ -142,7 +142,7 @@ def parse_contest(lines: list[str], config: dict[str, str]) -> list[dict[str, ob
                 "margin": margin,
                 "margin_pct": margin_pct,
                 "winner": winner,
-                "color": "D" if winner == "DEM" else ("R" if winner == "REP" else "T"),
+                "color": color_for_row({"winner": winner, "margin_pct": margin_pct}),
             }
         )
 

@@ -59,7 +59,12 @@
         "other_candidate": "Bill Hare",
         "other_candidate_party": "FWD",
         "other_candidate_votes": 718,
-        "color": "#08306b"
+        "color": "#08306b",
+        "winner_margin_votes": 25977,
+        "winner_margin_pct": 71.62709901563404,
+        "winner_candidate": "Cecelia Espenoza",
+        "winner_votes": 30763,
+        "winner_party": "DEM"
       },
       "5": {
         "dem_votes": 31851,
@@ -98,7 +103,12 @@
         "other_candidate": "Jeff Wilson",
         "other_candidate_party": "LBR",
         "other_candidate_votes": 3439,
-        "color": "#08306b"
+        "color": "#08306b",
+        "winner_margin_votes": 19368,
+        "winner_margin_pct": 73.79410195839367,
+        "winner_candidate": "Jennifer Bacon",
+        "winner_votes": 22807,
+        "winner_party": "DEM"
       },
       "8": {
         "dem_votes": 38726,
@@ -113,7 +123,12 @@
         "other_candidate": "Jesse Lashawn Parris",
         "other_candidate_party": "UNI",
         "other_candidate_votes": 616,
-        "color": "#08306b"
+        "color": "#08306b",
+        "winner_margin_votes": 34967,
+        "winner_margin_pct": 81.12804807313056,
+        "winner_candidate": "Lindsay Gilchrist",
+        "winner_votes": 38726,
+        "winner_party": "DEM"
       },
       "9": {
         "dem_votes": 27182,
@@ -173,7 +188,7 @@
         "margin": -8572,
         "margin_pct": -18.072949609951507,
         "winner": "DEM",
-        "color": "#6baed6"
+        "color": "#3f8fc9"
       },
       "14": {
         "dem_votes": 23923,
@@ -185,7 +200,7 @@
         "margin": 3403,
         "margin_pct": 6.640129563503678,
         "winner": "REP",
-        "color": "#fb6a4a"
+        "color": "#f7634b"
       },
       "15": {
         "dem_votes": 19025,
@@ -200,7 +215,12 @@
         "other_candidate": "Doug Jones",
         "other_candidate_party": "LBR",
         "other_candidate_votes": 1394,
-        "color": "#c6dbef"
+        "color": "#9ecae1",
+        "winner_margin_votes": 551,
+        "winner_margin_pct": 1.4167073766487541,
+        "winner_candidate": "Jeff K. Livingston",
+        "winner_votes": 19025,
+        "winner_party": "DEM"
       },
       "16": {
         "dem_votes": 19963,
@@ -215,7 +235,12 @@
         "other_candidate": "John C Hjersman",
         "other_candidate_party": "LBR",
         "other_candidate_votes": 855,
-        "color": "#6baed6"
+        "color": "#3f8fc9",
+        "winner_margin_votes": 5383,
+        "winner_margin_pct": 15.207073845979998,
+        "winner_candidate": "Steph Vigil",
+        "winner_votes": 19963,
+        "winner_party": "DEM"
       },
       "17": {
         "dem_votes": 13885,
@@ -230,7 +255,12 @@
         "other_candidate": "John Michael Angle",
         "other_candidate_party": "LBR",
         "other_candidate_votes": 639,
-        "color": "#08519c"
+        "color": "#08519c",
+        "winner_margin_votes": 7012,
+        "winner_margin_pct": 32.77094919848577,
+        "winner_candidate": "Regina English",
+        "winner_votes": 13885,
+        "winner_party": "DEM"
       },
       "18": {
         "dem_votes": 24597,
@@ -242,7 +272,7 @@
         "margin": -8081,
         "margin_pct": -19.655583392114416,
         "winner": "DEM",
-        "color": "#6baed6"
+        "color": "#3f8fc9"
       },
       "19": {
         "dem_votes": 30093,
@@ -254,7 +284,7 @@
         "margin": -8529,
         "margin_pct": -16.510831058714214,
         "winner": "DEM",
-        "color": "#6baed6"
+        "color": "#3f8fc9"
       },
       "20": {
         "dem_votes": 0,
@@ -278,7 +308,7 @@
         "margin": -538,
         "margin_pct": -2.270808711801452,
         "winner": "DEM",
-        "color": "#c6dbef"
+        "color": "#9ecae1"
       },
       "22": {
         "dem_votes": 19174,
@@ -305,7 +335,12 @@
         "other_candidate": "Ross Metler",
         "other_candidate_party": "LBR",
         "other_candidate_votes": 11780,
-        "color": "#08306b"
+        "color": "#08306b",
+        "winner_margin_votes": 18377,
+        "winner_margin_pct": 43.82049264372749,
+        "winner_candidate": "Alexis Hoffkling",
+        "winner_votes": 30157,
+        "winner_party": "DEM"
       },
       "24": {
         "dem_votes": 30322,
@@ -317,7 +352,7 @@
         "margin": -13189,
         "margin_pct": -27.792645664313557,
         "winner": "DEM",
-        "color": "#3182bd"
+        "color": "#2876b5"
       },
       "25": {
         "dem_votes": 30074,
@@ -329,7 +364,7 @@
         "margin": -7221,
         "margin_pct": -13.643320044589718,
         "winner": "DEM",
-        "color": "#6baed6"
+        "color": "#3f8fc9"
       },
       "26": {
         "dem_votes": 23883,
@@ -341,7 +376,7 @@
         "margin": -7195,
         "margin_pct": -17.734342264178846,
         "winner": "DEM",
-        "color": "#6baed6"
+        "color": "#3f8fc9"
       },
       "27": {
         "dem_votes": 30046,
@@ -353,7 +388,7 @@
         "margin": -13033,
         "margin_pct": -27.69502114367071,
         "winner": "DEM",
-        "color": "#3182bd"
+        "color": "#2876b5"
       },
       "28": {
         "dem_votes": 28905,
@@ -377,7 +412,7 @@
         "margin": -12841,
         "margin_pct": -29.27123937176594,
         "winner": "DEM",
-        "color": "#3182bd"
+        "color": "#2876b5"
       },
       "30": {
         "dem_votes": 25604,
@@ -437,7 +472,7 @@
         "margin": -8608,
         "margin_pct": -23.174671548567733,
         "winner": "DEM",
-        "color": "#3182bd"
+        "color": "#2876b5"
       },
       "35": {
         "dem_votes": 21565,
@@ -464,7 +499,12 @@
         "other_candidate": "Andrew Gibson",
         "other_candidate_party": "LBR",
         "other_candidate_votes": 683,
-        "color": "#08306b"
+        "color": "#08306b",
+        "winner_margin_votes": 13756,
+        "winner_margin_pct": 47.6695429185293,
+        "winner_candidate": "Michael Carter",
+        "winner_votes": 20965,
+        "winner_party": "DEM"
       },
       "37": {
         "dem_votes": 25410,
@@ -476,7 +516,7 @@
         "margin": -9507,
         "margin_pct": -23.01212693341079,
         "winner": "DEM",
-        "color": "#3182bd"
+        "color": "#2876b5"
       },
       "38": {
         "dem_votes": 28335,
@@ -503,7 +543,7 @@
         "margin": 4286,
         "margin_pct": 7.765055438799913,
         "winner": "REP",
-        "color": "#fb6a4a"
+        "color": "#f7634b"
       },
       "40": {
         "dem_votes": 23499,
@@ -551,7 +591,7 @@
         "margin": -6431,
         "margin_pct": -13.54265377892897,
         "winner": "DEM",
-        "color": "#6baed6"
+        "color": "#3f8fc9"
       },
       "44": {
         "dem_votes": 20836,
@@ -566,7 +606,12 @@
         "other_candidate": "John H Sutton",
         "other_candidate_party": "LBR",
         "other_candidate_votes": 1037,
-        "color": "#fcae91"
+        "color": "#fcae91",
+        "winner_margin_votes": 2328,
+        "winner_margin_pct": 5.169083198259209,
+        "winner_candidate": "Anthony Hartsook",
+        "winner_votes": 23164,
+        "winner_party": "REP"
       },
       "45": {
         "dem_votes": 21296,
@@ -581,7 +626,12 @@
         "other_candidate": "Caryn Ann Harlos",
         "other_candidate_party": "LBR",
         "other_candidate_votes": 1030,
-        "color": "#ef3b2c"
+        "color": "#e93a2d",
+        "winner_margin_votes": 6519,
+        "winner_margin_pct": 13.001336231826249,
+        "winner_candidate": "Max Brooks",
+        "winner_votes": 27815,
+        "winner_party": "REP"
       },
       "46": {
         "dem_votes": 21434,
@@ -593,7 +643,7 @@
         "margin": -5038,
         "margin_pct": -13.317472905101772,
         "winner": "DEM",
-        "color": "#6baed6"
+        "color": "#3f8fc9"
       },
       "47": {
         "dem_votes": 13629,
@@ -620,7 +670,12 @@
         "other_candidate": "Eric E. Joss",
         "other_candidate_party": "LBR",
         "other_candidate_votes": 1036,
-        "color": "#fb6a4a"
+        "color": "#f7634b",
+        "winner_margin_votes": 3517,
+        "winner_margin_pct": 9.540731899194315,
+        "winner_candidate": "Carlos Barron",
+        "winner_votes": 19672,
+        "winner_party": "REP"
       },
       "49": {
         "dem_votes": 35144,
@@ -644,7 +699,7 @@
         "margin": -4439,
         "margin_pct": -20.685959271168276,
         "winner": "DEM",
-        "color": "#3182bd"
+        "color": "#2876b5"
       },
       "51": {
         "dem_votes": 24425,
@@ -656,7 +711,7 @@
         "margin": -1344,
         "margin_pct": -2.8291163221487814,
         "winner": "DEM",
-        "color": "#c6dbef"
+        "color": "#9ecae1"
       },
       "52": {
         "dem_votes": 31282,
@@ -671,7 +726,12 @@
         "other_candidate": "Steve Yurash",
         "other_candidate_party": "CCP",
         "other_candidate_votes": 13003,
-        "color": "#08306b"
+        "color": "#08306b",
+        "winner_margin_votes": 18279,
+        "winner_margin_pct": 41.27582702946822,
+        "winner_candidate": "Yara Zokaie",
+        "winner_votes": 31282,
+        "winner_party": "DEM"
       },
       "53": {
         "dem_votes": 31491,
@@ -707,7 +767,7 @@
         "margin": 7424,
         "margin_pct": 17.87881706964647,
         "winner": "REP",
-        "color": "#ef3b2c"
+        "color": "#e93a2d"
       },
       "56": {
         "dem_votes": 0,
@@ -722,7 +782,12 @@
         "other_candidate": "Amy L. Lunde",
         "other_candidate_party": "LBR",
         "other_candidate_votes": 10597,
-        "color": "#67000d"
+        "color": "#67000d",
+        "winner_margin_votes": 23557,
+        "winner_margin_pct": 52.64016446559854,
+        "winner_candidate": "Chris Richardson",
+        "winner_votes": 34154,
+        "winner_party": "REP"
       },
       "57": {
         "dem_votes": 23366,
@@ -734,7 +799,7 @@
         "margin": -8885,
         "margin_pct": -23.47610114408011,
         "winner": "DEM",
-        "color": "#3182bd"
+        "color": "#2876b5"
       },
       "58": {
         "dem_votes": 0,
@@ -758,7 +823,7 @@
         "margin": -8471,
         "margin_pct": -18.259220140969543,
         "winner": "DEM",
-        "color": "#6baed6"
+        "color": "#3f8fc9"
       },
       "60": {
         "dem_votes": 14784,
@@ -785,7 +850,12 @@
         "other_candidate": "Kevin Gulbranson",
         "other_candidate_party": "LBR",
         "other_candidate_votes": 826,
-        "color": "#3182bd"
+        "color": "#2876b5",
+        "winner_margin_votes": 8720,
+        "winner_margin_pct": 20.187054356884897,
+        "winner_candidate": "Eliza Hamrick",
+        "winner_votes": 25545,
+        "winner_party": "DEM"
       },
       "62": {
         "dem_votes": 18997,
@@ -800,7 +870,12 @@
         "other_candidate": "Donald Vermillion",
         "other_candidate_party": "LBR",
         "other_candidate_votes": 829,
-        "color": "#6baed6"
+        "color": "#3f8fc9",
+        "winner_margin_votes": 6455,
+        "winner_margin_pct": 19.942535837864558,
+        "winner_candidate": "Matthew Martinez",
+        "winner_votes": 18997,
+        "winner_party": "DEM"
       },
       "63": {
         "dem_votes": 0,
@@ -824,7 +899,7 @@
         "margin": 4785,
         "margin_pct": 10.062879855313241,
         "winner": "REP",
-        "color": "#ef3b2c"
+        "color": "#e93a2d"
       },
       "65": {
         "dem_votes": 0,

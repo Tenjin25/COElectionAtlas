@@ -9,9 +9,9 @@
       "dem_candidate": "John Hickenlooper / Joe Garcia",
       "rep_candidate": "Bob Beauprez / Jill Repella",
       "margin": -7435,
-      "margin_pct": -6.021949540355567,
+      "margin_pct": -5.692694056934597,
       "winner": "DEM",
-      "color": "#9ecae1"
+      "color": "#5b9fd0"
     },
     {
       "county": "Alamosa",
@@ -22,9 +22,9 @@
       "dem_candidate": "John Hickenlooper / Joe Garcia",
       "rep_candidate": "Bob Beauprez / Jill Repella",
       "margin": -393,
-      "margin_pct": -8.068158489016628,
+      "margin_pct": -7.605960905748016,
       "winner": "DEM",
-      "color": "#9ecae1"
+      "color": "#5b9fd0"
     },
     {
       "county": "Arapahoe",
@@ -35,9 +35,9 @@
       "dem_candidate": "John Hickenlooper / Joe Garcia",
       "rep_candidate": "Bob Beauprez / Jill Repella",
       "margin": -18070,
-      "margin_pct": -8.41169351084629,
+      "margin_pct": -8.070603263078443,
       "winner": "DEM",
-      "color": "#9ecae1"
+      "color": "#5b9fd0"
     },
     {
       "county": "Archuleta",
@@ -48,9 +48,9 @@
       "dem_candidate": "John Hickenlooper / Joe Garcia",
       "rep_candidate": "Bob Beauprez / Jill Repella",
       "margin": 879,
-      "margin_pct": 16.95274831243973,
+      "margin_pct": 16.095953122138802,
       "winner": "REP",
-      "color": "#ef3b2c"
+      "color": "#e93a2d"
     },
     {
       "county": "Baca",
@@ -61,7 +61,7 @@
       "dem_candidate": "John Hickenlooper / Joe Garcia",
       "rep_candidate": "Bob Beauprez / Jill Repella",
       "margin": 948,
-      "margin_pct": 53.86363636363637,
+      "margin_pct": 50.80385852090033,
       "winner": "REP",
       "color": "#67000d"
     },
@@ -74,7 +74,7 @@
       "dem_candidate": "John Hickenlooper / Joe Garcia",
       "rep_candidate": "Bob Beauprez / Jill Repella",
       "margin": 389,
-      "margin_pct": 26.195286195286194,
+      "margin_pct": 24.620253164556964,
       "winner": "REP",
       "color": "#cb181d"
     },
@@ -87,7 +87,7 @@
       "dem_candidate": "John Hickenlooper / Joe Garcia",
       "rep_candidate": "Bob Beauprez / Jill Repella",
       "margin": -59695,
-      "margin_pct": -44.7371379323266,
+      "margin_pct": -42.10990406320542,
       "winner": "DEM",
       "color": "#08306b"
     },
@@ -100,9 +100,9 @@
       "dem_candidate": "John Hickenlooper / Joe Garcia",
       "rep_candidate": "Bob Beauprez / Jill Repella",
       "margin": -1860,
-      "margin_pct": -7.061503416856492,
+      "margin_pct": -6.736689605215501,
       "winner": "DEM",
-      "color": "#9ecae1"
+      "color": "#5b9fd0"
     },
     {
       "county": "Chaffee",
@@ -113,7 +113,7 @@
       "dem_candidate": "John Hickenlooper / Joe Garcia",
       "rep_candidate": "Bob Beauprez / Jill Repella",
       "margin": 95,
-      "margin_pct": 1.1154162263707879,
+      "margin_pct": 1.063472517631255,
       "winner": "REP",
       "color": "#fcae91"
     },
@@ -126,7 +126,7 @@
       "dem_candidate": "John Hickenlooper / Joe Garcia",
       "rep_candidate": "Bob Beauprez / Jill Repella",
       "margin": 649,
-      "margin_pct": 66.29213483146067,
+      "margin_pct": 62.58437801350048,
       "winner": "REP",
       "color": "#67000d"
     },
@@ -139,9 +139,9 @@
       "dem_candidate": "John Hickenlooper / Joe Garcia",
       "rep_candidate": "Bob Beauprez / Jill Repella",
       "margin": -488,
-      "margin_pct": -11.035730438715513,
+      "margin_pct": -10.422896198205894,
       "winner": "DEM",
-      "color": "#6baed6"
+      "color": "#3f8fc9"
     },
     {
       "county": "Conejos",
@@ -152,9 +152,9 @@
       "dem_candidate": "John Hickenlooper / Joe Garcia",
       "rep_candidate": "Bob Beauprez / Jill Repella",
       "margin": -85,
-      "margin_pct": -2.523003858711784,
+      "margin_pct": -2.432045779685265,
       "winner": "DEM",
-      "color": "#c6dbef"
+      "color": "#9ecae1"
     },
     {
       "county": "Costilla",
@@ -165,9 +165,9 @@
       "dem_candidate": "John Hickenlooper / Joe Garcia",
       "rep_candidate": "Bob Beauprez / Jill Repella",
       "margin": -540,
-      "margin_pct": -40.23845007451565,
+      "margin_pct": -38.05496828752643,
       "winner": "DEM",
-      "color": "#08306b"
+      "color": "#08519c"
     },
     {
       "county": "Crowley",
@@ -178,7 +178,7 @@
       "dem_candidate": "John Hickenlooper / Joe Garcia",
       "rep_candidate": "Bob Beauprez / Jill Repella",
       "margin": 548,
-      "margin_pct": 44.91803278688525,
+      "margin_pct": 40.98728496634256,
       "winner": "REP",
       "color": "#67000d"
     },
@@ -191,7 +191,7 @@
       "dem_candidate": "John Hickenlooper / Joe Garcia",
       "rep_candidate": "Bob Beauprez / Jill Repella",
       "margin": 891,
-      "margin_pct": 36.80297397769517,
+      "margin_pct": 35.32910388580492,
       "winner": "REP",
       "color": "#a50f15"
     },
@@ -204,7 +204,7 @@
       "dem_candidate": "John Hickenlooper / Joe Garcia",
       "rep_candidate": "Bob Beauprez / Jill Repella",
       "margin": 4857,
-      "margin_pct": 38.1090623774029,
+      "margin_pct": 36.08201470915979,
       "winner": "REP",
       "color": "#a50f15"
     },
@@ -217,7 +217,7 @@
       "dem_candidate": "John Hickenlooper / Joe Garcia",
       "rep_candidate": "Bob Beauprez / Jill Repella",
       "margin": -122029,
-      "margin_pct": -54.83192616523853,
+      "margin_pct": -52.602107894907,
       "winner": "DEM",
       "color": "#08306b"
     },
@@ -230,7 +230,7 @@
       "dem_candidate": "John Hickenlooper / Joe Garcia",
       "rep_candidate": "Bob Beauprez / Jill Repella",
       "margin": 355,
-      "margin_pct": 38.79781420765027,
+      "margin_pct": 36.56024716786818,
       "winner": "REP",
       "color": "#a50f15"
     },
@@ -243,7 +243,7 @@
       "dem_candidate": "John Hickenlooper / Joe Garcia",
       "rep_candidate": "Bob Beauprez / Jill Repella",
       "margin": 29520,
-      "margin_pct": 22.047291140753135,
+      "margin_pct": 21.362511397681384,
       "winner": "REP",
       "color": "#cb181d"
     },
@@ -256,9 +256,9 @@
       "dem_candidate": "John Hickenlooper / Joe Garcia",
       "rep_candidate": "Bob Beauprez / Jill Repella",
       "margin": -3804,
-      "margin_pct": -22.775715483175667,
+      "margin_pct": -21.85704435761894,
       "winner": "DEM",
-      "color": "#3182bd"
+      "color": "#2876b5"
     },
     {
       "county": "El Paso",
@@ -269,7 +269,7 @@
       "dem_candidate": "John Hickenlooper / Joe Garcia",
       "rep_candidate": "Bob Beauprez / Jill Repella",
       "margin": 62469,
-      "margin_pct": 28.94428356307193,
+      "margin_pct": 27.41335275893241,
       "winner": "REP",
       "color": "#cb181d"
     },
@@ -282,7 +282,7 @@
       "dem_candidate": "John Hickenlooper / Joe Garcia",
       "rep_candidate": "Bob Beauprez / Jill Repella",
       "margin": 6302,
-      "margin_pct": 52.975790181573636,
+      "margin_pct": 50.43617446978792,
       "winner": "REP",
       "color": "#67000d"
     },
@@ -295,7 +295,7 @@
       "dem_candidate": "John Hickenlooper / Joe Garcia",
       "rep_candidate": "Bob Beauprez / Jill Repella",
       "margin": 6196,
-      "margin_pct": 38.60436137071651,
+      "margin_pct": 35.993958405948646,
       "winner": "REP",
       "color": "#a50f15"
     },
@@ -308,7 +308,7 @@
       "dem_candidate": "John Hickenlooper / Joe Garcia",
       "rep_candidate": "Bob Beauprez / Jill Repella",
       "margin": 743,
-      "margin_pct": 4.033002225479021,
+      "margin_pct": 3.8354325831096427,
       "winner": "REP",
       "color": "#fcae91"
     },
@@ -321,9 +321,9 @@
       "dem_candidate": "John Hickenlooper / Joe Garcia",
       "rep_candidate": "Bob Beauprez / Jill Repella",
       "margin": -243,
-      "margin_pct": -9.208033345964381,
+      "margin_pct": -8.387987573351744,
       "winner": "DEM",
-      "color": "#9ecae1"
+      "color": "#5b9fd0"
     },
     {
       "county": "Grand",
@@ -334,9 +334,9 @@
       "dem_candidate": "John Hickenlooper / Joe Garcia",
       "rep_candidate": "Bob Beauprez / Jill Repella",
       "margin": 505,
-      "margin_pct": 7.715813598166539,
+      "margin_pct": 7.383040935672515,
       "winner": "REP",
-      "color": "#fb6a4a"
+      "color": "#f7634b"
     },
     {
       "county": "Gunnison",
@@ -347,9 +347,9 @@
       "dem_candidate": "John Hickenlooper / Joe Garcia",
       "rep_candidate": "Bob Beauprez / Jill Repella",
       "margin": -1398,
-      "margin_pct": -21.435142594296227,
+      "margin_pct": -20.155709342560556,
       "winner": "DEM",
-      "color": "#3182bd"
+      "color": "#2876b5"
     },
     {
       "county": "Hinsdale",
@@ -360,9 +360,9 @@
       "dem_candidate": "John Hickenlooper / Joe Garcia",
       "rep_candidate": "Bob Beauprez / Jill Repella",
       "margin": 92,
-      "margin_pct": 18.473895582329316,
+      "margin_pct": 17.760617760617762,
       "winner": "REP",
-      "color": "#ef3b2c"
+      "color": "#e93a2d"
     },
     {
       "county": "Huerfano",
@@ -373,9 +373,9 @@
       "dem_candidate": "John Hickenlooper / Joe Garcia",
       "rep_candidate": "Bob Beauprez / Jill Repella",
       "margin": -103,
-      "margin_pct": -3.441363180755095,
+      "margin_pct": -3.225806451612903,
       "winner": "DEM",
-      "color": "#c6dbef"
+      "color": "#9ecae1"
     },
     {
       "county": "Jackson",
@@ -386,7 +386,7 @@
       "dem_candidate": "John Hickenlooper / Joe Garcia",
       "rep_candidate": "Bob Beauprez / Jill Repella",
       "margin": 411,
-      "margin_pct": 55.61569688768606,
+      "margin_pct": 53.937007874015755,
       "winner": "REP",
       "color": "#67000d"
     },
@@ -399,9 +399,9 @@
       "dem_candidate": "John Hickenlooper / Joe Garcia",
       "rep_candidate": "Bob Beauprez / Jill Repella",
       "margin": -15795,
-      "margin_pct": -6.457560804098169,
+      "margin_pct": -6.1594075737900535,
       "winner": "DEM",
-      "color": "#9ecae1"
+      "color": "#5b9fd0"
     },
     {
       "county": "Kiowa",
@@ -412,7 +412,7 @@
       "dem_candidate": "John Hickenlooper / Joe Garcia",
       "rep_candidate": "Bob Beauprez / Jill Repella",
       "margin": 491,
-      "margin_pct": 68.47977684797767,
+      "margin_pct": 64.86129458388376,
       "winner": "REP",
       "color": "#67000d"
     },
@@ -425,7 +425,7 @@
       "dem_candidate": "John Hickenlooper / Joe Garcia",
       "rep_candidate": "Bob Beauprez / Jill Repella",
       "margin": 1680,
-      "margin_pct": 56.489576328177534,
+      "margin_pct": 54.24604455925088,
       "winner": "REP",
       "color": "#67000d"
     },
@@ -438,9 +438,9 @@
       "dem_candidate": "John Hickenlooper / Joe Garcia",
       "rep_candidate": "Bob Beauprez / Jill Repella",
       "margin": -2359,
-      "margin_pct": -10.883506343713956,
+      "margin_pct": -10.35375702247191,
       "winner": "DEM",
-      "color": "#6baed6"
+      "color": "#3f8fc9"
     },
     {
       "county": "Lake",
@@ -451,9 +451,9 @@
       "dem_candidate": "John Hickenlooper / Joe Garcia",
       "rep_candidate": "Bob Beauprez / Jill Repella",
       "margin": -482,
-      "margin_pct": -21.066433566433567,
+      "margin_pct": -19.490497371613426,
       "winner": "DEM",
-      "color": "#3182bd"
+      "color": "#3f8fc9"
     },
     {
       "county": "Larimer",
@@ -464,9 +464,9 @@
       "dem_candidate": "John Hickenlooper / Joe Garcia",
       "rep_candidate": "Bob Beauprez / Jill Repella",
       "margin": -7495,
-      "margin_pct": -5.44674975473275,
+      "margin_pct": -5.174282538608639,
       "winner": "DEM",
-      "color": "#c6dbef"
+      "color": "#9ecae1"
     },
     {
       "county": "Las Animas",
@@ -477,7 +477,7 @@
       "dem_candidate": "John Hickenlooper / Joe Garcia",
       "rep_candidate": "Bob Beauprez / Jill Repella",
       "margin": 159,
-      "margin_pct": 3.0096536059057355,
+      "margin_pct": 2.8464017185821695,
       "winner": "REP",
       "color": "#fcae91"
     },
@@ -490,7 +490,7 @@
       "dem_candidate": "John Hickenlooper / Joe Garcia",
       "rep_candidate": "Bob Beauprez / Jill Repella",
       "margin": 1119,
-      "margin_pct": 57.94924909373381,
+      "margin_pct": 55.3686293913904,
       "winner": "REP",
       "color": "#67000d"
     },
@@ -503,7 +503,7 @@
       "dem_candidate": "John Hickenlooper / Joe Garcia",
       "rep_candidate": "Bob Beauprez / Jill Repella",
       "margin": 3411,
-      "margin_pct": 45.693235097119896,
+      "margin_pct": 43.88267078348128,
       "winner": "REP",
       "color": "#67000d"
     },
@@ -516,7 +516,7 @@
       "dem_candidate": "John Hickenlooper / Joe Garcia",
       "rep_candidate": "Bob Beauprez / Jill Repella",
       "margin": 15378,
-      "margin_pct": 27.911282125744158,
+      "margin_pct": 26.560502953469893,
       "winner": "REP",
       "color": "#cb181d"
     },
@@ -529,7 +529,7 @@
       "dem_candidate": "John Hickenlooper / Joe Garcia",
       "rep_candidate": "Bob Beauprez / Jill Repella",
       "margin": 17,
-      "margin_pct": 2.9772329246935203,
+      "margin_pct": 2.814569536423841,
       "winner": "REP",
       "color": "#fcae91"
     },
@@ -542,7 +542,7 @@
       "dem_candidate": "John Hickenlooper / Joe Garcia",
       "rep_candidate": "Bob Beauprez / Jill Repella",
       "margin": 2941,
-      "margin_pct": 63.28814288788466,
+      "margin_pct": 60.24170421958214,
       "winner": "REP",
       "color": "#67000d"
     },
@@ -555,7 +555,7 @@
       "dem_candidate": "John Hickenlooper / Joe Garcia",
       "rep_candidate": "Bob Beauprez / Jill Repella",
       "margin": 2289,
-      "margin_pct": 25.278851463279956,
+      "margin_pct": 23.695652173913043,
       "winner": "REP",
       "color": "#cb181d"
     },
@@ -568,7 +568,7 @@
       "dem_candidate": "John Hickenlooper / Joe Garcia",
       "rep_candidate": "Bob Beauprez / Jill Repella",
       "margin": 5936,
-      "margin_pct": 37.38506109081749,
+      "margin_pct": 35.737507525587,
       "winner": "REP",
       "color": "#a50f15"
     },
@@ -581,7 +581,7 @@
       "dem_candidate": "John Hickenlooper / Joe Garcia",
       "rep_candidate": "Bob Beauprez / Jill Repella",
       "margin": 3215,
-      "margin_pct": 37.79240625367344,
+      "margin_pct": 36.28668171557562,
       "winner": "REP",
       "color": "#a50f15"
     },
@@ -594,9 +594,9 @@
       "dem_candidate": "John Hickenlooper / Joe Garcia",
       "rep_candidate": "Bob Beauprez / Jill Repella",
       "margin": 1115,
-      "margin_pct": 17.661967368921275,
+      "margin_pct": 16.65173237753883,
       "winner": "REP",
-      "color": "#ef3b2c"
+      "color": "#e93a2d"
     },
     {
       "county": "Ouray",
@@ -607,9 +607,9 @@
       "dem_candidate": "John Hickenlooper / Joe Garcia",
       "rep_candidate": "Bob Beauprez / Jill Repella",
       "margin": -283,
-      "margin_pct": -10.947775628626692,
+      "margin_pct": -10.567587752053772,
       "winner": "DEM",
-      "color": "#6baed6"
+      "color": "#3f8fc9"
     },
     {
       "county": "Park",
@@ -620,7 +620,7 @@
       "dem_candidate": "John Hickenlooper / Joe Garcia",
       "rep_candidate": "Bob Beauprez / Jill Repella",
       "margin": 1667,
-      "margin_pct": 21.98338388500593,
+      "margin_pct": 20.697789918053143,
       "winner": "REP",
       "color": "#cb181d"
     },
@@ -633,7 +633,7 @@
       "dem_candidate": "John Hickenlooper / Joe Garcia",
       "rep_candidate": "Bob Beauprez / Jill Repella",
       "margin": 965,
-      "margin_pct": 50.28660760812923,
+      "margin_pct": 48.395185556670015,
       "winner": "REP",
       "color": "#67000d"
     },
@@ -646,7 +646,7 @@
       "dem_candidate": "John Hickenlooper / Joe Garcia",
       "rep_candidate": "Bob Beauprez / Jill Repella",
       "margin": -3628,
-      "margin_pct": -49.14657274451368,
+      "margin_pct": -47.18428924437508,
       "winner": "DEM",
       "color": "#08306b"
     },
@@ -659,7 +659,7 @@
       "dem_candidate": "John Hickenlooper / Joe Garcia",
       "rep_candidate": "Bob Beauprez / Jill Repella",
       "margin": 1676,
-      "margin_pct": 44.338624338624335,
+      "margin_pct": 42.09997488068324,
       "winner": "REP",
       "color": "#67000d"
     },
@@ -672,9 +672,9 @@
       "dem_candidate": "John Hickenlooper / Joe Garcia",
       "rep_candidate": "Bob Beauprez / Jill Repella",
       "margin": -2895,
-      "margin_pct": -5.143283529056443,
+      "margin_pct": -4.859991941982273,
       "winner": "DEM",
-      "color": "#c6dbef"
+      "color": "#9ecae1"
     },
     {
       "county": "Rio Blanco",
@@ -685,7 +685,7 @@
       "dem_candidate": "John Hickenlooper / Joe Garcia",
       "rep_candidate": "Bob Beauprez / Jill Repella",
       "margin": 1732,
-      "margin_pct": 66.61538461538463,
+      "margin_pct": 63.79373848987109,
       "winner": "REP",
       "color": "#67000d"
     },
@@ -698,9 +698,9 @@
       "dem_candidate": "John Hickenlooper / Joe Garcia",
       "rep_candidate": "Bob Beauprez / Jill Repella",
       "margin": 637,
-      "margin_pct": 15.034222327118243,
+      "margin_pct": 14.21875,
       "winner": "REP",
-      "color": "#ef3b2c"
+      "color": "#e93a2d"
     },
     {
       "county": "Routt",
@@ -711,9 +711,9 @@
       "dem_candidate": "John Hickenlooper / Joe Garcia",
       "rep_candidate": "Bob Beauprez / Jill Repella",
       "margin": -2087,
-      "margin_pct": -20.669505793800138,
+      "margin_pct": -19.91412213740458,
       "winner": "DEM",
-      "color": "#3182bd"
+      "color": "#3f8fc9"
     },
     {
       "county": "Saguache",
@@ -724,9 +724,9 @@
       "dem_candidate": "John Hickenlooper / Joe Garcia",
       "rep_candidate": "Bob Beauprez / Jill Repella",
       "margin": -452,
-      "margin_pct": -20.810313075506446,
+      "margin_pct": -18.943839061190275,
       "winner": "DEM",
-      "color": "#3182bd"
+      "color": "#3f8fc9"
     },
     {
       "county": "San Juan",
@@ -737,9 +737,9 @@
       "dem_candidate": "John Hickenlooper / Joe Garcia",
       "rep_candidate": "Bob Beauprez / Jill Repella",
       "margin": -66,
-      "margin_pct": -15.714285714285714,
+      "margin_pct": -14.699331848552339,
       "winner": "DEM",
-      "color": "#6baed6"
+      "color": "#3f8fc9"
     },
     {
       "county": "San Miguel",
@@ -750,7 +750,7 @@
       "dem_candidate": "John Hickenlooper / Joe Garcia",
       "rep_candidate": "Bob Beauprez / Jill Repella",
       "margin": -1369,
-      "margin_pct": -45.46662238458984,
+      "margin_pct": -42.21399938328708,
       "winner": "DEM",
       "color": "#08306b"
     },
@@ -763,9 +763,9 @@
       "dem_candidate": "John Hickenlooper / Joe Garcia",
       "rep_candidate": "Bob Beauprez / Jill Repella",
       "margin": 464,
-      "margin_pct": 40.41811846689895,
+      "margin_pct": 38.37882547559967,
       "winner": "REP",
-      "color": "#67000d"
+      "color": "#a50f15"
     },
     {
       "county": "Summit",
@@ -776,7 +776,7 @@
       "dem_candidate": "John Hickenlooper / Joe Garcia",
       "rep_candidate": "Bob Beauprez / Jill Repella",
       "margin": -3601,
-      "margin_pct": -32.70365997638725,
+      "margin_pct": -31.27496960222338,
       "winner": "DEM",
       "color": "#08519c"
     },
@@ -789,7 +789,7 @@
       "dem_candidate": "John Hickenlooper / Joe Garcia",
       "rep_candidate": "Bob Beauprez / Jill Repella",
       "margin": 4126,
-      "margin_pct": 38.89517345399698,
+      "margin_pct": 36.50358311952579,
       "winner": "REP",
       "color": "#a50f15"
     },
@@ -802,7 +802,7 @@
       "dem_candidate": "John Hickenlooper / Joe Garcia",
       "rep_candidate": "Bob Beauprez / Jill Repella",
       "margin": 1550,
-      "margin_pct": 67.98245614035088,
+      "margin_pct": 65.81740976645435,
       "winner": "REP",
       "color": "#67000d"
     },
@@ -815,7 +815,7 @@
       "dem_candidate": "John Hickenlooper / Joe Garcia",
       "rep_candidate": "Bob Beauprez / Jill Repella",
       "margin": 19469,
-      "margin_pct": 22.580869645901718,
+      "margin_pct": 21.447771388282987,
       "winner": "REP",
       "color": "#cb181d"
     },
@@ -828,7 +828,7 @@
       "dem_candidate": "John Hickenlooper / Joe Garcia",
       "rep_candidate": "Bob Beauprez / Jill Repella",
       "margin": 2562,
-      "margin_pct": 61.734939759036145,
+      "margin_pct": 60.1690934711132,
       "winner": "REP",
       "color": "#67000d"
     }

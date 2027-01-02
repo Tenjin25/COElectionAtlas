@@ -9,9 +9,9 @@
       "dem_candidate": "Michael Bennet",
       "rep_candidate": "Darryl Glenn",
       "margin": -21117,
-      "margin_pct": -12.15807746118017,
+      "margin_pct": -11.414841401976258,
       "winner": "DEM",
-      "color": "#6baed6"
+      "color": "#3f8fc9"
     },
     {
       "county": "Alamosa",
@@ -22,9 +22,9 @@
       "dem_candidate": "Michael Bennet",
       "rep_candidate": "Darryl Glenn",
       "margin": -801,
-      "margin_pct": -12.156624677492792,
+      "margin_pct": -11.488812392426851,
       "winner": "DEM",
-      "color": "#6baed6"
+      "color": "#3f8fc9"
     },
     {
       "county": "Arapahoe",
@@ -35,9 +35,9 @@
       "dem_candidate": "Michael Bennet",
       "rep_candidate": "Darryl Glenn",
       "margin": -39238,
-      "margin_pct": -13.70731093846068,
+      "margin_pct": -13.020264732330991,
       "winner": "DEM",
-      "color": "#6baed6"
+      "color": "#3f8fc9"
     },
     {
       "county": "Archuleta",
@@ -48,9 +48,9 @@
       "dem_candidate": "Michael Bennet",
       "rep_candidate": "Darryl Glenn",
       "margin": 1322,
-      "margin_pct": 19.378481383758427,
+      "margin_pct": 18.229453943739657,
       "winner": "REP",
-      "color": "#ef3b2c"
+      "color": "#e93a2d"
     },
     {
       "county": "Baca",
@@ -61,7 +61,7 @@
       "dem_candidate": "Michael Bennet",
       "rep_candidate": "Darryl Glenn",
       "margin": 892,
-      "margin_pct": 43.59726295210166,
+      "margin_pct": 41.721234798877454,
       "winner": "REP",
       "color": "#67000d"
     },
@@ -74,9 +74,9 @@
       "dem_candidate": "Michael Bennet",
       "rep_candidate": "Darryl Glenn",
       "margin": 224,
-      "margin_pct": 12.147505422993492,
+      "margin_pct": 11.678832116788321,
       "winner": "REP",
-      "color": "#ef3b2c"
+      "color": "#e93a2d"
     },
     {
       "county": "Boulder",
@@ -87,7 +87,7 @@
       "dem_candidate": "Michael Bennet",
       "rep_candidate": "Darryl Glenn",
       "margin": -80579,
-      "margin_pct": -46.82402710225523,
+      "margin_pct": -43.3640081799591,
       "winner": "DEM",
       "color": "#08306b"
     },
@@ -100,9 +100,9 @@
       "dem_candidate": "Michael Bennet",
       "rep_candidate": "Darryl Glenn",
       "margin": -4354,
-      "margin_pct": -12.617364089486497,
+      "margin_pct": -11.89065188300516,
       "winner": "DEM",
-      "color": "#6baed6"
+      "color": "#3f8fc9"
     },
     {
       "county": "Chaffee",
@@ -113,7 +113,7 @@
       "dem_candidate": "Michael Bennet",
       "rep_candidate": "Darryl Glenn",
       "margin": 125,
-      "margin_pct": 1.1744808794512827,
+      "margin_pct": 1.1100257525974604,
       "winner": "REP",
       "color": "#fcae91"
     },
@@ -126,7 +126,7 @@
       "dem_candidate": "Michael Bennet",
       "rep_candidate": "Darryl Glenn",
       "margin": 608,
-      "margin_pct": 58.01526717557252,
+      "margin_pct": 55.779816513761475,
       "winner": "REP",
       "color": "#67000d"
     },
@@ -139,9 +139,9 @@
       "dem_candidate": "Michael Bennet",
       "rep_candidate": "Darryl Glenn",
       "margin": -342,
-      "margin_pct": -6.3053097345132745,
+      "margin_pct": -5.821276595744681,
       "winner": "DEM",
-      "color": "#9ecae1"
+      "color": "#5b9fd0"
     },
     {
       "county": "Conejos",
@@ -152,9 +152,9 @@
       "dem_candidate": "Michael Bennet",
       "rep_candidate": "Darryl Glenn",
       "margin": -195,
-      "margin_pct": -4.935459377372816,
+      "margin_pct": -4.807692307692308,
       "winner": "DEM",
-      "color": "#c6dbef"
+      "color": "#9ecae1"
     },
     {
       "county": "Costilla",
@@ -165,7 +165,7 @@
       "dem_candidate": "Michael Bennet",
       "rep_candidate": "Darryl Glenn",
       "margin": -639,
-      "margin_pct": -36.87247547605308,
+      "margin_pct": -35.05211190345584,
       "winner": "DEM",
       "color": "#08519c"
     },
@@ -178,9 +178,9 @@
       "dem_candidate": "Michael Bennet",
       "rep_candidate": "Darryl Glenn",
       "margin": 432,
-      "margin_pct": 30,
+      "margin_pct": 28.458498023715418,
       "winner": "REP",
-      "color": "#a50f15"
+      "color": "#cb181d"
     },
     {
       "county": "Custer",
@@ -191,7 +191,7 @@
       "dem_candidate": "Michael Bennet",
       "rep_candidate": "Darryl Glenn",
       "margin": 1040,
-      "margin_pct": 35.51912568306011,
+      "margin_pct": 33.98692810457516,
       "winner": "REP",
       "color": "#a50f15"
     },
@@ -204,7 +204,7 @@
       "dem_candidate": "Michael Bennet",
       "rep_candidate": "Darryl Glenn",
       "margin": 6054,
-      "margin_pct": 38.109026816064464,
+      "margin_pct": 36.11956327188115,
       "winner": "REP",
       "color": "#a50f15"
     },
@@ -217,7 +217,7 @@
       "dem_candidate": "Michael Bennet",
       "rep_candidate": "Darryl Glenn",
       "margin": -167696,
-      "margin_pct": -54.12132243780901,
+      "margin_pct": -51.237270580183505,
       "winner": "DEM",
       "color": "#08306b"
     },
@@ -230,9 +230,9 @@
       "dem_candidate": "Michael Bennet",
       "rep_candidate": "Darryl Glenn",
       "margin": 470,
-      "margin_pct": 41.012216404886566,
+      "margin_pct": 39.004149377593365,
       "winner": "REP",
-      "color": "#67000d"
+      "color": "#a50f15"
     },
     {
       "county": "Douglas",
@@ -243,7 +243,7 @@
       "dem_candidate": "Michael Bennet",
       "rep_candidate": "Darryl Glenn",
       "margin": 37915,
-      "margin_pct": 21.30954053674301,
+      "margin_pct": 20.34241136578247,
       "winner": "REP",
       "color": "#cb181d"
     },
@@ -256,9 +256,9 @@
       "dem_candidate": "Michael Bennet",
       "rep_candidate": "Darryl Glenn",
       "margin": -4935,
-      "margin_pct": -21.953823568664085,
+      "margin_pct": -19.883959869454852,
       "winner": "DEM",
-      "color": "#3182bd"
+      "color": "#3f8fc9"
     },
     {
       "county": "El Paso",
@@ -269,7 +269,7 @@
       "dem_candidate": "Michael Bennet",
       "rep_candidate": "Darryl Glenn",
       "margin": 69983,
-      "margin_pct": 23.528838233563636,
+      "margin_pct": 22.096243041939385,
       "winner": "REP",
       "color": "#cb181d"
     },
@@ -282,7 +282,7 @@
       "dem_candidate": "Michael Bennet",
       "rep_candidate": "Darryl Glenn",
       "margin": 7874,
-      "margin_pct": 51.659887153916806,
+      "margin_pct": 49.48155596053541,
       "winner": "REP",
       "color": "#67000d"
     },
@@ -295,7 +295,7 @@
       "dem_candidate": "Michael Bennet",
       "rep_candidate": "Darryl Glenn",
       "margin": 7483,
-      "margin_pct": 35.9327731092437,
+      "margin_pct": 34.084904800947434,
       "winner": "REP",
       "color": "#a50f15"
     },
@@ -308,7 +308,7 @@
       "dem_candidate": "Michael Bennet",
       "rep_candidate": "Darryl Glenn",
       "margin": 557,
-      "margin_pct": 2.2610107570529734,
+      "margin_pct": 2.1258730582802183,
       "winner": "REP",
       "color": "#fcae91"
     },
@@ -321,9 +321,9 @@
       "dem_candidate": "Michael Bennet",
       "rep_candidate": "Darryl Glenn",
       "margin": -226,
-      "margin_pct": -6.992574257425743,
+      "margin_pct": -6.311086288746161,
       "winner": "DEM",
-      "color": "#9ecae1"
+      "color": "#5b9fd0"
     },
     {
       "county": "Grand",
@@ -334,9 +334,9 @@
       "dem_candidate": "Michael Bennet",
       "rep_candidate": "Darryl Glenn",
       "margin": 779,
-      "margin_pct": 9.707165109034268,
+      "margin_pct": 9.094092925519496,
       "winner": "REP",
-      "color": "#fb6a4a"
+      "color": "#f7634b"
     },
     {
       "county": "Gunnison",
@@ -347,9 +347,9 @@
       "dem_candidate": "Michael Bennet",
       "rep_candidate": "Darryl Glenn",
       "margin": -2301,
-      "margin_pct": -26.34833390587427,
+      "margin_pct": -24.499574105621804,
       "winner": "DEM",
-      "color": "#3182bd"
+      "color": "#2876b5"
     },
     {
       "county": "Hinsdale",
@@ -360,9 +360,9 @@
       "dem_candidate": "Michael Bennet",
       "rep_candidate": "Darryl Glenn",
       "margin": 70,
-      "margin_pct": 12.455516014234876,
+      "margin_pct": 11.945392491467576,
       "winner": "REP",
-      "color": "#ef3b2c"
+      "color": "#e93a2d"
     },
     {
       "county": "Huerfano",
@@ -373,9 +373,9 @@
       "dem_candidate": "Michael Bennet",
       "rep_candidate": "Darryl Glenn",
       "margin": -248,
-      "margin_pct": -6.820682068206821,
+      "margin_pct": -6.5452626022697284,
       "winner": "DEM",
-      "color": "#9ecae1"
+      "color": "#5b9fd0"
     },
     {
       "county": "Jackson",
@@ -386,7 +386,7 @@
       "dem_candidate": "Michael Bennet",
       "rep_candidate": "Darryl Glenn",
       "margin": 348,
-      "margin_pct": 42.54278728606357,
+      "margin_pct": 40.749414519906324,
       "winner": "REP",
       "color": "#67000d"
     },
@@ -399,9 +399,9 @@
       "dem_candidate": "Michael Bennet",
       "rep_candidate": "Darryl Glenn",
       "margin": -23935,
-      "margin_pct": -7.914777668654041,
+      "margin_pct": -7.4477784243133325,
       "winner": "DEM",
-      "color": "#9ecae1"
+      "color": "#5b9fd0"
     },
     {
       "county": "Kiowa",
@@ -412,7 +412,7 @@
       "dem_candidate": "Michael Bennet",
       "rep_candidate": "Darryl Glenn",
       "margin": 425,
-      "margin_pct": 52.01958384332925,
+      "margin_pct": 50.71599045346063,
       "winner": "REP",
       "color": "#67000d"
     },
@@ -425,7 +425,7 @@
       "dem_candidate": "Michael Bennet",
       "rep_candidate": "Darryl Glenn",
       "margin": 1713,
-      "margin_pct": 48.928877463581834,
+      "margin_pct": 47.17708620214817,
       "winner": "REP",
       "color": "#67000d"
     },
@@ -438,9 +438,9 @@
       "dem_candidate": "Michael Bennet",
       "rep_candidate": "Darryl Glenn",
       "margin": -3225,
-      "margin_pct": -11.28371995381547,
+      "margin_pct": -10.52614400417782,
       "winner": "DEM",
-      "color": "#6baed6"
+      "color": "#3f8fc9"
     },
     {
       "county": "Lake",
@@ -451,9 +451,9 @@
       "dem_candidate": "Michael Bennet",
       "rep_candidate": "Darryl Glenn",
       "margin": -530,
-      "margin_pct": -18.415566365531618,
+      "margin_pct": -16.85214626391097,
       "winner": "DEM",
-      "color": "#6baed6"
+      "color": "#3f8fc9"
     },
     {
       "county": "Larimer",
@@ -464,9 +464,9 @@
       "dem_candidate": "Michael Bennet",
       "rep_candidate": "Darryl Glenn",
       "margin": -9688,
-      "margin_pct": -5.326296113035351,
+      "margin_pct": -4.997266152909742,
       "winner": "DEM",
-      "color": "#c6dbef"
+      "color": "#9ecae1"
     },
     {
       "county": "Las Animas",
@@ -477,9 +477,9 @@
       "dem_candidate": "Michael Bennet",
       "rep_candidate": "Darryl Glenn",
       "margin": -131,
-      "margin_pct": -2.021916962494212,
+      "margin_pct": -1.9338647770888693,
       "winner": "DEM",
-      "color": "#c6dbef"
+      "color": "#9ecae1"
     },
     {
       "county": "Lincoln",
@@ -490,7 +490,7 @@
       "dem_candidate": "Michael Bennet",
       "rep_candidate": "Darryl Glenn",
       "margin": 1154,
-      "margin_pct": 49.527896995708154,
+      "margin_pct": 47.82428512225446,
       "winner": "REP",
       "color": "#67000d"
     },
@@ -503,9 +503,9 @@
       "dem_candidate": "Michael Bennet",
       "rep_candidate": "Darryl Glenn",
       "margin": 3766,
-      "margin_pct": 40.485917007095246,
+      "margin_pct": 38.96130767639148,
       "winner": "REP",
-      "color": "#67000d"
+      "color": "#a50f15"
     },
     {
       "county": "Mesa",
@@ -516,7 +516,7 @@
       "dem_candidate": "Michael Bennet",
       "rep_candidate": "Darryl Glenn",
       "margin": 24450,
-      "margin_pct": 33.64617162987835,
+      "margin_pct": 31.643112284516228,
       "winner": "REP",
       "color": "#a50f15"
     },
@@ -529,7 +529,7 @@
       "dem_candidate": "Michael Bennet",
       "rep_candidate": "Darryl Glenn",
       "margin": 25,
-      "margin_pct": 3.9872408293460926,
+      "margin_pct": 3.7993920972644375,
       "winner": "REP",
       "color": "#fcae91"
     },
@@ -542,7 +542,7 @@
       "dem_candidate": "Michael Bennet",
       "rep_candidate": "Darryl Glenn",
       "margin": 3448,
-      "margin_pct": 56.30306988896147,
+      "margin_pct": 53.917122752150114,
       "winner": "REP",
       "color": "#67000d"
     },
@@ -555,7 +555,7 @@
       "dem_candidate": "Michael Bennet",
       "rep_candidate": "Darryl Glenn",
       "margin": 3179,
-      "margin_pct": 26.965815590804986,
+      "margin_pct": 25.23216128264148,
       "winner": "REP",
       "color": "#cb181d"
     },
@@ -568,7 +568,7 @@
       "dem_candidate": "Michael Bennet",
       "rep_candidate": "Darryl Glenn",
       "margin": 7891,
-      "margin_pct": 39.45302734863257,
+      "margin_pct": 37.60125798151148,
       "winner": "REP",
       "color": "#a50f15"
     },
@@ -581,7 +581,7 @@
       "dem_candidate": "Michael Bennet",
       "rep_candidate": "Darryl Glenn",
       "margin": 3606,
-      "margin_pct": 31.559600910204793,
+      "margin_pct": 30.368873168266802,
       "winner": "REP",
       "color": "#a50f15"
     },
@@ -594,9 +594,9 @@
       "dem_candidate": "Michael Bennet",
       "rep_candidate": "Darryl Glenn",
       "margin": 910,
-      "margin_pct": 11.081344374086703,
+      "margin_pct": 10.66447908121411,
       "winner": "REP",
-      "color": "#ef3b2c"
+      "color": "#e93a2d"
     },
     {
       "county": "Ouray",
@@ -607,9 +607,9 @@
       "dem_candidate": "Michael Bennet",
       "rep_candidate": "Darryl Glenn",
       "margin": -338,
-      "margin_pct": -10.79182630906769,
+      "margin_pct": -10.214566334239953,
       "winner": "DEM",
-      "color": "#6baed6"
+      "color": "#3f8fc9"
     },
     {
       "county": "Park",
@@ -620,7 +620,7 @@
       "dem_candidate": "Michael Bennet",
       "rep_candidate": "Darryl Glenn",
       "margin": 2215,
-      "margin_pct": 22.931980536287398,
+      "margin_pct": 21.34528283704346,
       "winner": "REP",
       "color": "#cb181d"
     },
@@ -633,7 +633,7 @@
       "dem_candidate": "Michael Bennet",
       "rep_candidate": "Darryl Glenn",
       "margin": 875,
-      "margin_pct": 38.63134657836645,
+      "margin_pct": 37.780656303972364,
       "winner": "REP",
       "color": "#a50f15"
     },
@@ -646,7 +646,7 @@
       "dem_candidate": "Michael Bennet",
       "rep_candidate": "Darryl Glenn",
       "margin": -4191,
-      "margin_pct": -44.101862569714825,
+      "margin_pct": -41.82634730538922,
       "winner": "DEM",
       "color": "#08306b"
     },
@@ -659,9 +659,9 @@
       "dem_candidate": "Michael Bennet",
       "rep_candidate": "Darryl Glenn",
       "margin": 1462,
-      "margin_pct": 30.727196300966792,
+      "margin_pct": 29.565217391304348,
       "winner": "REP",
-      "color": "#a50f15"
+      "color": "#cb181d"
     },
     {
       "county": "Pueblo",
@@ -672,9 +672,9 @@
       "dem_candidate": "Michael Bennet",
       "rep_candidate": "Darryl Glenn",
       "margin": -7424,
-      "margin_pct": -10.09710850583467,
+      "margin_pct": -9.5400866112389,
       "winner": "DEM",
-      "color": "#6baed6"
+      "color": "#5b9fd0"
     },
     {
       "county": "Rio Blanco",
@@ -685,7 +685,7 @@
       "dem_candidate": "Michael Bennet",
       "rep_candidate": "Darryl Glenn",
       "margin": 2041,
-      "margin_pct": 62.97439062017895,
+      "margin_pct": 60.47407407407407,
       "winner": "REP",
       "color": "#67000d"
     },
@@ -698,9 +698,9 @@
       "dem_candidate": "Michael Bennet",
       "rep_candidate": "Darryl Glenn",
       "margin": 602,
-      "margin_pct": 11.26075570520015,
+      "margin_pct": 10.802081464202404,
       "winner": "REP",
-      "color": "#ef3b2c"
+      "color": "#e93a2d"
     },
     {
       "county": "Routt",
@@ -711,9 +711,9 @@
       "dem_candidate": "Michael Bennet",
       "rep_candidate": "Darryl Glenn",
       "margin": -2528,
-      "margin_pct": -19.359779445550622,
+      "margin_pct": -18.34542815674891,
       "winner": "DEM",
-      "color": "#6baed6"
+      "color": "#3f8fc9"
     },
     {
       "county": "Saguache",
@@ -724,9 +724,9 @@
       "dem_candidate": "Michael Bennet",
       "rep_candidate": "Darryl Glenn",
       "margin": -528,
-      "margin_pct": -20.21439509954058,
+      "margin_pct": -18.53281853281853,
       "winner": "DEM",
-      "color": "#3182bd"
+      "color": "#3f8fc9"
     },
     {
       "county": "San Juan",
@@ -737,9 +737,9 @@
       "dem_candidate": "Michael Bennet",
       "rep_candidate": "Darryl Glenn",
       "margin": -86,
-      "margin_pct": -18.220338983050848,
+      "margin_pct": -17.269076305220885,
       "winner": "DEM",
-      "color": "#6baed6"
+      "color": "#3f8fc9"
     },
     {
       "county": "San Miguel",
@@ -750,7 +750,7 @@
       "dem_candidate": "Michael Bennet",
       "rep_candidate": "Darryl Glenn",
       "margin": -1896,
-      "margin_pct": -47.329006490264604,
+      "margin_pct": -44.01114206128134,
       "winner": "DEM",
       "color": "#08306b"
     },
@@ -763,7 +763,7 @@
       "dem_candidate": "Michael Bennet",
       "rep_candidate": "Darryl Glenn",
       "margin": 437,
-      "margin_pct": 33.9022498060512,
+      "margin_pct": 32.61194029850746,
       "winner": "REP",
       "color": "#a50f15"
     },
@@ -776,9 +776,9 @@
       "dem_candidate": "Michael Bennet",
       "rep_candidate": "Darryl Glenn",
       "margin": -4358,
-      "margin_pct": -29.618050835938565,
+      "margin_pct": -27.38469272338821,
       "winner": "DEM",
-      "color": "#3182bd"
+      "color": "#2876b5"
     },
     {
       "county": "Teller",
@@ -789,9 +789,9 @@
       "dem_candidate": "Michael Bennet",
       "rep_candidate": "Darryl Glenn",
       "margin": 5483,
-      "margin_pct": 40.28359415178899,
+      "margin_pct": 38.26238660153524,
       "winner": "REP",
-      "color": "#67000d"
+      "color": "#a50f15"
     },
     {
       "county": "Washington",
@@ -802,7 +802,7 @@
       "dem_candidate": "Michael Bennet",
       "rep_candidate": "Darryl Glenn",
       "margin": 1565,
-      "margin_pct": 59.75563192058038,
+      "margin_pct": 57.920059215396,
       "winner": "REP",
       "color": "#67000d"
     },
@@ -815,9 +815,9 @@
       "dem_candidate": "Michael Bennet",
       "rep_candidate": "Darryl Glenn",
       "margin": 22580,
-      "margin_pct": 17.76470032885938,
+      "margin_pct": 16.8027205822165,
       "winner": "REP",
-      "color": "#ef3b2c"
+      "color": "#e93a2d"
     },
     {
       "county": "Yuma",
@@ -828,7 +828,7 @@
       "dem_candidate": "Michael Bennet",
       "rep_candidate": "Darryl Glenn",
       "margin": 2134,
-      "margin_pct": 46.01121172919362,
+      "margin_pct": 44.81310373792524,
       "winner": "REP",
       "color": "#67000d"
     }

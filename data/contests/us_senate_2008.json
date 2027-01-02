@@ -9,9 +9,9 @@
       "dem_candidate": "Mark Udall",
       "rep_candidate": "Bob Schaffer",
       "margin": -33347,
-      "margin_pct": -22.881629236226903,
+      "margin_pct": -21.497411697964814,
       "winner": "DEM",
-      "color": "#3182bd"
+      "color": "#2876b5"
     },
     {
       "county": "Alamosa",
@@ -22,9 +22,9 @@
       "dem_candidate": "Mark Udall",
       "rep_candidate": "Bob Schaffer",
       "margin": -1158,
-      "margin_pct": -20.45213705404451,
+      "margin_pct": -18.899951036396278,
       "winner": "DEM",
-      "color": "#3182bd"
+      "color": "#3f8fc9"
     },
     {
       "county": "Arapahoe",
@@ -35,9 +35,9 @@
       "dem_candidate": "Mark Udall",
       "rep_candidate": "Bob Schaffer",
       "margin": -32560,
-      "margin_pct": -13.25355151219115,
+      "margin_pct": -12.64780372597461,
       "winner": "DEM",
-      "color": "#6baed6"
+      "color": "#3f8fc9"
     },
     {
       "county": "Archuleta",
@@ -48,9 +48,9 @@
       "dem_candidate": "Mark Udall",
       "rep_candidate": "Bob Schaffer",
       "margin": 423,
-      "margin_pct": 7.053526763381692,
+      "margin_pct": 6.558139534883721,
       "winner": "REP",
-      "color": "#fb6a4a"
+      "color": "#f7634b"
     },
     {
       "county": "Baca",
@@ -61,7 +61,7 @@
       "dem_candidate": "Mark Udall",
       "rep_candidate": "Bob Schaffer",
       "margin": 725,
-      "margin_pct": 36.340852130325814,
+      "margin_pct": 34.16588124410933,
       "winner": "REP",
       "color": "#a50f15"
     },
@@ -74,7 +74,7 @@
       "dem_candidate": "Mark Udall",
       "rep_candidate": "Bob Schaffer",
       "margin": 71,
-      "margin_pct": 3.959843837144451,
+      "margin_pct": 3.7526427061310783,
       "winner": "REP",
       "color": "#fcae91"
     },
@@ -87,7 +87,7 @@
       "dem_candidate": "Mark Udall",
       "rep_candidate": "Bob Schaffer",
       "margin": -73667,
-      "margin_pct": -45.92219029155264,
+      "margin_pct": -44.35206145843368,
       "winner": "DEM",
       "color": "#08306b"
     },
@@ -100,9 +100,9 @@
       "dem_candidate": "Mark Udall",
       "rep_candidate": "Bob Schaffer",
       "margin": -3417,
-      "margin_pct": -12.432235764962707,
+      "margin_pct": -11.918797307195925,
       "winner": "DEM",
-      "color": "#6baed6"
+      "color": "#3f8fc9"
     },
     {
       "county": "Chaffee",
@@ -113,9 +113,9 @@
       "dem_candidate": "Mark Udall",
       "rep_candidate": "Bob Schaffer",
       "margin": -295,
-      "margin_pct": -3.265803166168493,
+      "margin_pct": -3.077725612936881,
       "winner": "DEM",
-      "color": "#c6dbef"
+      "color": "#9ecae1"
     },
     {
       "county": "Cheyenne",
@@ -126,7 +126,7 @@
       "dem_candidate": "Mark Udall",
       "rep_candidate": "Bob Schaffer",
       "margin": 519,
-      "margin_pct": 51.233958538993086,
+      "margin_pct": 48.324022346368714,
       "winner": "REP",
       "color": "#67000d"
     },
@@ -139,9 +139,9 @@
       "dem_candidate": "Mark Udall",
       "rep_candidate": "Bob Schaffer",
       "margin": -1103,
-      "margin_pct": -20.69806717958341,
+      "margin_pct": -19.574090505767526,
       "winner": "DEM",
-      "color": "#3182bd"
+      "color": "#3f8fc9"
     },
     {
       "county": "Conejos",
@@ -152,9 +152,9 @@
       "dem_candidate": "Mark Udall",
       "rep_candidate": "Bob Schaffer",
       "margin": -673,
-      "margin_pct": -18.637496538355023,
+      "margin_pct": -17.79952393546681,
       "winner": "DEM",
-      "color": "#6baed6"
+      "color": "#3f8fc9"
     },
     {
       "county": "Costilla",
@@ -165,7 +165,7 @@
       "dem_candidate": "Mark Udall",
       "rep_candidate": "Bob Schaffer",
       "margin": -816,
-      "margin_pct": -52.509652509652504,
+      "margin_pct": -49.57472660996355,
       "winner": "DEM",
       "color": "#08306b"
     },
@@ -178,9 +178,9 @@
       "dem_candidate": "Mark Udall",
       "rep_candidate": "Bob Schaffer",
       "margin": 268,
-      "margin_pct": 18.71508379888268,
+      "margin_pct": 17.482061317677754,
       "winner": "REP",
-      "color": "#ef3b2c"
+      "color": "#e93a2d"
     },
     {
       "county": "Custer",
@@ -191,7 +191,7 @@
       "dem_candidate": "Mark Udall",
       "rep_candidate": "Bob Schaffer",
       "margin": 628,
-      "margin_pct": 25.86490939044481,
+      "margin_pct": 24.627450980392158,
       "winner": "REP",
       "color": "#cb181d"
     },
@@ -204,7 +204,7 @@
       "dem_candidate": "Mark Udall",
       "rep_candidate": "Bob Schaffer",
       "margin": 3455,
-      "margin_pct": 24.23370975661079,
+      "margin_pct": 22.870192625934997,
       "winner": "REP",
       "color": "#cb181d"
     },
@@ -217,7 +217,7 @@
       "dem_candidate": "Mark Udall",
       "rep_candidate": "Bob Schaffer",
       "margin": -136053,
-      "margin_pct": -53.05223999906414,
+      "margin_pct": -50.948737824812106,
       "winner": "DEM",
       "color": "#08306b"
     },
@@ -230,9 +230,9 @@
       "dem_candidate": "Mark Udall",
       "rep_candidate": "Bob Schaffer",
       "margin": 213,
-      "margin_pct": 19.31097008159565,
+      "margin_pct": 18.298969072164947,
       "winner": "REP",
-      "color": "#ef3b2c"
+      "color": "#e93a2d"
     },
     {
       "county": "Douglas",
@@ -243,9 +243,9 @@
       "dem_candidate": "Mark Udall",
       "rep_candidate": "Bob Schaffer",
       "margin": 26965,
-      "margin_pct": 18.970866546127382,
+      "margin_pct": 18.323717883377842,
       "winner": "REP",
-      "color": "#ef3b2c"
+      "color": "#e93a2d"
     },
     {
       "county": "Eagle",
@@ -256,9 +256,9 @@
       "dem_candidate": "Mark Udall",
       "rep_candidate": "Bob Schaffer",
       "margin": -4674,
-      "margin_pct": -23.147781299524564,
+      "margin_pct": -22.253963719468647,
       "winner": "DEM",
-      "color": "#3182bd"
+      "color": "#2876b5"
     },
     {
       "county": "El Paso",
@@ -269,9 +269,9 @@
       "dem_candidate": "Mark Udall",
       "rep_candidate": "Bob Schaffer",
       "margin": 47840,
-      "margin_pct": 19.167281002596237,
+      "margin_pct": 18.20049457865703,
       "winner": "REP",
-      "color": "#ef3b2c"
+      "color": "#e93a2d"
     },
     {
       "county": "Elbert",
@@ -282,7 +282,7 @@
       "dem_candidate": "Mark Udall",
       "rep_candidate": "Bob Schaffer",
       "margin": 4709,
-      "margin_pct": 38.92700669587501,
+      "margin_pct": 36.71448619990644,
       "winner": "REP",
       "color": "#a50f15"
     },
@@ -295,9 +295,9 @@
       "dem_candidate": "Mark Udall",
       "rep_candidate": "Bob Schaffer",
       "margin": 3698,
-      "margin_pct": 20.437714159389852,
+      "margin_pct": 19.125937419188002,
       "winner": "REP",
-      "color": "#cb181d"
+      "color": "#e93a2d"
     },
     {
       "county": "Garfield",
@@ -308,9 +308,9 @@
       "dem_candidate": "Mark Udall",
       "rep_candidate": "Bob Schaffer",
       "margin": -816,
-      "margin_pct": -3.783382789317508,
+      "margin_pct": -3.604877186782117,
       "winner": "DEM",
-      "color": "#c6dbef"
+      "color": "#9ecae1"
     },
     {
       "county": "Gilpin",
@@ -321,9 +321,9 @@
       "dem_candidate": "Mark Udall",
       "rep_candidate": "Bob Schaffer",
       "margin": -765,
-      "margin_pct": -25.356314219423272,
+      "margin_pct": -23.380195599022006,
       "winner": "DEM",
-      "color": "#3182bd"
+      "color": "#2876b5"
     },
     {
       "county": "Grand",
@@ -334,9 +334,9 @@
       "dem_candidate": "Mark Udall",
       "rep_candidate": "Bob Schaffer",
       "margin": -147,
-      "margin_pct": -1.8877616540387825,
+      "margin_pct": -1.8072289156626504,
       "winner": "DEM",
-      "color": "#c6dbef"
+      "color": "#9ecae1"
     },
     {
       "county": "Gunnison",
@@ -347,9 +347,9 @@
       "dem_candidate": "Mark Udall",
       "rep_candidate": "Bob Schaffer",
       "margin": -2323,
-      "margin_pct": -28.889441611739837,
+      "margin_pct": -27.393867924528305,
       "winner": "DEM",
-      "color": "#3182bd"
+      "color": "#2876b5"
     },
     {
       "county": "Hinsdale",
@@ -360,9 +360,9 @@
       "dem_candidate": "Mark Udall",
       "rep_candidate": "Bob Schaffer",
       "margin": 65,
-      "margin_pct": 12.4282982791587,
+      "margin_pct": 11.669658886894076,
       "winner": "REP",
-      "color": "#ef3b2c"
+      "color": "#e93a2d"
     },
     {
       "county": "Huerfano",
@@ -373,9 +373,9 @@
       "dem_candidate": "Mark Udall",
       "rep_candidate": "Bob Schaffer",
       "margin": -639,
-      "margin_pct": -18.84399882040696,
+      "margin_pct": -17.579092159559835,
       "winner": "DEM",
-      "color": "#6baed6"
+      "color": "#3f8fc9"
     },
     {
       "county": "Jackson",
@@ -386,9 +386,9 @@
       "dem_candidate": "Mark Udall",
       "rep_candidate": "Bob Schaffer",
       "margin": 246,
-      "margin_pct": 30.22113022113022,
+      "margin_pct": 28.14645308924485,
       "winner": "REP",
-      "color": "#a50f15"
+      "color": "#cb181d"
     },
     {
       "county": "Jefferson",
@@ -399,9 +399,9 @@
       "dem_candidate": "Mark Udall",
       "rep_candidate": "Bob Schaffer",
       "margin": -29727,
-      "margin_pct": -10.868905504469755,
+      "margin_pct": -10.319975837779854,
       "winner": "DEM",
-      "color": "#6baed6"
+      "color": "#3f8fc9"
     },
     {
       "county": "Kiowa",
@@ -412,7 +412,7 @@
       "dem_candidate": "Mark Udall",
       "rep_candidate": "Bob Schaffer",
       "margin": 384,
-      "margin_pct": 48.854961832061065,
+      "margin_pct": 46.3768115942029,
       "winner": "REP",
       "color": "#67000d"
     },
@@ -425,7 +425,7 @@
       "dem_candidate": "Mark Udall",
       "rep_candidate": "Bob Schaffer",
       "margin": 1077,
-      "margin_pct": 34.91085899513776,
+      "margin_pct": 32.75547445255474,
       "winner": "REP",
       "color": "#a50f15"
     },
@@ -438,9 +438,9 @@
       "dem_candidate": "Mark Udall",
       "rep_candidate": "Bob Schaffer",
       "margin": -4999,
-      "margin_pct": -19.152522891843223,
+      "margin_pct": -18.603006847275974,
       "winner": "DEM",
-      "color": "#6baed6"
+      "color": "#3f8fc9"
     },
     {
       "county": "Lake",
@@ -451,9 +451,9 @@
       "dem_candidate": "Mark Udall",
       "rep_candidate": "Bob Schaffer",
       "margin": -874,
-      "margin_pct": -32.25092250922509,
+      "margin_pct": -29.972565157750342,
       "winner": "DEM",
-      "color": "#08519c"
+      "color": "#2876b5"
     },
     {
       "county": "Larimer",
@@ -464,9 +464,9 @@
       "dem_candidate": "Mark Udall",
       "rep_candidate": "Bob Schaffer",
       "margin": -12459,
-      "margin_pct": -8.143296927390734,
+      "margin_pct": -7.751364063384619,
       "winner": "DEM",
-      "color": "#9ecae1"
+      "color": "#5b9fd0"
     },
     {
       "county": "Las Animas",
@@ -477,9 +477,9 @@
       "dem_candidate": "Mark Udall",
       "rep_candidate": "Bob Schaffer",
       "margin": -1150,
-      "margin_pct": -18.747962178024128,
+      "margin_pct": -17.5599328141701,
       "winner": "DEM",
-      "color": "#6baed6"
+      "color": "#3f8fc9"
     },
     {
       "county": "Lincoln",
@@ -490,7 +490,7 @@
       "dem_candidate": "Mark Udall",
       "rep_candidate": "Bob Schaffer",
       "margin": 980,
-      "margin_pct": 46.934865900383144,
+      "margin_pct": 44.124268347591176,
       "winner": "REP",
       "color": "#67000d"
     },
@@ -503,7 +503,7 @@
       "dem_candidate": "Mark Udall",
       "rep_candidate": "Bob Schaffer",
       "margin": 2159,
-      "margin_pct": 26.262011920690913,
+      "margin_pct": 24.836075002875877,
       "winner": "REP",
       "color": "#cb181d"
     },
@@ -516,9 +516,9 @@
       "dem_candidate": "Mark Udall",
       "rep_candidate": "Bob Schaffer",
       "margin": 12991,
-      "margin_pct": 20.24371620463435,
+      "margin_pct": 19.331269902681466,
       "winner": "REP",
-      "color": "#cb181d"
+      "color": "#e93a2d"
     },
     {
       "county": "Mineral",
@@ -529,9 +529,9 @@
       "dem_candidate": "Mark Udall",
       "rep_candidate": "Bob Schaffer",
       "margin": -28,
-      "margin_pct": -4.946996466431095,
+      "margin_pct": -4.5602605863192185,
       "winner": "DEM",
-      "color": "#c6dbef"
+      "color": "#9ecae1"
     },
     {
       "county": "Moffat",
@@ -542,7 +542,7 @@
       "dem_candidate": "Mark Udall",
       "rep_candidate": "Bob Schaffer",
       "margin": 1776,
-      "margin_pct": 33.370913190529876,
+      "margin_pct": 30.973142657830483,
       "winner": "REP",
       "color": "#a50f15"
     },
@@ -555,9 +555,9 @@
       "dem_candidate": "Mark Udall",
       "rep_candidate": "Bob Schaffer",
       "margin": 1260,
-      "margin_pct": 11.38211382113821,
+      "margin_pct": 10.936550646645255,
       "winner": "REP",
-      "color": "#ef3b2c"
+      "color": "#e93a2d"
     },
     {
       "county": "Montrose",
@@ -568,7 +568,7 @@
       "dem_candidate": "Mark Udall",
       "rep_candidate": "Bob Schaffer",
       "margin": 3889,
-      "margin_pct": 21.829918607914678,
+      "margin_pct": 20.694976585781184,
       "winner": "REP",
       "color": "#cb181d"
     },
@@ -581,9 +581,9 @@
       "dem_candidate": "Mark Udall",
       "rep_candidate": "Bob Schaffer",
       "margin": 1468,
-      "margin_pct": 15.663679043960736,
+      "margin_pct": 14.817805592005653,
       "winner": "REP",
-      "color": "#ef3b2c"
+      "color": "#e93a2d"
     },
     {
       "county": "Otero",
@@ -594,7 +594,7 @@
       "dem_candidate": "Mark Udall",
       "rep_candidate": "Bob Schaffer",
       "margin": 227,
-      "margin_pct": 3.035165129027945,
+      "margin_pct": 2.869422323347238,
       "winner": "REP",
       "color": "#fcae91"
     },
@@ -607,9 +607,9 @@
       "dem_candidate": "Mark Udall",
       "rep_candidate": "Bob Schaffer",
       "margin": -269,
-      "margin_pct": -9.298306256481162,
+      "margin_pct": -8.993647609495152,
       "winner": "DEM",
-      "color": "#9ecae1"
+      "color": "#5b9fd0"
     },
     {
       "county": "Park",
@@ -620,9 +620,9 @@
       "dem_candidate": "Mark Udall",
       "rep_candidate": "Bob Schaffer",
       "margin": 531,
-      "margin_pct": 6.237519088452954,
+      "margin_pct": 5.823645536301821,
       "winner": "REP",
-      "color": "#fb6a4a"
+      "color": "#f7634b"
     },
     {
       "county": "Phillips",
@@ -633,7 +633,7 @@
       "dem_candidate": "Mark Udall",
       "rep_candidate": "Bob Schaffer",
       "margin": 770,
-      "margin_pct": 36.59695817490494,
+      "margin_pct": 35.11171910624715,
       "winner": "REP",
       "color": "#a50f15"
     },
@@ -646,7 +646,7 @@
       "dem_candidate": "Mark Udall",
       "rep_candidate": "Bob Schaffer",
       "margin": -4524,
-      "margin_pct": -48.78153978865646,
+      "margin_pct": -47.10046850598646,
       "winner": "DEM",
       "color": "#08306b"
     },
@@ -659,9 +659,9 @@
       "dem_candidate": "Mark Udall",
       "rep_candidate": "Bob Schaffer",
       "margin": 814,
-      "margin_pct": 19.036482694106642,
+      "margin_pct": 18.020810272304626,
       "winner": "REP",
-      "color": "#ef3b2c"
+      "color": "#e93a2d"
     },
     {
       "county": "Pueblo",
@@ -672,9 +672,9 @@
       "dem_candidate": "Mark Udall",
       "rep_candidate": "Bob Schaffer",
       "margin": -14724,
-      "margin_pct": -21.69889177080877,
+      "margin_pct": -20.67483887274106,
       "winner": "DEM",
-      "color": "#3182bd"
+      "color": "#2876b5"
     },
     {
       "county": "Rio Blanco",
@@ -685,7 +685,7 @@
       "dem_candidate": "Mark Udall",
       "rep_candidate": "Bob Schaffer",
       "margin": 1508,
-      "margin_pct": 51.53793574846206,
+      "margin_pct": 48.92926670992862,
       "winner": "REP",
       "color": "#67000d"
     },
@@ -698,7 +698,7 @@
       "dem_candidate": "Mark Udall",
       "rep_candidate": "Bob Schaffer",
       "margin": 228,
-      "margin_pct": 4.569138276553106,
+      "margin_pct": 4.280082598085226,
       "winner": "REP",
       "color": "#fcae91"
     },
@@ -711,9 +711,9 @@
       "dem_candidate": "Mark Udall",
       "rep_candidate": "Bob Schaffer",
       "margin": -3263,
-      "margin_pct": -26.4531820024321,
+      "margin_pct": -25.39299610894942,
       "winner": "DEM",
-      "color": "#3182bd"
+      "color": "#2876b5"
     },
     {
       "county": "Saguache",
@@ -724,7 +724,7 @@
       "dem_candidate": "Mark Udall",
       "rep_candidate": "Bob Schaffer",
       "margin": -799,
-      "margin_pct": -32.466477041852905,
+      "margin_pct": -30.02630590003758,
       "winner": "DEM",
       "color": "#08519c"
     },
@@ -737,9 +737,9 @@
       "dem_candidate": "Mark Udall",
       "rep_candidate": "Bob Schaffer",
       "margin": -91,
-      "margin_pct": -19.912472647702405,
+      "margin_pct": -18.72427983539095,
       "winner": "DEM",
-      "color": "#6baed6"
+      "color": "#3f8fc9"
     },
     {
       "county": "San Miguel",
@@ -750,7 +750,7 @@
       "dem_candidate": "Mark Udall",
       "rep_candidate": "Bob Schaffer",
       "margin": -2117,
-      "margin_pct": -53.5542625853782,
+      "margin_pct": -50.92614866490257,
       "winner": "DEM",
       "color": "#08306b"
     },
@@ -763,9 +763,9 @@
       "dem_candidate": "Mark Udall",
       "rep_candidate": "Bob Schaffer",
       "margin": 255,
-      "margin_pct": 20.78239608801956,
+      "margin_pct": 19.347496206373293,
       "winner": "REP",
-      "color": "#cb181d"
+      "color": "#e93a2d"
     },
     {
       "county": "Summit",
@@ -776,7 +776,7 @@
       "dem_candidate": "Mark Udall",
       "rep_candidate": "Bob Schaffer",
       "margin": -4700,
-      "margin_pct": -33.935018050541515,
+      "margin_pct": -32.62303047129868,
       "winner": "DEM",
       "color": "#08519c"
     },
@@ -789,7 +789,7 @@
       "dem_candidate": "Mark Udall",
       "rep_candidate": "Bob Schaffer",
       "margin": 3300,
-      "margin_pct": 27.848101265822784,
+      "margin_pct": 26.332588573252476,
       "winner": "REP",
       "color": "#cb181d"
     },
@@ -802,7 +802,7 @@
       "dem_candidate": "Mark Udall",
       "rep_candidate": "Bob Schaffer",
       "margin": 1123,
-      "margin_pct": 48.17674817674818,
+      "margin_pct": 45.96807204257061,
       "winner": "REP",
       "color": "#67000d"
     },
@@ -815,9 +815,9 @@
       "dem_candidate": "Mark Udall",
       "rep_candidate": "Bob Schaffer",
       "margin": 5731,
-      "margin_pct": 5.921983983466805,
+      "margin_pct": 5.570621798423391,
       "winner": "REP",
-      "color": "#fb6a4a"
+      "color": "#f7634b"
     },
     {
       "county": "Yuma",
@@ -828,7 +828,7 @@
       "dem_candidate": "Mark Udall",
       "rep_candidate": "Bob Schaffer",
       "margin": 1616,
-      "margin_pct": 39.261418853255584,
+      "margin_pct": 37.520315765033665,
       "winner": "REP",
       "color": "#a50f15"
     }

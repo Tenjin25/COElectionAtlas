@@ -9,9 +9,9 @@
       "dem_candidate": "Joseph R. Biden / Kamala D. Harris",
       "rep_candidate": "Donald J. Trump / Michael R. Pence",
       "margin": -38545,
-      "margin_pct": -16.768975763402782,
+      "margin_pct": -16.281574723325168,
       "winner": "DEM",
-      "color": "#6baed6"
+      "color": "#3f8fc9"
     },
     {
       "county": "Alamosa",
@@ -22,9 +22,9 @@
       "dem_candidate": "Joseph R. Biden / Kamala D. Harris",
       "rep_candidate": "Donald J. Trump / Michael R. Pence",
       "margin": 54,
-      "margin_pct": 0.7131537242472267,
+      "margin_pct": 0.6915983606557377,
       "winner": "REP",
-      "color": "#fee8c8"
+      "color": "#f4c9c5"
     },
     {
       "county": "Arapahoe",
@@ -35,9 +35,9 @@
       "dem_candidate": "Joseph R. Biden / Kamala D. Harris",
       "rep_candidate": "Donald J. Trump / Michael R. Pence",
       "margin": -86284,
-      "margin_pct": -25.308421083506875,
+      "margin_pct": -24.63968839149816,
       "winner": "DEM",
-      "color": "#3182bd"
+      "color": "#2876b5"
     },
     {
       "county": "Archuleta",
@@ -48,9 +48,9 @@
       "dem_candidate": "Joseph R. Biden / Kamala D. Harris",
       "rep_candidate": "Donald J. Trump / Michael R. Pence",
       "margin": 1451,
-      "margin_pct": 16.254060714685785,
+      "margin_pct": 15.86832895888014,
       "winner": "REP",
-      "color": "#ef3b2c"
+      "color": "#e93a2d"
     },
     {
       "county": "Baca",
@@ -61,7 +61,7 @@
       "dem_candidate": "Joseph R. Biden / Kamala D. Harris",
       "rep_candidate": "Donald J. Trump / Michael R. Pence",
       "margin": 1550,
-      "margin_pct": 70.97069597069597,
+      "margin_pct": 69.66292134831461,
       "winner": "REP",
       "color": "#67000d"
     },
@@ -74,7 +74,7 @@
       "dem_candidate": "Joseph R. Biden / Kamala D. Harris",
       "rep_candidate": "Donald J. Trump / Michael R. Pence",
       "margin": 771,
-      "margin_pct": 34.49664429530201,
+      "margin_pct": 33.90501319261214,
       "winner": "REP",
       "color": "#a50f15"
     },
@@ -87,7 +87,7 @@
       "dem_candidate": "Joseph R. Biden / Kamala D. Harris",
       "rep_candidate": "Donald J. Trump / Michael R. Pence",
       "margin": -116588,
-      "margin_pct": -57.834217967161074,
+      "margin_pct": -56.56563696260753,
       "winner": "DEM",
       "color": "#08306b"
     },
@@ -100,9 +100,9 @@
       "dem_candidate": "Joseph R. Biden / Kamala D. Harris",
       "rep_candidate": "Donald J. Trump / Michael R. Pence",
       "margin": -12782,
-      "margin_pct": -28.171559552146697,
+      "margin_pct": -27.41036198318751,
       "winner": "DEM",
-      "color": "#3182bd"
+      "color": "#2876b5"
     },
     {
       "county": "Chaffee",
@@ -113,9 +113,9 @@
       "dem_candidate": "Joseph R. Biden / Kamala D. Harris",
       "rep_candidate": "Donald J. Trump / Michael R. Pence",
       "margin": -938,
-      "margin_pct": -7.00941563293977,
+      "margin_pct": -6.837731447732906,
       "winner": "DEM",
-      "color": "#9ecae1"
+      "color": "#5b9fd0"
     },
     {
       "county": "Cheyenne",
@@ -126,7 +126,7 @@
       "dem_candidate": "Joseph R. Biden / Kamala D. Harris",
       "rep_candidate": "Donald J. Trump / Michael R. Pence",
       "margin": 862,
-      "margin_pct": 76.69039145907473,
+      "margin_pct": 75.88028169014085,
       "winner": "REP",
       "color": "#67000d"
     },
@@ -139,9 +139,9 @@
       "dem_candidate": "Joseph R. Biden / Kamala D. Harris",
       "rep_candidate": "Donald J. Trump / Michael R. Pence",
       "margin": -850,
-      "margin_pct": -13.368983957219251,
+      "margin_pct": -12.981062919975564,
       "winner": "DEM",
-      "color": "#6baed6"
+      "color": "#3f8fc9"
     },
     {
       "county": "Conejos",
@@ -152,9 +152,9 @@
       "dem_candidate": "Joseph R. Biden / Kamala D. Harris",
       "rep_candidate": "Donald J. Trump / Michael R. Pence",
       "margin": 327,
-      "margin_pct": 7.703180212014134,
+      "margin_pct": 7.5467343641818605,
       "winner": "REP",
-      "color": "#fb6a4a"
+      "color": "#f7634b"
     },
     {
       "county": "Costilla",
@@ -165,9 +165,9 @@
       "dem_candidate": "Joseph R. Biden / Kamala D. Harris",
       "rep_candidate": "Donald J. Trump / Michael R. Pence",
       "margin": -570,
-      "margin_pct": -27.77777777777778,
+      "margin_pct": -27.22063037249284,
       "winner": "DEM",
-      "color": "#3182bd"
+      "color": "#2876b5"
     },
     {
       "county": "Crowley",
@@ -178,7 +178,7 @@
       "dem_candidate": "Joseph R. Biden / Kamala D. Harris",
       "rep_candidate": "Donald J. Trump / Michael R. Pence",
       "margin": 834,
-      "margin_pct": 48.82903981264637,
+      "margin_pct": 47.65714285714286,
       "winner": "REP",
       "color": "#67000d"
     },
@@ -191,7 +191,7 @@
       "dem_candidate": "Joseph R. Biden / Kamala D. Harris",
       "rep_candidate": "Donald J. Trump / Michael R. Pence",
       "margin": 1362,
-      "margin_pct": 37.98103736754044,
+      "margin_pct": 37.469050894085285,
       "winner": "REP",
       "color": "#a50f15"
     },
@@ -204,7 +204,7 @@
       "dem_candidate": "Joseph R. Biden / Kamala D. Harris",
       "rep_candidate": "Donald J. Trump / Michael R. Pence",
       "margin": 7194,
-      "margin_pct": 37.92703500632644,
+      "margin_pct": 37.13990707279298,
       "winner": "REP",
       "color": "#a50f15"
     },
@@ -217,7 +217,7 @@
       "dem_candidate": "Joseph R. Biden / Kamala D. Harris",
       "rep_candidate": "Donald J. Trump / Michael R. Pence",
       "margin": -241675,
-      "margin_pct": -62.78724172600939,
+      "margin_pct": -61.36546572243283,
       "winner": "DEM",
       "color": "#08306b"
     },
@@ -230,7 +230,7 @@
       "dem_candidate": "Joseph R. Biden / Kamala D. Harris",
       "rep_candidate": "Donald J. Trump / Michael R. Pence",
       "margin": 748,
-      "margin_pct": 52.307692307692314,
+      "margin_pct": 51.62180814354728,
       "winner": "REP",
       "color": "#67000d"
     },
@@ -243,9 +243,9 @@
       "dem_candidate": "Joseph R. Biden / Kamala D. Harris",
       "rep_candidate": "Donald J. Trump / Michael R. Pence",
       "margin": 16617,
-      "margin_pct": 7.35516082913205,
+      "margin_pct": 7.174715571770903,
       "winner": "REP",
-      "color": "#fb6a4a"
+      "color": "#f7634b"
     },
     {
       "county": "Eagle",
@@ -256,9 +256,9 @@
       "dem_candidate": "Joseph R. Biden / Kamala D. Harris",
       "rep_candidate": "Donald J. Trump / Michael R. Pence",
       "margin": -8696,
-      "margin_pct": -30.53370786516854,
+      "margin_pct": -29.842141386410432,
       "winner": "DEM",
-      "color": "#08519c"
+      "color": "#2876b5"
     },
     {
       "county": "El Paso",
@@ -269,9 +269,9 @@
       "dem_candidate": "Joseph R. Biden / Kamala D. Harris",
       "rep_candidate": "Donald J. Trump / Michael R. Pence",
       "margin": 40887,
-      "margin_pct": 11.209011730711765,
+      "margin_pct": 10.7923695595366,
       "winner": "REP",
-      "color": "#ef3b2c"
+      "color": "#e93a2d"
     },
     {
       "county": "Elbert",
@@ -282,7 +282,7 @@
       "dem_candidate": "Joseph R. Biden / Kamala D. Harris",
       "rep_candidate": "Donald J. Trump / Michael R. Pence",
       "margin": 9537,
-      "margin_pct": 51.50402332991305,
+      "margin_pct": 50.23968814202181,
       "winner": "REP",
       "color": "#67000d"
     },
@@ -295,9 +295,9 @@
       "dem_candidate": "Joseph R. Biden / Kamala D. Harris",
       "rep_candidate": "Donald J. Trump / Michael R. Pence",
       "margin": 10148,
-      "margin_pct": 40.77794744032789,
+      "margin_pct": 39.707320890558364,
       "winner": "REP",
-      "color": "#67000d"
+      "color": "#a50f15"
     },
     {
       "county": "Garfield",
@@ -308,9 +308,9 @@
       "dem_candidate": "Joseph R. Biden / Kamala D. Harris",
       "rep_candidate": "Donald J. Trump / Michael R. Pence",
       "margin": -710,
-      "margin_pct": -2.3553609341825905,
+      "margin_pct": -2.2974372249546984,
       "winner": "DEM",
-      "color": "#c6dbef"
+      "color": "#9ecae1"
     },
     {
       "county": "Gilpin",
@@ -321,9 +321,9 @@
       "dem_candidate": "Joseph R. Biden / Kamala D. Harris",
       "rep_candidate": "Donald J. Trump / Michael R. Pence",
       "margin": -390,
-      "margin_pct": -9.615384615384617,
+      "margin_pct": -9.316770186335404,
       "winner": "DEM",
-      "color": "#9ecae1"
+      "color": "#5b9fd0"
     },
     {
       "county": "Grand",
@@ -334,7 +334,7 @@
       "dem_candidate": "Joseph R. Biden / Kamala D. Harris",
       "rep_candidate": "Donald J. Trump / Michael R. Pence",
       "margin": 173,
-      "margin_pct": 1.8033983112686331,
+      "margin_pct": 1.7527862208713274,
       "winner": "REP",
       "color": "#fcae91"
     },
@@ -347,7 +347,7 @@
       "dem_candidate": "Joseph R. Biden / Kamala D. Harris",
       "rep_candidate": "Donald J. Trump / Michael R. Pence",
       "margin": -3397,
-      "margin_pct": -31.25977730744456,
+      "margin_pct": -30.35746201966041,
       "winner": "DEM",
       "color": "#08519c"
     },
@@ -360,9 +360,9 @@
       "dem_candidate": "Joseph R. Biden / Kamala D. Harris",
       "rep_candidate": "Donald J. Trump / Michael R. Pence",
       "margin": 98,
-      "margin_pct": 16.11842105263158,
+      "margin_pct": 15.50632911392405,
       "winner": "REP",
-      "color": "#ef3b2c"
+      "color": "#e93a2d"
     },
     {
       "county": "Huerfano",
@@ -373,7 +373,7 @@
       "dem_candidate": "Joseph R. Biden / Kamala D. Harris",
       "rep_candidate": "Donald J. Trump / Michael R. Pence",
       "margin": 127,
-      "margin_pct": 2.9679831736387006,
+      "margin_pct": 2.882433045846573,
       "winner": "REP",
       "color": "#fcae91"
     },
@@ -386,7 +386,7 @@
       "dem_candidate": "Joseph R. Biden / Kamala D. Harris",
       "rep_candidate": "Donald J. Trump / Michael R. Pence",
       "margin": 506,
-      "margin_pct": 59.112149532710276,
+      "margin_pct": 57.76255707762557,
       "winner": "REP",
       "color": "#67000d"
     },
@@ -399,9 +399,9 @@
       "dem_candidate": "Joseph R. Biden / Kamala D. Harris",
       "rep_candidate": "Donald J. Trump / Michael R. Pence",
       "margin": -69979,
-      "margin_pct": -19.07756813417191,
+      "margin_pct": -18.54445910779684,
       "winner": "DEM",
-      "color": "#6baed6"
+      "color": "#3f8fc9"
     },
     {
       "county": "Kiowa",
@@ -412,7 +412,7 @@
       "dem_candidate": "Joseph R. Biden / Kamala D. Harris",
       "rep_candidate": "Donald J. Trump / Michael R. Pence",
       "margin": 697,
-      "margin_pct": 78.05151175811869,
+      "margin_pct": 77.18715393133998,
       "winner": "REP",
       "color": "#67000d"
     },
@@ -425,7 +425,7 @@
       "dem_candidate": "Joseph R. Biden / Kamala D. Harris",
       "rep_candidate": "Donald J. Trump / Michael R. Pence",
       "margin": 2482,
-      "margin_pct": 65.2128218602207,
+      "margin_pct": 64.11779901834151,
       "winner": "REP",
       "color": "#67000d"
     },
@@ -438,9 +438,9 @@
       "dem_candidate": "Joseph R. Biden / Kamala D. Harris",
       "rep_candidate": "Donald J. Trump / Michael R. Pence",
       "margin": -6315,
-      "margin_pct": -18.156464736494062,
+      "margin_pct": -17.705442005214906,
       "winner": "DEM",
-      "color": "#6baed6"
+      "color": "#3f8fc9"
     },
     {
       "county": "Lake",
@@ -451,9 +451,9 @@
       "dem_candidate": "Joseph R. Biden / Kamala D. Harris",
       "rep_candidate": "Donald J. Trump / Michael R. Pence",
       "margin": -806,
-      "margin_pct": -21.210526315789473,
+      "margin_pct": -20.348396869477405,
       "winner": "DEM",
-      "color": "#3182bd"
+      "color": "#2876b5"
     },
     {
       "county": "Larimer",
@@ -464,9 +464,9 @@
       "dem_candidate": "Joseph R. Biden / Kamala D. Harris",
       "rep_candidate": "Donald J. Trump / Michael R. Pence",
       "margin": -34631,
-      "margin_pct": -15.914323396550694,
+      "margin_pct": -15.436974565165063,
       "winner": "DEM",
-      "color": "#6baed6"
+      "color": "#3f8fc9"
     },
     {
       "county": "Las Animas",
@@ -477,9 +477,9 @@
       "dem_candidate": "Joseph R. Biden / Kamala D. Harris",
       "rep_candidate": "Donald J. Trump / Michael R. Pence",
       "margin": 787,
-      "margin_pct": 10.114381184937669,
+      "margin_pct": 9.885692752166813,
       "winner": "REP",
-      "color": "#ef3b2c"
+      "color": "#f7634b"
     },
     {
       "county": "Lincoln",
@@ -490,7 +490,7 @@
       "dem_candidate": "Joseph R. Biden / Kamala D. Harris",
       "rep_candidate": "Donald J. Trump / Michael R. Pence",
       "margin": 1665,
-      "margin_pct": 63.91554702495201,
+      "margin_pct": 62.80648811769144,
       "winner": "REP",
       "color": "#67000d"
     },
@@ -503,7 +503,7 @@
       "dem_candidate": "Joseph R. Biden / Kamala D. Harris",
       "rep_candidate": "Donald J. Trump / Michael R. Pence",
       "margin": 5869,
-      "margin_pct": 56.95293546821931,
+      "margin_pct": 55.725408279529056,
       "winner": "REP",
       "color": "#67000d"
     },
@@ -516,7 +516,7 @@
       "dem_candidate": "Joseph R. Biden / Kamala D. Harris",
       "rep_candidate": "Donald J. Trump / Michael R. Pence",
       "margin": 25358,
-      "margin_pct": 28.675788759470766,
+      "margin_pct": 27.981858909989736,
       "winner": "REP",
       "color": "#cb181d"
     },
@@ -529,9 +529,9 @@
       "dem_candidate": "Joseph R. Biden / Kamala D. Harris",
       "rep_candidate": "Donald J. Trump / Michael R. Pence",
       "margin": 110,
-      "margin_pct": 14.78494623655914,
+      "margin_pct": 14.550264550264549,
       "winner": "REP",
-      "color": "#ef3b2c"
+      "color": "#e93a2d"
     },
     {
       "county": "Moffat",
@@ -542,7 +542,7 @@
       "dem_candidate": "Joseph R. Biden / Kamala D. Harris",
       "rep_candidate": "Donald J. Trump / Michael R. Pence",
       "margin": 4467,
-      "margin_pct": 64.99345264076823,
+      "margin_pct": 63.57813834329633,
       "winner": "REP",
       "color": "#67000d"
     },
@@ -555,7 +555,7 @@
       "dem_candidate": "Joseph R. Biden / Kamala D. Harris",
       "rep_candidate": "Donald J. Trump / Michael R. Pence",
       "margin": 3470,
-      "margin_pct": 22.916391493858143,
+      "margin_pct": 22.387096774193548,
       "winner": "REP",
       "color": "#cb181d"
     },
@@ -568,7 +568,7 @@
       "dem_candidate": "Joseph R. Biden / Kamala D. Harris",
       "rep_candidate": "Donald J. Trump / Michael R. Pence",
       "margin": 9083,
-      "margin_pct": 37.1386515108149,
+      "margin_pct": 36.445710617125435,
       "winner": "REP",
       "color": "#a50f15"
     },
@@ -581,7 +581,7 @@
       "dem_candidate": "Joseph R. Biden / Kamala D. Harris",
       "rep_candidate": "Donald J. Trump / Michael R. Pence",
       "margin": 5717,
-      "margin_pct": 42.445615858638355,
+      "margin_pct": 41.59633294528521,
       "winner": "REP",
       "color": "#67000d"
     },
@@ -594,7 +594,7 @@
       "dem_candidate": "Joseph R. Biden / Kamala D. Harris",
       "rep_candidate": "Donald J. Trump / Michael R. Pence",
       "margin": 2151,
-      "margin_pct": 22.97831428266211,
+      "margin_pct": 22.462406015037594,
       "winner": "REP",
       "color": "#cb181d"
     },
@@ -607,9 +607,9 @@
       "dem_candidate": "Joseph R. Biden / Kamala D. Harris",
       "rep_candidate": "Donald J. Trump / Michael R. Pence",
       "margin": -788,
-      "margin_pct": -19.989852866565194,
+      "margin_pct": -19.601990049751244,
       "winner": "DEM",
-      "color": "#6baed6"
+      "color": "#3f8fc9"
     },
     {
       "county": "Park",
@@ -620,9 +620,9 @@
       "dem_candidate": "Joseph R. Biden / Kamala D. Harris",
       "rep_candidate": "Donald J. Trump / Michael R. Pence",
       "margin": 2088,
-      "margin_pct": 17.55506978308391,
+      "margin_pct": 16.988040029289724,
       "winner": "REP",
-      "color": "#ef3b2c"
+      "color": "#e93a2d"
     },
     {
       "county": "Phillips",
@@ -633,7 +633,7 @@
       "dem_candidate": "Joseph R. Biden / Kamala D. Harris",
       "rep_candidate": "Donald J. Trump / Michael R. Pence",
       "margin": 1472,
-      "margin_pct": 60.2291325695581,
+      "margin_pct": 59.23541247484909,
       "winner": "REP",
       "color": "#67000d"
     },
@@ -646,7 +646,7 @@
       "dem_candidate": "Joseph R. Biden / Kamala D. Harris",
       "rep_candidate": "Donald J. Trump / Michael R. Pence",
       "margin": -6209,
-      "margin_pct": -52.75724360608378,
+      "margin_pct": -51.927741072175294,
       "winner": "DEM",
       "color": "#08306b"
     },
@@ -659,7 +659,7 @@
       "dem_candidate": "Joseph R. Biden / Kamala D. Harris",
       "rep_candidate": "Donald J. Trump / Michael R. Pence",
       "margin": 2550,
-      "margin_pct": 46.65203073545554,
+      "margin_pct": 45.855062039201584,
       "winner": "REP",
       "color": "#67000d"
     },
@@ -672,9 +672,9 @@
       "dem_candidate": "Joseph R. Biden / Kamala D. Harris",
       "rep_candidate": "Donald J. Trump / Michael R. Pence",
       "margin": -1520,
-      "margin_pct": -1.766948758486004,
+      "margin_pct": -1.7213848087790626,
       "winner": "DEM",
-      "color": "#c6dbef"
+      "color": "#9ecae1"
     },
     {
       "county": "Rio Blanco",
@@ -685,7 +685,7 @@
       "dem_candidate": "Joseph R. Biden / Kamala D. Harris",
       "rep_candidate": "Donald J. Trump / Michael R. Pence",
       "margin": 2500,
-      "margin_pct": 69.02263942573164,
+      "margin_pct": 67.73232186399349,
       "winner": "REP",
       "color": "#67000d"
     },
@@ -698,9 +698,9 @@
       "dem_candidate": "Joseph R. Biden / Kamala D. Harris",
       "rep_candidate": "Donald J. Trump / Michael R. Pence",
       "margin": 1165,
-      "margin_pct": 18.92770105605199,
+      "margin_pct": 18.477398889770026,
       "winner": "REP",
-      "color": "#ef3b2c"
+      "color": "#e93a2d"
     },
     {
       "county": "Routt",
@@ -711,9 +711,9 @@
       "dem_candidate": "Joseph R. Biden / Kamala D. Harris",
       "rep_candidate": "Donald J. Trump / Michael R. Pence",
       "margin": -4657,
-      "margin_pct": -28.212273580905073,
+      "margin_pct": -27.595401753970133,
       "winner": "DEM",
-      "color": "#3182bd"
+      "color": "#2876b5"
     },
     {
       "county": "Saguache",
@@ -724,9 +724,9 @@
       "dem_candidate": "Joseph R. Biden / Kamala D. Harris",
       "rep_candidate": "Donald J. Trump / Michael R. Pence",
       "margin": -471,
-      "margin_pct": -14.285714285714285,
+      "margin_pct": -13.897904986721747,
       "winner": "DEM",
-      "color": "#6baed6"
+      "color": "#3f8fc9"
     },
     {
       "county": "San Juan",
@@ -737,9 +737,9 @@
       "dem_candidate": "Joseph R. Biden / Kamala D. Harris",
       "rep_candidate": "Donald J. Trump / Michael R. Pence",
       "margin": -140,
-      "margin_pct": -25.735294117647058,
+      "margin_pct": -24.91103202846975,
       "winner": "DEM",
-      "color": "#3182bd"
+      "color": "#2876b5"
     },
     {
       "county": "San Miguel",
@@ -750,7 +750,7 @@
       "dem_candidate": "Joseph R. Biden / Kamala D. Harris",
       "rep_candidate": "Donald J. Trump / Michael R. Pence",
       "margin": -2788,
-      "margin_pct": -55.098814229249015,
+      "margin_pct": -54.16747619972799,
       "winner": "DEM",
       "color": "#08306b"
     },
@@ -763,7 +763,7 @@
       "dem_candidate": "Joseph R. Biden / Kamala D. Harris",
       "rep_candidate": "Donald J. Trump / Michael R. Pence",
       "margin": 820,
-      "margin_pct": 57.66526019690576,
+      "margin_pct": 56.708160442600274,
       "winner": "REP",
       "color": "#67000d"
     },
@@ -776,9 +776,9 @@
       "dem_candidate": "Joseph R. Biden / Kamala D. Harris",
       "rep_candidate": "Donald J. Trump / Michael R. Pence",
       "margin": -7309,
-      "margin_pct": -40.71185874227148,
+      "margin_pct": -39.55300611504951,
       "winner": "DEM",
-      "color": "#08306b"
+      "color": "#08519c"
     },
     {
       "county": "Teller",
@@ -789,7 +789,7 @@
       "dem_candidate": "Joseph R. Biden / Kamala D. Harris",
       "rep_candidate": "Donald J. Trump / Michael R. Pence",
       "margin": 5963,
-      "margin_pct": 36.09782674496035,
+      "margin_pct": 35.20278646909499,
       "winner": "REP",
       "color": "#a50f15"
     },
@@ -802,7 +802,7 @@
       "dem_candidate": "Joseph R. Biden / Kamala D. Harris",
       "rep_candidate": "Donald J. Trump / Michael R. Pence",
       "margin": 2226,
-      "margin_pct": 75.10121457489879,
+      "margin_pct": 74.00265957446808,
       "winner": "REP",
       "color": "#67000d"
     },
@@ -815,9 +815,9 @@
       "dem_candidate": "Joseph R. Biden / Kamala D. Harris",
       "rep_candidate": "Donald J. Trump / Michael R. Pence",
       "margin": 30085,
-      "margin_pct": 18.547517030917664,
+      "margin_pct": 18.01777522248973,
       "winner": "REP",
-      "color": "#ef3b2c"
+      "color": "#e93a2d"
     },
     {
       "county": "Yuma",
@@ -828,7 +828,7 @@
       "dem_candidate": "Joseph R. Biden / Kamala D. Harris",
       "rep_candidate": "Donald J. Trump / Michael R. Pence",
       "margin": 3322,
-      "margin_pct": 67.9067865903516,
+      "margin_pct": 66.69343505320217,
       "winner": "REP",
       "color": "#67000d"
     }

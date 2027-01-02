@@ -9,9 +9,9 @@
       "dem_candidate": "Mark Udall",
       "rep_candidate": "Cory Gardner",
       "margin": -3681,
-      "margin_pct": -3.044388020941023,
+      "margin_pct": -2.8182493319960495,
       "winner": "DEM",
-      "color": "#c6dbef"
+      "color": "#9ecae1"
     },
     {
       "county": "Alamosa",
@@ -22,9 +22,9 @@
       "dem_candidate": "Mark Udall",
       "rep_candidate": "Cory Gardner",
       "margin": -89,
-      "margin_pct": -1.857649759966604,
+      "margin_pct": -1.729498639720171,
       "winner": "DEM",
-      "color": "#c6dbef"
+      "color": "#9ecae1"
     },
     {
       "county": "Arapahoe",
@@ -35,9 +35,9 @@
       "dem_candidate": "Mark Udall",
       "rep_candidate": "Cory Gardner",
       "margin": -3432,
-      "margin_pct": -1.6245231040130266,
+      "margin_pct": -1.5352544890089737,
       "winner": "DEM",
-      "color": "#c6dbef"
+      "color": "#9ecae1"
     },
     {
       "county": "Archuleta",
@@ -48,9 +48,9 @@
       "dem_candidate": "Mark Udall",
       "rep_candidate": "Cory Gardner",
       "margin": 1073,
-      "margin_pct": 20.903954802259886,
+      "margin_pct": 19.677241885200807,
       "winner": "REP",
-      "color": "#cb181d"
+      "color": "#e93a2d"
     },
     {
       "county": "Baca",
@@ -61,7 +61,7 @@
       "dem_candidate": "Mark Udall",
       "rep_candidate": "Cory Gardner",
       "margin": 1021,
-      "margin_pct": 59.11986103068906,
+      "margin_pct": 54.92200107584723,
       "winner": "REP",
       "color": "#67000d"
     },
@@ -74,9 +74,9 @@
       "dem_candidate": "Mark Udall",
       "rep_candidate": "Cory Gardner",
       "margin": 446,
-      "margin_pct": 30.71625344352617,
+      "margin_pct": 28.498402555910545,
       "winner": "REP",
-      "color": "#a50f15"
+      "color": "#cb181d"
     },
     {
       "county": "Boulder",
@@ -87,7 +87,7 @@
       "dem_candidate": "Mark Udall",
       "rep_candidate": "Cory Gardner",
       "margin": -58680,
-      "margin_pct": -42.975158190766344,
+      "margin_pct": -41.23073896332938,
       "winner": "DEM",
       "color": "#08306b"
     },
@@ -100,9 +100,9 @@
       "dem_candidate": "Mark Udall",
       "rep_candidate": "Cory Gardner",
       "margin": -476,
-      "margin_pct": -1.820824726493765,
+      "margin_pct": -1.7239505993987905,
       "winner": "DEM",
-      "color": "#c6dbef"
+      "color": "#9ecae1"
     },
     {
       "county": "Chaffee",
@@ -113,7 +113,7 @@
       "dem_candidate": "Mark Udall",
       "rep_candidate": "Cory Gardner",
       "margin": 369,
-      "margin_pct": 4.38294334243972,
+      "margin_pct": 4.1451359245113455,
       "winner": "REP",
       "color": "#fcae91"
     },
@@ -126,7 +126,7 @@
       "dem_candidate": "Mark Udall",
       "rep_candidate": "Cory Gardner",
       "margin": 728,
-      "margin_pct": 74.8971193415638,
+      "margin_pct": 70.13487475915221,
       "winner": "REP",
       "color": "#67000d"
     },
@@ -139,9 +139,9 @@
       "dem_candidate": "Mark Udall",
       "rep_candidate": "Cory Gardner",
       "margin": -357,
-      "margin_pct": -8.242900023089355,
+      "margin_pct": -7.677419354838709,
       "winner": "DEM",
-      "color": "#9ecae1"
+      "color": "#5b9fd0"
     },
     {
       "county": "Conejos",
@@ -152,7 +152,7 @@
       "dem_candidate": "Mark Udall",
       "rep_candidate": "Cory Gardner",
       "margin": 38,
-      "margin_pct": 1.1585365853658536,
+      "margin_pct": 1.0966810966810967,
       "winner": "REP",
       "color": "#fcae91"
     },
@@ -165,7 +165,7 @@
       "dem_candidate": "Mark Udall",
       "rep_candidate": "Cory Gardner",
       "margin": -516,
-      "margin_pct": -39.44954128440367,
+      "margin_pct": -36.83083511777302,
       "winner": "DEM",
       "color": "#08519c"
     },
@@ -178,9 +178,9 @@
       "dem_candidate": "Mark Udall",
       "rep_candidate": "Cory Gardner",
       "margin": 534,
-      "margin_pct": 43.69885433715221,
+      "margin_pct": 39.850746268656714,
       "winner": "REP",
-      "color": "#67000d"
+      "color": "#a50f15"
     },
     {
       "county": "Custer",
@@ -191,7 +191,7 @@
       "dem_candidate": "Mark Udall",
       "rep_candidate": "Cory Gardner",
       "margin": 919,
-      "margin_pct": 38.30762817840767,
+      "margin_pct": 36.52623211446741,
       "winner": "REP",
       "color": "#a50f15"
     },
@@ -204,7 +204,7 @@
       "dem_candidate": "Mark Udall",
       "rep_candidate": "Cory Gardner",
       "margin": 5695,
-      "margin_pct": 44.8319294654806,
+      "margin_pct": 42.373511904761905,
       "winner": "REP",
       "color": "#67000d"
     },
@@ -217,7 +217,7 @@
       "dem_candidate": "Mark Udall",
       "rep_candidate": "Cory Gardner",
       "margin": -106990,
-      "margin_pct": -48.50482373422312,
+      "margin_pct": -46.205404378263296,
       "winner": "DEM",
       "color": "#08306b"
     },
@@ -230,7 +230,7 @@
       "dem_candidate": "Mark Udall",
       "rep_candidate": "Cory Gardner",
       "margin": 407,
-      "margin_pct": 45.272525027808676,
+      "margin_pct": 42.13250517598344,
       "winner": "REP",
       "color": "#67000d"
     },
@@ -243,7 +243,7 @@
       "dem_candidate": "Mark Udall",
       "rep_candidate": "Cory Gardner",
       "margin": 41464,
-      "margin_pct": 31.462174671826393,
+      "margin_pct": 30.088020376027693,
       "winner": "REP",
       "color": "#a50f15"
     },
@@ -256,9 +256,9 @@
       "dem_candidate": "Mark Udall",
       "rep_candidate": "Cory Gardner",
       "margin": -2336,
-      "margin_pct": -14.123337363966144,
+      "margin_pct": -13.46630541303972,
       "winner": "DEM",
-      "color": "#6baed6"
+      "color": "#3f8fc9"
     },
     {
       "county": "El Paso",
@@ -269,9 +269,9 @@
       "dem_candidate": "Mark Udall",
       "rep_candidate": "Cory Gardner",
       "margin": 68268,
-      "margin_pct": 31.799295709042124,
+      "margin_pct": 29.92189486048897,
       "winner": "REP",
-      "color": "#a50f15"
+      "color": "#cb181d"
     },
     {
       "county": "Elbert",
@@ -282,7 +282,7 @@
       "dem_candidate": "Mark Udall",
       "rep_candidate": "Cory Gardner",
       "margin": 6581,
-      "margin_pct": 56.28153596168648,
+      "margin_pct": 52.821253712175945,
       "winner": "REP",
       "color": "#67000d"
     },
@@ -295,7 +295,7 @@
       "dem_candidate": "Mark Udall",
       "rep_candidate": "Cory Gardner",
       "margin": 6312,
-      "margin_pct": 39.803253878168746,
+      "margin_pct": 36.65292375587945,
       "winner": "REP",
       "color": "#a50f15"
     },
@@ -308,9 +308,9 @@
       "dem_candidate": "Mark Udall",
       "rep_candidate": "Cory Gardner",
       "margin": 1507,
-      "margin_pct": 8.24353153547399,
+      "margin_pct": 7.804650681029572,
       "winner": "REP",
-      "color": "#fb6a4a"
+      "color": "#f7634b"
     },
     {
       "county": "Gilpin",
@@ -321,9 +321,9 @@
       "dem_candidate": "Mark Udall",
       "rep_candidate": "Cory Gardner",
       "margin": -281,
-      "margin_pct": -10.729285987017946,
+      "margin_pct": -9.773913043478261,
       "winner": "DEM",
-      "color": "#6baed6"
+      "color": "#5b9fd0"
     },
     {
       "county": "Grand",
@@ -334,9 +334,9 @@
       "dem_candidate": "Mark Udall",
       "rep_candidate": "Cory Gardner",
       "margin": 843,
-      "margin_pct": 13.104305922586661,
+      "margin_pct": 12.39888218855714,
       "winner": "REP",
-      "color": "#ef3b2c"
+      "color": "#e93a2d"
     },
     {
       "county": "Gunnison",
@@ -347,9 +347,9 @@
       "dem_candidate": "Mark Udall",
       "rep_candidate": "Cory Gardner",
       "margin": -1169,
-      "margin_pct": -17.954231300875442,
+      "margin_pct": -16.861387566709936,
       "winner": "DEM",
-      "color": "#6baed6"
+      "color": "#3f8fc9"
     },
     {
       "county": "Hinsdale",
@@ -360,7 +360,7 @@
       "dem_candidate": "Mark Udall",
       "rep_candidate": "Cory Gardner",
       "margin": 116,
-      "margin_pct": 23.293172690763054,
+      "margin_pct": 22.179732313575524,
       "winner": "REP",
       "color": "#cb181d"
     },
@@ -373,9 +373,9 @@
       "dem_candidate": "Mark Udall",
       "rep_candidate": "Cory Gardner",
       "margin": -55,
-      "margin_pct": -1.86251269895022,
+      "margin_pct": -1.7203628401626525,
       "winner": "DEM",
-      "color": "#c6dbef"
+      "color": "#9ecae1"
     },
     {
       "county": "Jackson",
@@ -386,7 +386,7 @@
       "dem_candidate": "Mark Udall",
       "rep_candidate": "Cory Gardner",
       "margin": 368,
-      "margin_pct": 53.02593659942363,
+      "margin_pct": 50.06802721088436,
       "winner": "REP",
       "color": "#67000d"
     },
@@ -399,7 +399,7 @@
       "dem_candidate": "Mark Udall",
       "rep_candidate": "Cory Gardner",
       "margin": -868,
-      "margin_pct": -0.35964367101719497,
+      "margin_pct": -0.3388718845649322,
       "winner": "DEM",
       "color": "#f7f7f7"
     },
@@ -412,7 +412,7 @@
       "dem_candidate": "Mark Udall",
       "rep_candidate": "Cory Gardner",
       "margin": 509,
-      "margin_pct": 70.40110650069157,
+      "margin_pct": 66.8856767411301,
       "winner": "REP",
       "color": "#67000d"
     },
@@ -425,7 +425,7 @@
       "dem_candidate": "Mark Udall",
       "rep_candidate": "Cory Gardner",
       "margin": 1961,
-      "margin_pct": 66.81431005110733,
+      "margin_pct": 63.25806451612903,
       "winner": "REP",
       "color": "#67000d"
     },
@@ -438,9 +438,9 @@
       "dem_candidate": "Mark Udall",
       "rep_candidate": "Cory Gardner",
       "margin": -1678,
-      "margin_pct": -7.618269318078634,
+      "margin_pct": -7.334236636216618,
       "winner": "DEM",
-      "color": "#9ecae1"
+      "color": "#5b9fd0"
     },
     {
       "county": "Lake",
@@ -451,9 +451,9 @@
       "dem_candidate": "Mark Udall",
       "rep_candidate": "Cory Gardner",
       "margin": -405,
-      "margin_pct": -18.26792963464141,
+      "margin_pct": -16.584766584766587,
       "winner": "DEM",
-      "color": "#6baed6"
+      "color": "#3f8fc9"
     },
     {
       "county": "Larimer",
@@ -464,7 +464,7 @@
       "dem_candidate": "Mark Udall",
       "rep_candidate": "Cory Gardner",
       "margin": 541,
-      "margin_pct": 0.39242994653958024,
+      "margin_pct": 0.3713822834861881,
       "winner": "REP",
       "color": "#f7f7f7"
     },
@@ -477,9 +477,9 @@
       "dem_candidate": "Mark Udall",
       "rep_candidate": "Cory Gardner",
       "margin": 423,
-      "margin_pct": 8.161296546401697,
+      "margin_pct": 7.602444284687275,
       "winner": "REP",
-      "color": "#fb6a4a"
+      "color": "#f7634b"
     },
     {
       "county": "Lincoln",
@@ -490,7 +490,7 @@
       "dem_candidate": "Mark Udall",
       "rep_candidate": "Cory Gardner",
       "margin": 1236,
-      "margin_pct": 65.814696485623,
+      "margin_pct": 61.86186186186187,
       "winner": "REP",
       "color": "#67000d"
     },
@@ -503,7 +503,7 @@
       "dem_candidate": "Mark Udall",
       "rep_candidate": "Cory Gardner",
       "margin": 4071,
-      "margin_pct": 56.12849855232318,
+      "margin_pct": 52.733160621761655,
       "winner": "REP",
       "color": "#67000d"
     },
@@ -516,7 +516,7 @@
       "dem_candidate": "Mark Udall",
       "rep_candidate": "Cory Gardner",
       "margin": 23903,
-      "margin_pct": 43.679988304734756,
+      "margin_pct": 41.57694247795307,
       "winner": "REP",
       "color": "#67000d"
     },
@@ -529,9 +529,9 @@
       "dem_candidate": "Mark Udall",
       "rep_candidate": "Cory Gardner",
       "margin": 50,
-      "margin_pct": 8.960573476702509,
+      "margin_pct": 8.319467554076539,
       "winner": "REP",
-      "color": "#fb6a4a"
+      "color": "#f7634b"
     },
     {
       "county": "Moffat",
@@ -542,7 +542,7 @@
       "dem_candidate": "Mark Udall",
       "rep_candidate": "Cory Gardner",
       "margin": 2901,
-      "margin_pct": 63.716231056446304,
+      "margin_pct": 59.519901518260156,
       "winner": "REP",
       "color": "#67000d"
     },
@@ -555,7 +555,7 @@
       "dem_candidate": "Mark Udall",
       "rep_candidate": "Cory Gardner",
       "margin": 2431,
-      "margin_pct": 26.606107037320783,
+      "margin_pct": 25.069609157471383,
       "winner": "REP",
       "color": "#cb181d"
     },
@@ -568,7 +568,7 @@
       "dem_candidate": "Mark Udall",
       "rep_candidate": "Cory Gardner",
       "margin": 7836,
-      "margin_pct": 49.04243334585055,
+      "margin_pct": 47.065889843233826,
       "winner": "REP",
       "color": "#67000d"
     },
@@ -581,7 +581,7 @@
       "dem_candidate": "Mark Udall",
       "rep_candidate": "Cory Gardner",
       "margin": 3955,
-      "margin_pct": 47.748400338041776,
+      "margin_pct": 44.881979119382656,
       "winner": "REP",
       "color": "#67000d"
     },
@@ -594,7 +594,7 @@
       "dem_candidate": "Mark Udall",
       "rep_candidate": "Cory Gardner",
       "margin": 1482,
-      "margin_pct": 24.113244386592907,
+      "margin_pct": 22.315916277669025,
       "winner": "REP",
       "color": "#cb181d"
     },
@@ -607,9 +607,9 @@
       "dem_candidate": "Mark Udall",
       "rep_candidate": "Cory Gardner",
       "margin": -121,
-      "margin_pct": -4.673619157976053,
+      "margin_pct": -4.499814057270361,
       "winner": "DEM",
-      "color": "#c6dbef"
+      "color": "#9ecae1"
     },
     {
       "county": "Park",
@@ -620,7 +620,7 @@
       "dem_candidate": "Mark Udall",
       "rep_candidate": "Cory Gardner",
       "margin": 1846,
-      "margin_pct": 24.613333333333333,
+      "margin_pct": 22.97448662103298,
       "winner": "REP",
       "color": "#cb181d"
     },
@@ -633,7 +633,7 @@
       "dem_candidate": "Mark Udall",
       "rep_candidate": "Cory Gardner",
       "margin": 1159,
-      "margin_pct": 61.879337960491185,
+      "margin_pct": 58.62417804754679,
       "winner": "REP",
       "color": "#67000d"
     },
@@ -646,7 +646,7 @@
       "dem_candidate": "Mark Udall",
       "rep_candidate": "Cory Gardner",
       "margin": -3303,
-      "margin_pct": -43.952095808383234,
+      "margin_pct": -42.62485481997677,
       "winner": "DEM",
       "color": "#08306b"
     },
@@ -659,7 +659,7 @@
       "dem_candidate": "Mark Udall",
       "rep_candidate": "Cory Gardner",
       "margin": 1987,
-      "margin_pct": 52.83169369848445,
+      "margin_pct": 49.91208239135895,
       "winner": "REP",
       "color": "#67000d"
     },
@@ -672,9 +672,9 @@
       "dem_candidate": "Mark Udall",
       "rep_candidate": "Cory Gardner",
       "margin": -305,
-      "margin_pct": -0.5500550055005501,
+      "margin_pct": -0.5112560135440938,
       "winner": "DEM",
-      "color": "#e1f5fe"
+      "color": "#c7ddf0"
     },
     {
       "county": "Rio Blanco",
@@ -685,7 +685,7 @@
       "dem_candidate": "Mark Udall",
       "rep_candidate": "Cory Gardner",
       "margin": 1853,
-      "margin_pct": 71.96116504854369,
+      "margin_pct": 68.09996324880558,
       "winner": "REP",
       "color": "#67000d"
     },
@@ -698,7 +698,7 @@
       "dem_candidate": "Mark Udall",
       "rep_candidate": "Cory Gardner",
       "margin": 968,
-      "margin_pct": 23.609756097560975,
+      "margin_pct": 21.79198559207564,
       "winner": "REP",
       "color": "#cb181d"
     },
@@ -711,9 +711,9 @@
       "dem_candidate": "Mark Udall",
       "rep_candidate": "Cory Gardner",
       "margin": -1361,
-      "margin_pct": -13.723908440052435,
+      "margin_pct": -13.021431305013396,
       "winner": "DEM",
-      "color": "#6baed6"
+      "color": "#3f8fc9"
     },
     {
       "county": "Saguache",
@@ -724,9 +724,9 @@
       "dem_candidate": "Mark Udall",
       "rep_candidate": "Cory Gardner",
       "margin": -446,
-      "margin_pct": -20.571955719557195,
+      "margin_pct": -18.763146823727386,
       "winner": "DEM",
-      "color": "#3182bd"
+      "color": "#3f8fc9"
     },
     {
       "county": "San Juan",
@@ -737,9 +737,9 @@
       "dem_candidate": "Mark Udall",
       "rep_candidate": "Cory Gardner",
       "margin": -73,
-      "margin_pct": -16.704805491990847,
+      "margin_pct": -15.800865800865802,
       "winner": "DEM",
-      "color": "#6baed6"
+      "color": "#3f8fc9"
     },
     {
       "county": "San Miguel",
@@ -750,7 +750,7 @@
       "dem_candidate": "Mark Udall",
       "rep_candidate": "Cory Gardner",
       "margin": -1356,
-      "margin_pct": -43.798449612403104,
+      "margin_pct": -41.633404973902365,
       "winner": "DEM",
       "color": "#08306b"
     },
@@ -763,7 +763,7 @@
       "dem_candidate": "Mark Udall",
       "rep_candidate": "Cory Gardner",
       "margin": 591,
-      "margin_pct": 53.00448430493273,
+      "margin_pct": 49.004975124378106,
       "winner": "REP",
       "color": "#67000d"
     },
@@ -776,9 +776,9 @@
       "dem_candidate": "Mark Udall",
       "rep_candidate": "Cory Gardner",
       "margin": -2911,
-      "margin_pct": -26.456420976097426,
+      "margin_pct": -25.24280263614291,
       "winner": "DEM",
-      "color": "#3182bd"
+      "color": "#2876b5"
     },
     {
       "county": "Teller",
@@ -789,7 +789,7 @@
       "dem_candidate": "Mark Udall",
       "rep_candidate": "Cory Gardner",
       "margin": 4180,
-      "margin_pct": 39.82469512195122,
+      "margin_pct": 37.09949409780776,
       "winner": "REP",
       "color": "#a50f15"
     },
@@ -802,7 +802,7 @@
       "dem_candidate": "Mark Udall",
       "rep_candidate": "Cory Gardner",
       "margin": 1818,
-      "margin_pct": 79.31937172774869,
+      "margin_pct": 77.09923664122137,
       "winner": "REP",
       "color": "#67000d"
     },
@@ -815,7 +815,7 @@
       "dem_candidate": "Mark Udall",
       "rep_candidate": "Cory Gardner",
       "margin": 25038,
-      "margin_pct": 29.592946293494705,
+      "margin_pct": 27.571549702128596,
       "winner": "REP",
       "color": "#cb181d"
     },
@@ -828,7 +828,7 @@
       "dem_candidate": "Mark Udall",
       "rep_candidate": "Cory Gardner",
       "margin": 3166,
-      "margin_pct": 75.56085918854414,
+      "margin_pct": 73.73078714485328,
       "winner": "REP",
       "color": "#67000d"
     }

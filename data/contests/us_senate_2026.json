@@ -3,6 +3,7 @@
     "year": 2026,
     "contest_type": "us_senate",
     "geography": "county",
+    "margin_basis": "total_votes",
     "status": "certified",
     "certification_date": "2026-11-27",
     "source": "Colorado Political Data precinct export of Colorado Secretary of State county Clarity results",
@@ -21,7 +22,7 @@
       "dem_candidate": "John Hickenlooper",
       "rep_candidate": "Mark Baisley",
       "margin": -63646,
-      "margin_pct": -33.77628241187896,
+      "margin_pct": -32.085944313650366,
       "winner": "DEM",
       "color": "#08519c"
     },
@@ -34,9 +35,9 @@
       "dem_candidate": "John Hickenlooper",
       "rep_candidate": "Mark Baisley",
       "margin": -593,
-      "margin_pct": -10.069621327899474,
+      "margin_pct": -9.650122050447518,
       "winner": "DEM",
-      "color": "#6baed6"
+      "color": "#5b9fd0"
     },
     {
       "county": "Arapahoe",
@@ -47,7 +48,7 @@
       "dem_candidate": "John Hickenlooper",
       "rep_candidate": "Mark Baisley",
       "margin": -98332,
-      "margin_pct": -38.37046864634955,
+      "margin_pct": -36.511077858763336,
       "winner": "DEM",
       "color": "#08519c"
     },
@@ -60,7 +61,7 @@
       "dem_candidate": "John Hickenlooper",
       "rep_candidate": "Mark Baisley",
       "margin": 76,
-      "margin_pct": 1.038819026790596,
+      "margin_pct": 1.0050251256281406,
       "winner": "REP",
       "color": "#fcae91"
     },
@@ -73,7 +74,7 @@
       "dem_candidate": "John Hickenlooper",
       "rep_candidate": "Mark Baisley",
       "margin": 972,
-      "margin_pct": 63.28125,
+      "margin_pct": 61.17054751415984,
       "winner": "REP",
       "color": "#67000d"
     },
@@ -86,7 +87,7 @@
       "dem_candidate": "John Hickenlooper",
       "rep_candidate": "Mark Baisley",
       "margin": 504,
-      "margin_pct": 31.46067415730337,
+      "margin_pct": 30.288461538461537,
       "winner": "REP",
       "color": "#a50f15"
     },
@@ -99,7 +100,7 @@
       "dem_candidate": "John Hickenlooper",
       "rep_candidate": "Mark Baisley",
       "margin": -112398,
-      "margin_pct": -67.57692723927708,
+      "margin_pct": -64.75919406786008,
       "winner": "DEM",
       "color": "#08306b"
     },
@@ -112,7 +113,7 @@
       "dem_candidate": "John Hickenlooper",
       "rep_candidate": "Mark Baisley",
       "margin": -16511,
-      "margin_pct": -42.96271239364055,
+      "margin_pct": -40.87893042832385,
       "winner": "DEM",
       "color": "#08306b"
     },
@@ -125,9 +126,9 @@
       "dem_candidate": "John Hickenlooper",
       "rep_candidate": "Mark Baisley",
       "margin": -3250,
-      "margin_pct": -25.970912577912735,
+      "margin_pct": -24.99038831218762,
       "winner": "DEM",
-      "color": "#3182bd"
+      "color": "#2876b5"
     },
     {
       "county": "Cheyenne",
@@ -138,7 +139,7 @@
       "dem_candidate": "John Hickenlooper",
       "rep_candidate": "Mark Baisley",
       "margin": 594,
-      "margin_pct": 71.39423076923077,
+      "margin_pct": 68.19747416762341,
       "winner": "REP",
       "color": "#67000d"
     },
@@ -151,9 +152,9 @@
       "dem_candidate": "John Hickenlooper",
       "rep_candidate": "Mark Baisley",
       "margin": -1494,
-      "margin_pct": -30.80412371134021,
+      "margin_pct": -29.20250195465207,
       "winner": "DEM",
-      "color": "#08519c"
+      "color": "#2876b5"
     },
     {
       "county": "Conejos",
@@ -164,7 +165,7 @@
       "dem_candidate": "John Hickenlooper",
       "rep_candidate": "Mark Baisley",
       "margin": 170,
-      "margin_pct": 5.005889281507656,
+      "margin_pct": 4.86409155937053,
       "winner": "REP",
       "color": "#fcae91"
     },
@@ -177,7 +178,7 @@
       "dem_candidate": "John Hickenlooper",
       "rep_candidate": "Mark Baisley",
       "margin": -690,
-      "margin_pct": -37.99559471365639,
+      "margin_pct": -36.68261562998405,
       "winner": "DEM",
       "color": "#08519c"
     },
@@ -190,9 +191,9 @@
       "dem_candidate": "John Hickenlooper",
       "rep_candidate": "Mark Baisley",
       "margin": 533,
-      "margin_pct": 42.134387351778656,
+      "margin_pct": 39.95502248875562,
       "winner": "REP",
-      "color": "#67000d"
+      "color": "#a50f15"
     },
     {
       "county": "Custer",
@@ -203,7 +204,7 @@
       "dem_candidate": "John Hickenlooper",
       "rep_candidate": "Mark Baisley",
       "margin": 996,
-      "margin_pct": 32.14977404777276,
+      "margin_pct": 31.144465290806757,
       "winner": "REP",
       "color": "#a50f15"
     },
@@ -216,7 +217,7 @@
       "dem_candidate": "John Hickenlooper",
       "rep_candidate": "Mark Baisley",
       "margin": 4007,
-      "margin_pct": 25.553217269306806,
+      "margin_pct": 24.557210271495986,
       "winner": "REP",
       "color": "#cb181d"
     },
@@ -229,7 +230,7 @@
       "dem_candidate": "John Hickenlooper",
       "rep_candidate": "Mark Baisley",
       "margin": -216044,
-      "margin_pct": -73.26803857997477,
+      "margin_pct": -70.41277601238491,
       "winner": "DEM",
       "color": "#08306b"
     },
@@ -242,7 +243,7 @@
       "dem_candidate": "John Hickenlooper",
       "rep_candidate": "Mark Baisley",
       "margin": 585,
-      "margin_pct": 48.54771784232365,
+      "margin_pct": 47.06355591311343,
       "winner": "REP",
       "color": "#67000d"
     },
@@ -255,9 +256,9 @@
       "dem_candidate": "John Hickenlooper",
       "rep_candidate": "Mark Baisley",
       "margin": -8654,
-      "margin_pct": -4.36823614924891,
+      "margin_pct": -4.169778501597275,
       "winner": "DEM",
-      "color": "#c6dbef"
+      "color": "#9ecae1"
     },
     {
       "county": "Eagle",
@@ -268,7 +269,7 @@
       "dem_candidate": "John Hickenlooper",
       "rep_candidate": "Mark Baisley",
       "margin": -9003,
-      "margin_pct": -39.57536595015165,
+      "margin_pct": -38.133762548180776,
       "winner": "DEM",
       "color": "#08519c"
     },
@@ -281,9 +282,9 @@
       "dem_candidate": "John Hickenlooper",
       "rep_candidate": "Mark Baisley",
       "margin": -13080,
-      "margin_pct": -4.3290329840540664,
+      "margin_pct": -4.132727536982856,
       "winner": "DEM",
-      "color": "#c6dbef"
+      "color": "#9ecae1"
     },
     {
       "county": "Elbert",
@@ -294,7 +295,7 @@
       "dem_candidate": "John Hickenlooper",
       "rep_candidate": "Mark Baisley",
       "margin": 7277,
-      "margin_pct": 44.472285033306854,
+      "margin_pct": 41.915788261044874,
       "winner": "REP",
       "color": "#67000d"
     },
@@ -307,7 +308,7 @@
       "dem_candidate": "John Hickenlooper",
       "rep_candidate": "Mark Baisley",
       "margin": 5635,
-      "margin_pct": 28.967254408060455,
+      "margin_pct": 27.82578638091946,
       "winner": "REP",
       "color": "#cb181d"
     },
@@ -320,9 +321,9 @@
       "dem_candidate": "John Hickenlooper",
       "rep_candidate": "Mark Baisley",
       "margin": -4474,
-      "margin_pct": -18.227002362910454,
+      "margin_pct": -17.501858154363727,
       "winner": "DEM",
-      "color": "#6baed6"
+      "color": "#3f8fc9"
     },
     {
       "county": "Gilpin",
@@ -333,9 +334,9 @@
       "dem_candidate": "John Hickenlooper",
       "rep_candidate": "Mark Baisley",
       "margin": -735,
-      "margin_pct": -22.29299363057325,
+      "margin_pct": -21.0,
       "winner": "DEM",
-      "color": "#3182bd"
+      "color": "#2876b5"
     },
     {
       "county": "Grand",
@@ -346,9 +347,9 @@
       "dem_candidate": "John Hickenlooper",
       "rep_candidate": "Mark Baisley",
       "margin": -868,
-      "margin_pct": -10.395209580838323,
+      "margin_pct": -9.834579651031044,
       "winner": "DEM",
-      "color": "#6baed6"
+      "color": "#5b9fd0"
     },
     {
       "county": "Gunnison",
@@ -359,7 +360,7 @@
       "dem_candidate": "John Hickenlooper",
       "rep_candidate": "Mark Baisley",
       "margin": -3967,
-      "margin_pct": -43.70386691638207,
+      "margin_pct": -41.92116664905421,
       "winner": "DEM",
       "color": "#08306b"
     },
@@ -372,7 +373,7 @@
       "dem_candidate": "John Hickenlooper",
       "rep_candidate": "Mark Baisley",
       "margin": 26,
-      "margin_pct": 5.327868852459016,
+      "margin_pct": 5.088062622309197,
       "winner": "REP",
       "color": "#fcae91"
     },
@@ -385,9 +386,9 @@
       "dem_candidate": "John Hickenlooper",
       "rep_candidate": "Mark Baisley",
       "margin": -190,
-      "margin_pct": -5.274847307051638,
+      "margin_pct": -5.046480743691899,
       "winner": "DEM",
-      "color": "#c6dbef"
+      "color": "#9ecae1"
     },
     {
       "county": "Jackson",
@@ -398,7 +399,7 @@
       "dem_candidate": "John Hickenlooper",
       "rep_candidate": "Mark Baisley",
       "margin": 298,
-      "margin_pct": 48.534201954397396,
+      "margin_pct": 46.13003095975232,
       "winner": "REP",
       "color": "#67000d"
     },
@@ -411,7 +412,7 @@
       "dem_candidate": "John Hickenlooper",
       "rep_candidate": "Mark Baisley",
       "margin": -100598,
-      "margin_pct": -34.20304637562899,
+      "margin_pct": -32.405391127317706,
       "winner": "DEM",
       "color": "#08519c"
     },
@@ -424,7 +425,7 @@
       "dem_candidate": "John Hickenlooper",
       "rep_candidate": "Mark Baisley",
       "margin": 505,
-      "margin_pct": 74.15565345080763,
+      "margin_pct": 71.93732193732194,
       "winner": "REP",
       "color": "#67000d"
     },
@@ -437,7 +438,7 @@
       "dem_candidate": "John Hickenlooper",
       "rep_candidate": "Mark Baisley",
       "margin": 1761,
-      "margin_pct": 61.89806678383128,
+      "margin_pct": 59.45307224848075,
       "winner": "REP",
       "color": "#67000d"
     },
@@ -450,7 +451,7 @@
       "dem_candidate": "John Hickenlooper",
       "rep_candidate": "Mark Baisley",
       "margin": -9389,
-      "margin_pct": -32.113417929336116,
+      "margin_pct": -31.127540364022146,
       "winner": "DEM",
       "color": "#08519c"
     },
@@ -463,7 +464,7 @@
       "dem_candidate": "John Hickenlooper",
       "rep_candidate": "Mark Baisley",
       "margin": -1111,
-      "margin_pct": -35.03626616209397,
+      "margin_pct": -33.03597977995837,
       "winner": "DEM",
       "color": "#08519c"
     },
@@ -476,7 +477,7 @@
       "dem_candidate": "John Hickenlooper",
       "rep_candidate": "Mark Baisley",
       "margin": -59332,
-      "margin_pct": -32.021847306326436,
+      "margin_pct": -30.516651665166517,
       "winner": "DEM",
       "color": "#08519c"
     },
@@ -489,9 +490,9 @@
       "dem_candidate": "John Hickenlooper",
       "rep_candidate": "Mark Baisley",
       "margin": -54,
-      "margin_pct": -0.8520037866834964,
+      "margin_pct": -0.82091821222256,
       "winner": "DEM",
-      "color": "#e1f5fe"
+      "color": "#c7ddf0"
     },
     {
       "county": "Lincoln",
@@ -502,7 +503,7 @@
       "dem_candidate": "John Hickenlooper",
       "rep_candidate": "Mark Baisley",
       "margin": 1041,
-      "margin_pct": 56.422764227642276,
+      "margin_pct": 52.76229092752154,
       "winner": "REP",
       "color": "#67000d"
     },
@@ -515,7 +516,7 @@
       "dem_candidate": "John Hickenlooper",
       "rep_candidate": "Mark Baisley",
       "margin": 3573,
-      "margin_pct": 47.70997462945654,
+      "margin_pct": 45.45223254038927,
       "winner": "REP",
       "color": "#67000d"
     },
@@ -528,9 +529,9 @@
       "dem_candidate": "John Hickenlooper",
       "rep_candidate": "Mark Baisley",
       "margin": 8530,
-      "margin_pct": 11.621886751321597,
+      "margin_pct": 11.156451908237203,
       "winner": "REP",
-      "color": "#ef3b2c"
+      "color": "#e93a2d"
     },
     {
       "county": "Mineral",
@@ -541,7 +542,7 @@
       "dem_candidate": "John Hickenlooper",
       "rep_candidate": "Mark Baisley",
       "margin": 15,
-      "margin_pct": 2.4469820554649266,
+      "margin_pct": 2.3255813953488373,
       "winner": "REP",
       "color": "#fcae91"
     },
@@ -554,7 +555,7 @@
       "dem_candidate": "John Hickenlooper",
       "rep_candidate": "Mark Baisley",
       "margin": 2649,
-      "margin_pct": 52.21762270845653,
+      "margin_pct": 49.69048958919527,
       "winner": "REP",
       "color": "#67000d"
     },
@@ -567,9 +568,9 @@
       "dem_candidate": "John Hickenlooper",
       "rep_candidate": "Mark Baisley",
       "margin": 1212,
-      "margin_pct": 9.92954284777978,
+      "margin_pct": 9.593161310748773,
       "winner": "REP",
-      "color": "#fb6a4a"
+      "color": "#f7634b"
     },
     {
       "county": "Montrose",
@@ -580,7 +581,7 @@
       "dem_candidate": "John Hickenlooper",
       "rep_candidate": "Mark Baisley",
       "margin": 4504,
-      "margin_pct": 21.762659451101662,
+      "margin_pct": 21.06937362585957,
       "winner": "REP",
       "color": "#cb181d"
     },
@@ -593,9 +594,9 @@
       "dem_candidate": "John Hickenlooper",
       "rep_candidate": "Mark Baisley",
       "margin": 3060,
-      "margin_pct": 31.148208469055376,
+      "margin_pct": 29.731830547998445,
       "winner": "REP",
-      "color": "#a50f15"
+      "color": "#cb181d"
     },
     {
       "county": "Otero",
@@ -606,9 +607,9 @@
       "dem_candidate": "John Hickenlooper",
       "rep_candidate": "Mark Baisley",
       "margin": 1135,
-      "margin_pct": 16.54277802069669,
+      "margin_pct": 15.932060640089837,
       "winner": "REP",
-      "color": "#ef3b2c"
+      "color": "#e93a2d"
     },
     {
       "county": "Ouray",
@@ -619,9 +620,9 @@
       "dem_candidate": "John Hickenlooper",
       "rep_candidate": "Mark Baisley",
       "margin": -1021,
-      "margin_pct": -29.36439459303998,
+      "margin_pct": -28.51158894163641,
       "winner": "DEM",
-      "color": "#3182bd"
+      "color": "#2876b5"
     },
     {
       "county": "Park",
@@ -632,9 +633,9 @@
       "dem_candidate": "John Hickenlooper",
       "rep_candidate": "Mark Baisley",
       "margin": 649,
-      "margin_pct": 6.916764361078546,
+      "margin_pct": 6.58148260825474,
       "winner": "REP",
-      "color": "#fb6a4a"
+      "color": "#f7634b"
     },
     {
       "county": "Phillips",
@@ -645,7 +646,7 @@
       "dem_candidate": "John Hickenlooper",
       "rep_candidate": "Mark Baisley",
       "margin": 952,
-      "margin_pct": 51.79542981501633,
+      "margin_pct": 49.3008803728638,
       "winner": "REP",
       "color": "#67000d"
     },
@@ -658,7 +659,7 @@
       "dem_candidate": "John Hickenlooper",
       "rep_candidate": "Mark Baisley",
       "margin": -5232,
-      "margin_pct": -58.23686553873553,
+      "margin_pct": -56.80781758957655,
       "winner": "DEM",
       "color": "#08306b"
     },
@@ -671,7 +672,7 @@
       "dem_candidate": "John Hickenlooper",
       "rep_candidate": "Mark Baisley",
       "margin": 1462,
-      "margin_pct": 37.75826446280991,
+      "margin_pct": 36.467947118982295,
       "winner": "REP",
       "color": "#a50f15"
     },
@@ -684,9 +685,9 @@
       "dem_candidate": "John Hickenlooper",
       "rep_candidate": "Mark Baisley",
       "margin": -7569,
-      "margin_pct": -11.468008060483932,
+      "margin_pct": -11.017787999650645,
       "winner": "DEM",
-      "color": "#6baed6"
+      "color": "#3f8fc9"
     },
     {
       "county": "Rio Blanco",
@@ -697,7 +698,7 @@
       "dem_candidate": "John Hickenlooper",
       "rep_candidate": "Mark Baisley",
       "margin": 1722,
-      "margin_pct": 60.505973295853835,
+      "margin_pct": 58.29383886255924,
       "winner": "REP",
       "color": "#67000d"
     },
@@ -710,9 +711,9 @@
       "dem_candidate": "John Hickenlooper",
       "rep_candidate": "Mark Baisley",
       "margin": 370,
-      "margin_pct": 7.912745936698032,
+      "margin_pct": 7.577309031333197,
       "winner": "REP",
-      "color": "#fb6a4a"
+      "color": "#f7634b"
     },
     {
       "county": "Routt",
@@ -723,9 +724,9 @@
       "dem_candidate": "John Hickenlooper",
       "rep_candidate": "Mark Baisley",
       "margin": -5413,
-      "margin_pct": -40.76975220305792,
+      "margin_pct": -39.116924411042056,
       "winner": "DEM",
-      "color": "#08306b"
+      "color": "#08519c"
     },
     {
       "county": "Saguache",
@@ -736,9 +737,9 @@
       "dem_candidate": "John Hickenlooper",
       "rep_candidate": "Mark Baisley",
       "margin": -604,
-      "margin_pct": -22.420193021529325,
+      "margin_pct": -21.50231399074404,
       "winner": "DEM",
-      "color": "#3182bd"
+      "color": "#2876b5"
     },
     {
       "county": "San Juan",
@@ -749,7 +750,7 @@
       "dem_candidate": "John Hickenlooper",
       "rep_candidate": "Mark Baisley",
       "margin": -244,
-      "margin_pct": -44.52554744525548,
+      "margin_pct": -42.508710801393725,
       "winner": "DEM",
       "color": "#08306b"
     },
@@ -762,7 +763,7 @@
       "dem_candidate": "John Hickenlooper",
       "rep_candidate": "Mark Baisley",
       "margin": -2313,
-      "margin_pct": -58.10097965335343,
+      "margin_pct": -56.059137178865726,
       "winner": "DEM",
       "color": "#08306b"
     },
@@ -775,7 +776,7 @@
       "dem_candidate": "John Hickenlooper",
       "rep_candidate": "Mark Baisley",
       "margin": 486,
-      "margin_pct": 47.55381604696673,
+      "margin_pct": 45.083487940630796,
       "winner": "REP",
       "color": "#67000d"
     },
@@ -788,7 +789,7 @@
       "dem_candidate": "John Hickenlooper",
       "rep_candidate": "Mark Baisley",
       "margin": -7447,
-      "margin_pct": -53.01487862176977,
+      "margin_pct": -50.71851801402983,
       "winner": "DEM",
       "color": "#08306b"
     },
@@ -801,7 +802,7 @@
       "dem_candidate": "John Hickenlooper",
       "rep_candidate": "Mark Baisley",
       "margin": 3656,
-      "margin_pct": 27.509405568096312,
+      "margin_pct": 26.486995580670868,
       "winner": "REP",
       "color": "#cb181d"
     },
@@ -814,7 +815,7 @@
       "dem_candidate": "John Hickenlooper",
       "rep_candidate": "Mark Baisley",
       "margin": 1474,
-      "margin_pct": 67.4908424908425,
+      "margin_pct": 64.76274165202109,
       "winner": "REP",
       "color": "#67000d"
     },
@@ -827,7 +828,7 @@
       "dem_candidate": "John Hickenlooper",
       "rep_candidate": "Mark Baisley",
       "margin": 4374,
-      "margin_pct": 3.0748681898066783,
+      "margin_pct": 2.9181789069171646,
       "winner": "REP",
       "color": "#fcae91"
     },
@@ -840,7 +841,7 @@
       "dem_candidate": "John Hickenlooper",
       "rep_candidate": "Mark Baisley",
       "margin": 2008,
-      "margin_pct": 55.99553820412716,
+      "margin_pct": 53.489611081513054,
       "winner": "REP",
       "color": "#67000d"
     }

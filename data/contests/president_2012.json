@@ -9,9 +9,9 @@
       "dem_candidate": "Barack Obama / Joe Biden",
       "rep_candidate": "Mitt Romney / Paul Ryan",
       "margin": -29677,
-      "margin_pct": -17.29217286928756,
+      "margin_pct": -16.839925097883448,
       "winner": "DEM",
-      "color": "#6baed6"
+      "color": "#3f8fc9"
     },
     {
       "county": "Alamosa",
@@ -22,9 +22,9 @@
       "dem_candidate": "Barack Obama / Joe Biden",
       "rep_candidate": "Mitt Romney / Paul Ryan",
       "margin": -1106,
-      "margin_pct": -16.973603437691835,
+      "margin_pct": -16.470588235294116,
       "winner": "DEM",
-      "color": "#6baed6"
+      "color": "#3f8fc9"
     },
     {
       "county": "Arapahoe",
@@ -35,9 +35,9 @@
       "dem_candidate": "Barack Obama / Joe Biden",
       "rep_candidate": "Mitt Romney / Paul Ryan",
       "margin": -28316,
-      "margin_pct": -10.13116560641731,
+      "margin_pct": -9.917482733016714,
       "winner": "DEM",
-      "color": "#6baed6"
+      "color": "#5b9fd0"
     },
     {
       "county": "Archuleta",
@@ -48,9 +48,9 @@
       "dem_candidate": "Barack Obama / Joe Biden",
       "rep_candidate": "Mitt Romney / Paul Ryan",
       "margin": 1193,
-      "margin_pct": 18.21096015875439,
+      "margin_pct": 17.716067716067716,
       "winner": "REP",
-      "color": "#ef3b2c"
+      "color": "#e93a2d"
     },
     {
       "county": "Baca",
@@ -61,7 +61,7 @@
       "dem_candidate": "Barack Obama / Joe Biden",
       "rep_candidate": "Mitt Romney / Paul Ryan",
       "margin": 1092,
-      "margin_pct": 53.89930898321816,
+      "margin_pct": 51.85185185185185,
       "winner": "REP",
       "color": "#67000d"
     },
@@ -74,9 +74,9 @@
       "dem_candidate": "Barack Obama / Joe Biden",
       "rep_candidate": "Mitt Romney / Paul Ryan",
       "margin": 260,
-      "margin_pct": 13.756613756613756,
+      "margin_pct": 13.388259526261587,
       "winner": "REP",
-      "color": "#ef3b2c"
+      "color": "#e93a2d"
     },
     {
       "county": "Boulder",
@@ -87,7 +87,7 @@
       "dem_candidate": "Barack Obama / Joe Biden",
       "rep_candidate": "Mitt Romney / Paul Ryan",
       "margin": -75110,
-      "margin_pct": -42.902348747943705,
+      "margin_pct": -41.844244257628176,
       "winner": "DEM",
       "color": "#08306b"
     },
@@ -100,9 +100,9 @@
       "dem_candidate": "Barack Obama / Joe Biden",
       "rep_candidate": "Mitt Romney / Paul Ryan",
       "margin": -1958,
-      "margin_pct": -6.12372552699068,
+      "margin_pct": -5.973701070872868,
       "winner": "DEM",
-      "color": "#9ecae1"
+      "color": "#5b9fd0"
     },
     {
       "county": "Chaffee",
@@ -113,7 +113,7 @@
       "dem_candidate": "Barack Obama / Joe Biden",
       "rep_candidate": "Mitt Romney / Paul Ryan",
       "margin": -16,
-      "margin_pct": -0.15754233950374164,
+      "margin_pct": -0.15293442936341045,
       "winner": "DEM",
       "color": "#f7f7f7"
     },
@@ -126,7 +126,7 @@
       "dem_candidate": "Barack Obama / Joe Biden",
       "rep_candidate": "Mitt Romney / Paul Ryan",
       "margin": 717,
-      "margin_pct": 67.57775683317625,
+      "margin_pct": 65.5992680695334,
       "winner": "REP",
       "color": "#67000d"
     },
@@ -139,9 +139,9 @@
       "dem_candidate": "Barack Obama / Joe Biden",
       "rep_candidate": "Mitt Romney / Paul Ryan",
       "margin": -689,
-      "margin_pct": -12.416651648945756,
+      "margin_pct": -11.99721399965175,
       "winner": "DEM",
-      "color": "#6baed6"
+      "color": "#3f8fc9"
     },
     {
       "county": "Conejos",
@@ -152,9 +152,9 @@
       "dem_candidate": "Barack Obama / Joe Biden",
       "rep_candidate": "Mitt Romney / Paul Ryan",
       "margin": -378,
-      "margin_pct": -9.337944664031621,
+      "margin_pct": -9.217264081931237,
       "winner": "DEM",
-      "color": "#9ecae1"
+      "color": "#5b9fd0"
     },
     {
       "county": "Costilla",
@@ -165,7 +165,7 @@
       "dem_candidate": "Barack Obama / Joe Biden",
       "rep_candidate": "Mitt Romney / Paul Ryan",
       "margin": -894,
-      "margin_pct": -50.055991041433366,
+      "margin_pct": -48.666303756124115,
       "winner": "DEM",
       "color": "#08306b"
     },
@@ -178,7 +178,7 @@
       "dem_candidate": "Barack Obama / Joe Biden",
       "rep_candidate": "Mitt Romney / Paul Ryan",
       "margin": 389,
-      "margin_pct": 26.66209732693626,
+      "margin_pct": 25.898801597869507,
       "winner": "REP",
       "color": "#cb181d"
     },
@@ -191,7 +191,7 @@
       "dem_candidate": "Barack Obama / Joe Biden",
       "rep_candidate": "Mitt Romney / Paul Ryan",
       "margin": 920,
-      "margin_pct": 34.63855421686747,
+      "margin_pct": 33.88581952117864,
       "winner": "REP",
       "color": "#a50f15"
     },
@@ -204,9 +204,9 @@
       "dem_candidate": "Barack Obama / Joe Biden",
       "rep_candidate": "Mitt Romney / Paul Ryan",
       "margin": 6293,
-      "margin_pct": 40.50331466821137,
+      "margin_pct": 39.51648351648351,
       "winner": "REP",
-      "color": "#67000d"
+      "color": "#a50f15"
     },
     {
       "county": "Denver",
@@ -217,7 +217,7 @@
       "dem_candidate": "Barack Obama / Joe Biden",
       "rep_candidate": "Mitt Romney / Paul Ryan",
       "margin": -148907,
-      "margin_pct": -50.45488582958638,
+      "margin_pct": -49.356964341352494,
       "winner": "DEM",
       "color": "#08306b"
     },
@@ -230,7 +230,7 @@
       "dem_candidate": "Barack Obama / Joe Biden",
       "rep_candidate": "Mitt Romney / Paul Ryan",
       "margin": 525,
-      "margin_pct": 44.006705783738475,
+      "margin_pct": 42.168674698795186,
       "winner": "REP",
       "color": "#67000d"
     },
@@ -243,7 +243,7 @@
       "dem_candidate": "Barack Obama / Joe Biden",
       "rep_candidate": "Mitt Romney / Paul Ryan",
       "margin": 43303,
-      "margin_pct": 26.166377627786407,
+      "margin_pct": 25.76271388115466,
       "winner": "REP",
       "color": "#cb181d"
     },
@@ -256,9 +256,9 @@
       "dem_candidate": "Barack Obama / Joe Biden",
       "rep_candidate": "Mitt Romney / Paul Ryan",
       "margin": -3381,
-      "margin_pct": -15.227671936224835,
+      "margin_pct": -14.915299100052938,
       "winner": "DEM",
-      "color": "#6baed6"
+      "color": "#3f8fc9"
     },
     {
       "county": "El Paso",
@@ -269,7 +269,7 @@
       "dem_candidate": "Barack Obama / Joe Biden",
       "rep_candidate": "Mitt Romney / Paul Ryan",
       "margin": 59134,
-      "margin_pct": 20.912254395767615,
+      "margin_pct": 20.37873696907039,
       "winner": "REP",
       "color": "#cb181d"
     },
@@ -282,7 +282,7 @@
       "dem_candidate": "Barack Obama / Joe Biden",
       "rep_candidate": "Mitt Romney / Paul Ryan",
       "margin": 6663,
-      "margin_pct": 48.042396712091715,
+      "margin_pct": 46.995344900550144,
       "winner": "REP",
       "color": "#67000d"
     },
@@ -295,7 +295,7 @@
       "dem_candidate": "Barack Obama / Joe Biden",
       "rep_candidate": "Mitt Romney / Paul Ryan",
       "margin": 6470,
-      "margin_pct": 32.54854613140155,
+      "margin_pct": 31.69083072100313,
       "winner": "REP",
       "color": "#a50f15"
     },
@@ -308,7 +308,7 @@
       "dem_candidate": "Barack Obama / Joe Biden",
       "rep_candidate": "Mitt Romney / Paul Ryan",
       "margin": 1230,
-      "margin_pct": 5.159395973154362,
+      "margin_pct": 5.039331366764995,
       "winner": "REP",
       "color": "#fcae91"
     },
@@ -321,9 +321,9 @@
       "dem_candidate": "Barack Obama / Joe Biden",
       "rep_candidate": "Mitt Romney / Paul Ryan",
       "margin": -546,
-      "margin_pct": -16.86226065472514,
+      "margin_pct": -16.357100059916117,
       "winner": "DEM",
-      "color": "#6baed6"
+      "color": "#3f8fc9"
     },
     {
       "county": "Grand",
@@ -334,9 +334,9 @@
       "dem_candidate": "Barack Obama / Joe Biden",
       "rep_candidate": "Mitt Romney / Paul Ryan",
       "margin": 569,
-      "margin_pct": 7.1689555247574654,
+      "margin_pct": 6.950042750702333,
       "winner": "REP",
-      "color": "#fb6a4a"
+      "color": "#f7634b"
     },
     {
       "county": "Gunnison",
@@ -347,9 +347,9 @@
       "dem_candidate": "Barack Obama / Joe Biden",
       "rep_candidate": "Mitt Romney / Paul Ryan",
       "margin": -1703,
-      "margin_pct": -20.310077519379846,
+      "margin_pct": -19.64924425983616,
       "winner": "DEM",
-      "color": "#3182bd"
+      "color": "#3f8fc9"
     },
     {
       "county": "Hinsdale",
@@ -360,7 +360,7 @@
       "dem_candidate": "Barack Obama / Joe Biden",
       "rep_candidate": "Mitt Romney / Paul Ryan",
       "margin": 124,
-      "margin_pct": 21.305841924398624,
+      "margin_pct": 20.666666666666668,
       "winner": "REP",
       "color": "#cb181d"
     },
@@ -373,9 +373,9 @@
       "dem_candidate": "Barack Obama / Joe Biden",
       "rep_candidate": "Mitt Romney / Paul Ryan",
       "margin": -307,
-      "margin_pct": -8.530147263128647,
+      "margin_pct": -8.266020463112547,
       "winner": "DEM",
-      "color": "#9ecae1"
+      "color": "#5b9fd0"
     },
     {
       "county": "Jackson",
@@ -386,7 +386,7 @@
       "dem_candidate": "Barack Obama / Joe Biden",
       "rep_candidate": "Mitt Romney / Paul Ryan",
       "margin": 384,
-      "margin_pct": 47.05882352941176,
+      "margin_pct": 45.28301886792453,
       "winner": "REP",
       "color": "#67000d"
     },
@@ -399,9 +399,9 @@
       "dem_candidate": "Barack Obama / Joe Biden",
       "rep_candidate": "Mitt Romney / Paul Ryan",
       "margin": -15098,
-      "margin_pct": -4.974727671716739,
+      "margin_pct": -4.853850803081157,
       "winner": "DEM",
-      "color": "#c6dbef"
+      "color": "#9ecae1"
     },
     {
       "county": "Kiowa",
@@ -412,7 +412,7 @@
       "dem_candidate": "Barack Obama / Joe Biden",
       "rep_candidate": "Mitt Romney / Paul Ryan",
       "margin": 559,
-      "margin_pct": 70.31446540880502,
+      "margin_pct": 68.08769792935443,
       "winner": "REP",
       "color": "#67000d"
     },
@@ -425,7 +425,7 @@
       "dem_candidate": "Barack Obama / Joe Biden",
       "rep_candidate": "Mitt Romney / Paul Ryan",
       "margin": 1947,
-      "margin_pct": 53.73999447971295,
+      "margin_pct": 52.593192868719605,
       "winner": "REP",
       "color": "#67000d"
     },
@@ -438,9 +438,9 @@
       "dem_candidate": "Barack Obama / Joe Biden",
       "rep_candidate": "Mitt Romney / Paul Ryan",
       "margin": -2695,
-      "margin_pct": -9.528692147226248,
+      "margin_pct": -9.234512061403509,
       "winner": "DEM",
-      "color": "#9ecae1"
+      "color": "#5b9fd0"
     },
     {
       "county": "Lake",
@@ -451,9 +451,9 @@
       "dem_candidate": "Barack Obama / Joe Biden",
       "rep_candidate": "Mitt Romney / Paul Ryan",
       "margin": -741,
-      "margin_pct": -25.229826353421856,
+      "margin_pct": -24.375,
       "winner": "DEM",
-      "color": "#3182bd"
+      "color": "#2876b5"
     },
     {
       "county": "Larimer",
@@ -464,9 +464,9 @@
       "dem_candidate": "Barack Obama / Joe Biden",
       "rep_candidate": "Mitt Romney / Paul Ryan",
       "margin": -10371,
-      "margin_pct": -5.922123307618074,
+      "margin_pct": -5.755910755910755,
       "winner": "DEM",
-      "color": "#9ecae1"
+      "color": "#5b9fd0"
     },
     {
       "county": "Las Animas",
@@ -477,9 +477,9 @@
       "dem_candidate": "Barack Obama / Joe Biden",
       "rep_candidate": "Mitt Romney / Paul Ryan",
       "margin": -182,
-      "margin_pct": -2.7131782945736433,
+      "margin_pct": -2.652287962693092,
       "winner": "DEM",
-      "color": "#c6dbef"
+      "color": "#9ecae1"
     },
     {
       "county": "Lincoln",
@@ -490,7 +490,7 @@
       "dem_candidate": "Barack Obama / Joe Biden",
       "rep_candidate": "Mitt Romney / Paul Ryan",
       "margin": 1135,
-      "margin_pct": 50.692273336310855,
+      "margin_pct": 49.628334062090076,
       "winner": "REP",
       "color": "#67000d"
     },
@@ -503,7 +503,7 @@
       "dem_candidate": "Barack Obama / Joe Biden",
       "rep_candidate": "Mitt Romney / Paul Ryan",
       "margin": 3467,
-      "margin_pct": 38.99448880890788,
+      "margin_pct": 37.99868478737396,
       "winner": "REP",
       "color": "#a50f15"
     },
@@ -516,7 +516,7 @@
       "dem_candidate": "Barack Obama / Joe Biden",
       "rep_candidate": "Mitt Romney / Paul Ryan",
       "margin": 23626,
-      "margin_pct": 33.12768165119605,
+      "margin_pct": 32.38789806297723,
       "winner": "REP",
       "color": "#a50f15"
     },
@@ -529,9 +529,9 @@
       "dem_candidate": "Barack Obama / Joe Biden",
       "rep_candidate": "Mitt Romney / Paul Ryan",
       "margin": 53,
-      "margin_pct": 8.346456692913385,
+      "margin_pct": 8.153846153846153,
       "winner": "REP",
-      "color": "#fb6a4a"
+      "color": "#f7634b"
     },
     {
       "county": "Moffat",
@@ -542,7 +542,7 @@
       "dem_candidate": "Barack Obama / Joe Biden",
       "rep_candidate": "Mitt Romney / Paul Ryan",
       "margin": 3365,
-      "margin_pct": 55.850622406639005,
+      "margin_pct": 54.55577172503242,
       "winner": "REP",
       "color": "#67000d"
     },
@@ -555,7 +555,7 @@
       "dem_candidate": "Barack Obama / Joe Biden",
       "rep_candidate": "Mitt Romney / Paul Ryan",
       "margin": 2859,
-      "margin_pct": 23.938708867118812,
+      "margin_pct": 23.209936678032147,
       "winner": "REP",
       "color": "#cb181d"
     },
@@ -568,7 +568,7 @@
       "dem_candidate": "Barack Obama / Joe Biden",
       "rep_candidate": "Mitt Romney / Paul Ryan",
       "margin": 7414,
-      "margin_pct": 37.6536312849162,
+      "margin_pct": 36.830601092896174,
       "winner": "REP",
       "color": "#a50f15"
     },
@@ -581,7 +581,7 @@
       "dem_candidate": "Barack Obama / Joe Biden",
       "rep_candidate": "Mitt Romney / Paul Ryan",
       "margin": 2690,
-      "margin_pct": 25.58493437321666,
+      "margin_pct": 24.960564164424238,
       "winner": "REP",
       "color": "#cb181d"
     },
@@ -594,9 +594,9 @@
       "dem_candidate": "Barack Obama / Joe Biden",
       "rep_candidate": "Mitt Romney / Paul Ryan",
       "margin": 735,
-      "margin_pct": 9.15431560592851,
+      "margin_pct": 8.97216796875,
       "winner": "REP",
-      "color": "#fb6a4a"
+      "color": "#f7634b"
     },
     {
       "county": "Ouray",
@@ -607,9 +607,9 @@
       "dem_candidate": "Barack Obama / Joe Biden",
       "rep_candidate": "Mitt Romney / Paul Ryan",
       "margin": -165,
-      "margin_pct": -5.276622961304765,
+      "margin_pct": -5.153029356652093,
       "winner": "DEM",
-      "color": "#c6dbef"
+      "color": "#9ecae1"
     },
     {
       "county": "Park",
@@ -620,9 +620,9 @@
       "dem_candidate": "Barack Obama / Joe Biden",
       "rep_candidate": "Mitt Romney / Paul Ryan",
       "margin": 1374,
-      "margin_pct": 15.10222026819081,
+      "margin_pct": 14.67008327994875,
       "winner": "REP",
-      "color": "#ef3b2c"
+      "color": "#e93a2d"
     },
     {
       "county": "Phillips",
@@ -633,7 +633,7 @@
       "dem_candidate": "Barack Obama / Joe Biden",
       "rep_candidate": "Mitt Romney / Paul Ryan",
       "margin": 1049,
-      "margin_pct": 47.146067415730336,
+      "margin_pct": 46.31346578366446,
       "winner": "REP",
       "color": "#67000d"
     },
@@ -646,7 +646,7 @@
       "dem_candidate": "Barack Obama / Joe Biden",
       "rep_candidate": "Mitt Romney / Paul Ryan",
       "margin": -3825,
-      "margin_pct": -38.742023701002736,
+      "margin_pct": -37.96526054590571,
       "winner": "DEM",
       "color": "#08519c"
     },
@@ -659,7 +659,7 @@
       "dem_candidate": "Barack Obama / Joe Biden",
       "rep_candidate": "Mitt Romney / Paul Ryan",
       "margin": 1711,
-      "margin_pct": 36.02863760791746,
+      "margin_pct": 35.18404277195147,
       "winner": "REP",
       "color": "#a50f15"
     },
@@ -672,9 +672,9 @@
       "dem_candidate": "Barack Obama / Joe Biden",
       "rep_candidate": "Mitt Romney / Paul Ryan",
       "margin": -10657,
-      "margin_pct": -14.315266303982806,
+      "margin_pct": -13.986665616715227,
       "winner": "DEM",
-      "color": "#6baed6"
+      "color": "#3f8fc9"
     },
     {
       "county": "Rio Blanco",
@@ -685,7 +685,7 @@
       "dem_candidate": "Barack Obama / Joe Biden",
       "rep_candidate": "Mitt Romney / Paul Ryan",
       "margin": 2156,
-      "margin_pct": 65.49210206561361,
+      "margin_pct": 63.99525081626596,
       "winner": "REP",
       "color": "#67000d"
     },
@@ -698,9 +698,9 @@
       "dem_candidate": "Barack Obama / Joe Biden",
       "rep_candidate": "Mitt Romney / Paul Ryan",
       "margin": 440,
-      "margin_pct": 8.154188287620459,
+      "margin_pct": 7.952286282306163,
       "winner": "REP",
-      "color": "#fb6a4a"
+      "color": "#f7634b"
     },
     {
       "county": "Routt",
@@ -711,9 +711,9 @@
       "dem_candidate": "Barack Obama / Joe Biden",
       "rep_candidate": "Mitt Romney / Paul Ryan",
       "margin": -2078,
-      "margin_pct": -15.964966195451751,
+      "margin_pct": -15.604115040925134,
       "winner": "DEM",
-      "color": "#6baed6"
+      "color": "#3f8fc9"
     },
     {
       "county": "Saguache",
@@ -724,7 +724,7 @@
       "dem_candidate": "Barack Obama / Joe Biden",
       "rep_candidate": "Mitt Romney / Paul Ryan",
       "margin": -901,
-      "margin_pct": -31.84870979144574,
+      "margin_pct": -30.72987721691678,
       "winner": "DEM",
       "color": "#08519c"
     },
@@ -737,9 +737,9 @@
       "dem_candidate": "Barack Obama / Joe Biden",
       "rep_candidate": "Mitt Romney / Paul Ryan",
       "margin": -54,
-      "margin_pct": -11.297071129707113,
+      "margin_pct": -10.67193675889328,
       "winner": "DEM",
-      "color": "#6baed6"
+      "color": "#3f8fc9"
     },
     {
       "county": "San Miguel",
@@ -750,7 +750,7 @@
       "dem_candidate": "Barack Obama / Joe Biden",
       "rep_candidate": "Mitt Romney / Paul Ryan",
       "margin": -1838,
-      "margin_pct": -44.331886155330444,
+      "margin_pct": -43.18609022556391,
       "winner": "DEM",
       "color": "#08306b"
     },
@@ -763,7 +763,7 @@
       "dem_candidate": "Barack Obama / Joe Biden",
       "rep_candidate": "Mitt Romney / Paul Ryan",
       "margin": 463,
-      "margin_pct": 35.58800922367409,
+      "margin_pct": 34.60388639760837,
       "winner": "REP",
       "color": "#a50f15"
     },
@@ -776,9 +776,9 @@
       "dem_candidate": "Barack Obama / Joe Biden",
       "rep_candidate": "Mitt Romney / Paul Ryan",
       "margin": -3776,
-      "margin_pct": -25.311703981766993,
+      "margin_pct": -24.660397074190175,
       "winner": "DEM",
-      "color": "#3182bd"
+      "color": "#2876b5"
     },
     {
       "county": "Teller",
@@ -789,7 +789,7 @@
       "dem_candidate": "Barack Obama / Joe Biden",
       "rep_candidate": "Mitt Romney / Paul Ryan",
       "margin": 4369,
-      "margin_pct": 33.5174530111239,
+      "margin_pct": 32.58745431491012,
       "winner": "REP",
       "color": "#a50f15"
     },
@@ -802,7 +802,7 @@
       "dem_candidate": "Barack Obama / Joe Biden",
       "rep_candidate": "Mitt Romney / Paul Ryan",
       "margin": 1608,
-      "margin_pct": 63.20754716981132,
+      "margin_pct": 62.06098031648012,
       "winner": "REP",
       "color": "#67000d"
     },
@@ -815,9 +815,9 @@
       "dem_candidate": "Barack Obama / Joe Biden",
       "rep_candidate": "Mitt Romney / Paul Ryan",
       "margin": 14725,
-      "margin_pct": 13.051185464214491,
+      "margin_pct": 12.708646194742201,
       "winner": "REP",
-      "color": "#ef3b2c"
+      "color": "#e93a2d"
     },
     {
       "county": "Yuma",
@@ -828,7 +828,7 @@
       "dem_candidate": "Barack Obama / Joe Biden",
       "rep_candidate": "Mitt Romney / Paul Ryan",
       "margin": 2503,
-      "margin_pct": 55.90797408979227,
+      "margin_pct": 54.68647585754861,
       "winner": "REP",
       "color": "#67000d"
     }

@@ -9,9 +9,9 @@
       "dem_candidate": "Fern O'Brien",
       "rep_candidate": "John Suthers",
       "margin": -954,
-      "margin_pct": -1.1095345537438068,
+      "margin_pct": -1.0620533030525683,
       "winner": "DEM",
-      "color": "#c6dbef"
+      "color": "#9ecae1"
     },
     {
       "county": "Alamosa",
@@ -22,9 +22,9 @@
       "dem_candidate": "Fern O'Brien",
       "rep_candidate": "John Suthers",
       "margin": 329,
-      "margin_pct": 7.441755258991178,
+      "margin_pct": 7.211749232792634,
       "winner": "REP",
-      "color": "#fb6a4a"
+      "color": "#f7634b"
     },
     {
       "county": "Arapahoe",
@@ -35,9 +35,9 @@
       "dem_candidate": "Fern O'Brien",
       "rep_candidate": "John Suthers",
       "margin": 18425,
-      "margin_pct": 11.766020626456783,
+      "margin_pct": 11.342440117456585,
       "winner": "REP",
-      "color": "#ef3b2c"
+      "color": "#e93a2d"
     },
     {
       "county": "Archuleta",
@@ -48,7 +48,7 @@
       "dem_candidate": "Fern O'Brien",
       "rep_candidate": "John Suthers",
       "margin": 1009,
-      "margin_pct": 23.983836463037793,
+      "margin_pct": 23.020762035135753,
       "winner": "REP",
       "color": "#cb181d"
     },
@@ -61,7 +61,7 @@
       "dem_candidate": "Fern O'Brien",
       "rep_candidate": "John Suthers",
       "margin": 661,
-      "margin_pct": 38.18601964182554,
+      "margin_pct": 37.386877828054295,
       "winner": "REP",
       "color": "#a50f15"
     },
@@ -74,9 +74,9 @@
       "dem_candidate": "Fern O'Brien",
       "rep_candidate": "John Suthers",
       "margin": 206,
-      "margin_pct": 13.770053475935828,
+      "margin_pct": 13.316095669036846,
       "winner": "REP",
-      "color": "#ef3b2c"
+      "color": "#e93a2d"
     },
     {
       "county": "Boulder",
@@ -87,9 +87,9 @@
       "dem_candidate": "Fern O'Brien",
       "rep_candidate": "John Suthers",
       "margin": -28374,
-      "margin_pct": -26.06179733999559,
+      "margin_pct": -24.898209898209895,
       "winner": "DEM",
-      "color": "#3182bd"
+      "color": "#2876b5"
     },
     {
       "county": "Broomfield",
@@ -100,9 +100,9 @@
       "dem_candidate": "Fern O'Brien",
       "rep_candidate": "John Suthers",
       "margin": 1667,
-      "margin_pct": 9.796086266674502,
+      "margin_pct": 9.396313623809254,
       "winner": "REP",
-      "color": "#fb6a4a"
+      "color": "#f7634b"
     },
     {
       "county": "Chaffee",
@@ -113,9 +113,9 @@
       "dem_candidate": "Fern O'Brien",
       "rep_candidate": "John Suthers",
       "margin": 1087,
-      "margin_pct": 15.884845827853281,
+      "margin_pct": 15.192173305380852,
       "winner": "REP",
-      "color": "#ef3b2c"
+      "color": "#e93a2d"
     },
     {
       "county": "Cheyenne",
@@ -126,7 +126,7 @@
       "dem_candidate": "Fern O'Brien",
       "rep_candidate": "John Suthers",
       "margin": 600,
-      "margin_pct": 66.22516556291392,
+      "margin_pct": 64.79481641468684,
       "winner": "REP",
       "color": "#67000d"
     },
@@ -139,9 +139,9 @@
       "dem_candidate": "Fern O'Brien",
       "rep_candidate": "John Suthers",
       "margin": -295,
-      "margin_pct": -7.387928875532181,
+      "margin_pct": -6.892523364485981,
       "winner": "DEM",
-      "color": "#9ecae1"
+      "color": "#5b9fd0"
     },
     {
       "county": "Conejos",
@@ -152,9 +152,9 @@
       "dem_candidate": "Fern O'Brien",
       "rep_candidate": "John Suthers",
       "margin": -167,
-      "margin_pct": -5.470029479200786,
+      "margin_pct": -5.362877328195247,
       "winner": "DEM",
-      "color": "#c6dbef"
+      "color": "#9ecae1"
     },
     {
       "county": "Costilla",
@@ -165,7 +165,7 @@
       "dem_candidate": "Fern O'Brien",
       "rep_candidate": "John Suthers",
       "margin": -613,
-      "margin_pct": -43.75446109921485,
+      "margin_pct": -42.39280774550484,
       "winner": "DEM",
       "color": "#08306b"
     },
@@ -178,9 +178,9 @@
       "dem_candidate": "Fern O'Brien",
       "rep_candidate": "John Suthers",
       "margin": 364,
-      "margin_pct": 30.033003300330037,
+      "margin_pct": 29.12,
       "winner": "REP",
-      "color": "#a50f15"
+      "color": "#cb181d"
     },
     {
       "county": "Custer",
@@ -191,7 +191,7 @@
       "dem_candidate": "Fern O'Brien",
       "rep_candidate": "John Suthers",
       "margin": 640,
-      "margin_pct": 36.44646924829157,
+      "margin_pct": 35.203520352035206,
       "winner": "REP",
       "color": "#a50f15"
     },
@@ -204,9 +204,9 @@
       "dem_candidate": "Fern O'Brien",
       "rep_candidate": "John Suthers",
       "margin": 3285,
-      "margin_pct": 31.668755422732094,
+      "margin_pct": 29.850068150840524,
       "winner": "REP",
-      "color": "#a50f15"
+      "color": "#cb181d"
     },
     {
       "county": "Denver",
@@ -217,7 +217,7 @@
       "dem_candidate": "Fern O'Brien",
       "rep_candidate": "John Suthers",
       "margin": -49395,
-      "margin_pct": -34.00009636630208,
+      "margin_pct": -32.561404896570814,
       "winner": "DEM",
       "color": "#08519c"
     },
@@ -230,9 +230,9 @@
       "dem_candidate": "Fern O'Brien",
       "rep_candidate": "John Suthers",
       "margin": 178,
-      "margin_pct": 20.045045045045047,
+      "margin_pct": 19.017094017094017,
       "winner": "REP",
-      "color": "#cb181d"
+      "color": "#e93a2d"
     },
     {
       "county": "Douglas",
@@ -243,7 +243,7 @@
       "dem_candidate": "Fern O'Brien",
       "rep_candidate": "John Suthers",
       "margin": 27444,
-      "margin_pct": 36.108625861796746,
+      "margin_pct": 35.17965415133763,
       "winner": "REP",
       "color": "#a50f15"
     },
@@ -256,9 +256,9 @@
       "dem_candidate": "Fern O'Brien",
       "rep_candidate": "John Suthers",
       "margin": -493,
-      "margin_pct": -4.254768274790713,
+      "margin_pct": -4.032719836400818,
       "winner": "DEM",
-      "color": "#c6dbef"
+      "color": "#9ecae1"
     },
     {
       "county": "El Paso",
@@ -269,7 +269,7 @@
       "dem_candidate": "Fern O'Brien",
       "rep_candidate": "John Suthers",
       "margin": 76973,
-      "margin_pct": 46.68114087488098,
+      "margin_pct": 45.04295210898366,
       "winner": "REP",
       "color": "#67000d"
     },
@@ -282,7 +282,7 @@
       "dem_candidate": "Fern O'Brien",
       "rep_candidate": "John Suthers",
       "margin": 4145,
-      "margin_pct": 50.493360945303934,
+      "margin_pct": 48.54766924338252,
       "winner": "REP",
       "color": "#67000d"
     },
@@ -295,7 +295,7 @@
       "dem_candidate": "Fern O'Brien",
       "rep_candidate": "John Suthers",
       "margin": 4288,
-      "margin_pct": 32.4357034795764,
+      "margin_pct": 31.0634598667053,
       "winner": "REP",
       "color": "#a50f15"
     },
@@ -308,9 +308,9 @@
       "dem_candidate": "Fern O'Brien",
       "rep_candidate": "John Suthers",
       "margin": 1092,
-      "margin_pct": 7.946441566002038,
+      "margin_pct": 7.536752018772861,
       "winner": "REP",
-      "color": "#fb6a4a"
+      "color": "#f7634b"
     },
     {
       "county": "Gilpin",
@@ -321,9 +321,9 @@
       "dem_candidate": "Fern O'Brien",
       "rep_candidate": "John Suthers",
       "margin": -273,
-      "margin_pct": -12.56327657616199,
+      "margin_pct": -11.533586818757922,
       "winner": "DEM",
-      "color": "#6baed6"
+      "color": "#3f8fc9"
     },
     {
       "county": "Grand",
@@ -334,9 +334,9 @@
       "dem_candidate": "Fern O'Brien",
       "rep_candidate": "John Suthers",
       "margin": 1077,
-      "margin_pct": 19.933370349805664,
+      "margin_pct": 19.075451647183847,
       "winner": "REP",
-      "color": "#ef3b2c"
+      "color": "#e93a2d"
     },
     {
       "county": "Gunnison",
@@ -347,9 +347,9 @@
       "dem_candidate": "Fern O'Brien",
       "rep_candidate": "John Suthers",
       "margin": -653,
-      "margin_pct": -11.721414467779573,
+      "margin_pct": -10.95270043609527,
       "winner": "DEM",
-      "color": "#6baed6"
+      "color": "#3f8fc9"
     },
     {
       "county": "Hinsdale",
@@ -360,7 +360,7 @@
       "dem_candidate": "Fern O'Brien",
       "rep_candidate": "John Suthers",
       "margin": 98,
-      "margin_pct": 21.68141592920354,
+      "margin_pct": 20.718816067653275,
       "winner": "REP",
       "color": "#cb181d"
     },
@@ -373,9 +373,9 @@
       "dem_candidate": "Fern O'Brien",
       "rep_candidate": "John Suthers",
       "margin": -264,
-      "margin_pct": -9.691629955947137,
+      "margin_pct": -9.341825902335456,
       "winner": "DEM",
-      "color": "#9ecae1"
+      "color": "#5b9fd0"
     },
     {
       "county": "Jackson",
@@ -386,7 +386,7 @@
       "dem_candidate": "Fern O'Brien",
       "rep_candidate": "John Suthers",
       "margin": 360,
-      "margin_pct": 53.89221556886228,
+      "margin_pct": 50.70422535211267,
       "winner": "REP",
       "color": "#67000d"
     },
@@ -399,9 +399,9 @@
       "dem_candidate": "Fern O'Brien",
       "rep_candidate": "John Suthers",
       "margin": 18523,
-      "margin_pct": 9.71423177172106,
+      "margin_pct": 9.300235480777438,
       "winner": "REP",
-      "color": "#fb6a4a"
+      "color": "#f7634b"
     },
     {
       "county": "Kiowa",
@@ -412,7 +412,7 @@
       "dem_candidate": "Fern O'Brien",
       "rep_candidate": "John Suthers",
       "margin": 415,
-      "margin_pct": 56.156968876860624,
+      "margin_pct": 54.60526315789473,
       "winner": "REP",
       "color": "#67000d"
     },
@@ -425,7 +425,7 @@
       "dem_candidate": "Fern O'Brien",
       "rep_candidate": "John Suthers",
       "margin": 1445,
-      "margin_pct": 56.16012436844151,
+      "margin_pct": 54.11985018726592,
       "winner": "REP",
       "color": "#67000d"
     },
@@ -438,9 +438,9 @@
       "dem_candidate": "Fern O'Brien",
       "rep_candidate": "John Suthers",
       "margin": -371,
-      "margin_pct": -2.13894494090516,
+      "margin_pct": -2.0511969923149223,
       "winner": "DEM",
-      "color": "#c6dbef"
+      "color": "#9ecae1"
     },
     {
       "county": "Lake",
@@ -451,9 +451,9 @@
       "dem_candidate": "Fern O'Brien",
       "rep_candidate": "John Suthers",
       "margin": -352,
-      "margin_pct": -17.238001958863858,
+      "margin_pct": -15.891647855530474,
       "winner": "DEM",
-      "color": "#6baed6"
+      "color": "#3f8fc9"
     },
     {
       "county": "Larimer",
@@ -464,9 +464,9 @@
       "dem_candidate": "Fern O'Brien",
       "rep_candidate": "John Suthers",
       "margin": 9186,
-      "margin_pct": 9.077075098814229,
+      "margin_pct": 8.555223380179374,
       "winner": "REP",
-      "color": "#fb6a4a"
+      "color": "#f7634b"
     },
     {
       "county": "Las Animas",
@@ -477,9 +477,9 @@
       "dem_candidate": "Fern O'Brien",
       "rep_candidate": "John Suthers",
       "margin": -658,
-      "margin_pct": -14.398249452954047,
+      "margin_pct": -13.876001687051879,
       "winner": "DEM",
-      "color": "#6baed6"
+      "color": "#3f8fc9"
     },
     {
       "county": "Lincoln",
@@ -490,7 +490,7 @@
       "dem_candidate": "Fern O'Brien",
       "rep_candidate": "John Suthers",
       "margin": 947,
-      "margin_pct": 54.8349739432542,
+      "margin_pct": 53.23215289488476,
       "winner": "REP",
       "color": "#67000d"
     },
@@ -503,7 +503,7 @@
       "dem_candidate": "Fern O'Brien",
       "rep_candidate": "John Suthers",
       "margin": 3128,
-      "margin_pct": 44.533029612756266,
+      "margin_pct": 42.84931506849315,
       "winner": "REP",
       "color": "#67000d"
     },
@@ -516,9 +516,9 @@
       "dem_candidate": "Fern O'Brien",
       "rep_candidate": "John Suthers",
       "margin": 12899,
-      "margin_pct": 30.087938233304566,
+      "margin_pct": 28.52372738932378,
       "winner": "REP",
-      "color": "#a50f15"
+      "color": "#cb181d"
     },
     {
       "county": "Mineral",
@@ -529,9 +529,9 @@
       "dem_candidate": "Fern O'Brien",
       "rep_candidate": "John Suthers",
       "margin": 44,
-      "margin_pct": 8.695652173913043,
+      "margin_pct": 8.396946564885496,
       "winner": "REP",
-      "color": "#fb6a4a"
+      "color": "#f7634b"
     },
     {
       "county": "Moffat",
@@ -542,7 +542,7 @@
       "dem_candidate": "Fern O'Brien",
       "rep_candidate": "John Suthers",
       "margin": 1764,
-      "margin_pct": 46.009389671361504,
+      "margin_pct": 43.946188340807176,
       "winner": "REP",
       "color": "#67000d"
     },
@@ -555,7 +555,7 @@
       "dem_candidate": "Fern O'Brien",
       "rep_candidate": "John Suthers",
       "margin": 1787,
-      "margin_pct": 22.4131443622225,
+      "margin_pct": 21.56389525763244,
       "winner": "REP",
       "color": "#cb181d"
     },
@@ -568,9 +568,9 @@
       "dem_candidate": "Fern O'Brien",
       "rep_candidate": "John Suthers",
       "margin": 3571,
-      "margin_pct": 31.59897354216441,
+      "margin_pct": 29.90787269681742,
       "winner": "REP",
-      "color": "#a50f15"
+      "color": "#cb181d"
     },
     {
       "county": "Morgan",
@@ -581,7 +581,7 @@
       "dem_candidate": "Fern O'Brien",
       "rep_candidate": "John Suthers",
       "margin": 2470,
-      "margin_pct": 34.720269890357045,
+      "margin_pct": 33.50515463917525,
       "winner": "REP",
       "color": "#a50f15"
     },
@@ -594,9 +594,9 @@
       "dem_candidate": "Fern O'Brien",
       "rep_candidate": "John Suthers",
       "margin": 1100,
-      "margin_pct": 18.68841318382603,
+      "margin_pct": 18.23607427055703,
       "winner": "REP",
-      "color": "#ef3b2c"
+      "color": "#e93a2d"
     },
     {
       "county": "Ouray",
@@ -607,9 +607,9 @@
       "dem_candidate": "Fern O'Brien",
       "rep_candidate": "John Suthers",
       "margin": 165,
-      "margin_pct": 7.890961262553802,
+      "margin_pct": 7.5136612021857925,
       "winner": "REP",
-      "color": "#fb6a4a"
+      "color": "#f7634b"
     },
     {
       "county": "Park",
@@ -620,7 +620,7 @@
       "dem_candidate": "Fern O'Brien",
       "rep_candidate": "John Suthers",
       "margin": 1405,
-      "margin_pct": 22.72359695940482,
+      "margin_pct": 21.310480812983467,
       "winner": "REP",
       "color": "#cb181d"
     },
@@ -633,7 +633,7 @@
       "dem_candidate": "Fern O'Brien",
       "rep_candidate": "John Suthers",
       "margin": 831,
-      "margin_pct": 49.61194029850746,
+      "margin_pct": 48.11812391430226,
       "winner": "REP",
       "color": "#67000d"
     },
@@ -646,7 +646,7 @@
       "dem_candidate": "Fern O'Brien",
       "rep_candidate": "John Suthers",
       "margin": -2157,
-      "margin_pct": -36.41735606955934,
+      "margin_pct": -34.49544218774988,
       "winner": "DEM",
       "color": "#08519c"
     },
@@ -659,7 +659,7 @@
       "dem_candidate": "Fern O'Brien",
       "rep_candidate": "John Suthers",
       "margin": 1146,
-      "margin_pct": 36.777920410783054,
+      "margin_pct": 35.834896810506564,
       "winner": "REP",
       "color": "#a50f15"
     },
@@ -672,9 +672,9 @@
       "dem_candidate": "Fern O'Brien",
       "rep_candidate": "John Suthers",
       "margin": -3899,
-      "margin_pct": -7.807525180720479,
+      "margin_pct": -7.619847954816393,
       "winner": "DEM",
-      "color": "#9ecae1"
+      "color": "#5b9fd0"
     },
     {
       "county": "Rio Blanco",
@@ -685,7 +685,7 @@
       "dem_candidate": "Fern O'Brien",
       "rep_candidate": "John Suthers",
       "margin": 1092,
-      "margin_pct": 54.49101796407185,
+      "margin_pct": 52.198852772466545,
       "winner": "REP",
       "color": "#67000d"
     },
@@ -698,7 +698,7 @@
       "dem_candidate": "Fern O'Brien",
       "rep_candidate": "John Suthers",
       "margin": 990,
-      "margin_pct": 24.40828402366864,
+      "margin_pct": 23.7467018469657,
       "winner": "REP",
       "color": "#cb181d"
     },
@@ -711,9 +711,9 @@
       "dem_candidate": "Fern O'Brien",
       "rep_candidate": "John Suthers",
       "margin": -216,
-      "margin_pct": -3.043110735418428,
+      "margin_pct": -2.9008863819500403,
       "winner": "DEM",
-      "color": "#c6dbef"
+      "color": "#9ecae1"
     },
     {
       "county": "Saguache",
@@ -724,9 +724,9 @@
       "dem_candidate": "Fern O'Brien",
       "rep_candidate": "John Suthers",
       "margin": -382,
-      "margin_pct": -19.08091908091908,
+      "margin_pct": -17.959567465914432,
       "winner": "DEM",
-      "color": "#6baed6"
+      "color": "#3f8fc9"
     },
     {
       "county": "San Juan",
@@ -737,9 +737,9 @@
       "dem_candidate": "Fern O'Brien",
       "rep_candidate": "John Suthers",
       "margin": -31,
-      "margin_pct": -9.480122324159021,
+      "margin_pct": -8.446866485013624,
       "winner": "DEM",
-      "color": "#9ecae1"
+      "color": "#5b9fd0"
     },
     {
       "county": "San Miguel",
@@ -750,9 +750,9 @@
       "dem_candidate": "Fern O'Brien",
       "rep_candidate": "John Suthers",
       "margin": -958,
-      "margin_pct": -41.22203098106713,
+      "margin_pct": -37.117396358000775,
       "winner": "DEM",
-      "color": "#08306b"
+      "color": "#08519c"
     },
     {
       "county": "Sedgwick",
@@ -763,7 +763,7 @@
       "dem_candidate": "Fern O'Brien",
       "rep_candidate": "John Suthers",
       "margin": 398,
-      "margin_pct": 37.832699619771866,
+      "margin_pct": 36.715867158671585,
       "winner": "REP",
       "color": "#a50f15"
     },
@@ -776,9 +776,9 @@
       "dem_candidate": "Fern O'Brien",
       "rep_candidate": "John Suthers",
       "margin": -1331,
-      "margin_pct": -15.102689209122886,
+      "margin_pct": -14.197333333333335,
       "winner": "DEM",
-      "color": "#6baed6"
+      "color": "#3f8fc9"
     },
     {
       "county": "Teller",
@@ -789,9 +789,9 @@
       "dem_candidate": "Fern O'Brien",
       "rep_candidate": "John Suthers",
       "margin": 3369,
-      "margin_pct": 41.43401795597097,
+      "margin_pct": 39.454268649724796,
       "winner": "REP",
-      "color": "#67000d"
+      "color": "#a50f15"
     },
     {
       "county": "Washington",
@@ -802,7 +802,7 @@
       "dem_candidate": "Fern O'Brien",
       "rep_candidate": "John Suthers",
       "margin": 1207,
-      "margin_pct": 62.5064733298809,
+      "margin_pct": 60.68376068376068,
       "winner": "REP",
       "color": "#67000d"
     },
@@ -815,7 +815,7 @@
       "dem_candidate": "Fern O'Brien",
       "rep_candidate": "John Suthers",
       "margin": 15824,
-      "margin_pct": 25.38012446269327,
+      "margin_pct": 24.26472843254516,
       "winner": "REP",
       "color": "#cb181d"
     },
@@ -828,7 +828,7 @@
       "dem_candidate": "Fern O'Brien",
       "rep_candidate": "John Suthers",
       "margin": 1726,
-      "margin_pct": 50.32069970845481,
+      "margin_pct": 49.006246450880184,
       "winner": "REP",
       "color": "#67000d"
     }

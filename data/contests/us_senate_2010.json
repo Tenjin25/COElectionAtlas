@@ -9,9 +9,9 @@
       "dem_candidate": "Michael F. Bennet",
       "rep_candidate": "Ken Buck",
       "margin": -8146,
-      "margin_pct": -7.904440304300575,
+      "margin_pct": -7.3333873479713,
       "winner": "DEM",
-      "color": "#9ecae1"
+      "color": "#5b9fd0"
     },
     {
       "county": "Alamosa",
@@ -22,9 +22,9 @@
       "dem_candidate": "Michael F. Bennet",
       "rep_candidate": "Ken Buck",
       "margin": -679,
-      "margin_pct": -14.655730628102742,
+      "margin_pct": -13.806425376169173,
       "winner": "DEM",
-      "color": "#6baed6"
+      "color": "#3f8fc9"
     },
     {
       "county": "Arapahoe",
@@ -35,9 +35,9 @@
       "dem_candidate": "Michael F. Bennet",
       "rep_candidate": "Ken Buck",
       "margin": -8281,
-      "margin_pct": -4.447392306081128,
+      "margin_pct": -4.216953364498355,
       "winner": "DEM",
-      "color": "#c6dbef"
+      "color": "#9ecae1"
     },
     {
       "county": "Archuleta",
@@ -48,9 +48,9 @@
       "dem_candidate": "Michael F. Bennet",
       "rep_candidate": "Ken Buck",
       "margin": 923,
-      "margin_pct": 19.12160762378289,
+      "margin_pct": 17.946723702119385,
       "winner": "REP",
-      "color": "#ef3b2c"
+      "color": "#e93a2d"
     },
     {
       "county": "Baca",
@@ -61,7 +61,7 @@
       "dem_candidate": "Michael F. Bennet",
       "rep_candidate": "Ken Buck",
       "margin": 700,
-      "margin_pct": 38.97550111358575,
+      "margin_pct": 36.28823224468636,
       "winner": "REP",
       "color": "#a50f15"
     },
@@ -74,9 +74,9 @@
       "dem_candidate": "Michael F. Bennet",
       "rep_candidate": "Ken Buck",
       "margin": 159,
-      "margin_pct": 10.868079289131922,
+      "margin_pct": 10.031545741324921,
       "winner": "REP",
-      "color": "#ef3b2c"
+      "color": "#e93a2d"
     },
     {
       "county": "Boulder",
@@ -87,9 +87,9 @@
       "dem_candidate": "Michael F. Bennet",
       "rep_candidate": "Ken Buck",
       "margin": -48813,
-      "margin_pct": -40.774339055256235,
+      "margin_pct": -38.967788288827684,
       "winner": "DEM",
-      "color": "#08306b"
+      "color": "#08519c"
     },
     {
       "county": "Broomfield",
@@ -100,9 +100,9 @@
       "dem_candidate": "Michael F. Bennet",
       "rep_candidate": "Ken Buck",
       "margin": -652,
-      "margin_pct": -3.0444527456107586,
+      "margin_pct": -2.8794771010908446,
       "winner": "DEM",
-      "color": "#c6dbef"
+      "color": "#9ecae1"
     },
     {
       "county": "Chaffee",
@@ -113,9 +113,9 @@
       "dem_candidate": "Michael F. Bennet",
       "rep_candidate": "Ken Buck",
       "margin": -44,
-      "margin_pct": -0.5620848237097598,
+      "margin_pct": -0.5253104106972302,
       "winner": "DEM",
-      "color": "#e1f5fe"
+      "color": "#c7ddf0"
     },
     {
       "county": "Cheyenne",
@@ -126,7 +126,7 @@
       "dem_candidate": "Michael F. Bennet",
       "rep_candidate": "Ken Buck",
       "margin": 509,
-      "margin_pct": 57.644394110985274,
+      "margin_pct": 53.97667020148462,
       "winner": "REP",
       "color": "#67000d"
     },
@@ -139,9 +139,9 @@
       "dem_candidate": "Michael F. Bennet",
       "rep_candidate": "Ken Buck",
       "margin": -509,
-      "margin_pct": -11.945552687162637,
+      "margin_pct": -11.159833369875027,
       "winner": "DEM",
-      "color": "#6baed6"
+      "color": "#3f8fc9"
     },
     {
       "county": "Conejos",
@@ -152,9 +152,9 @@
       "dem_candidate": "Michael F. Bennet",
       "rep_candidate": "Ken Buck",
       "margin": -313,
-      "margin_pct": -10.657133129043242,
+      "margin_pct": -10.202086049543677,
       "winner": "DEM",
-      "color": "#6baed6"
+      "color": "#3f8fc9"
     },
     {
       "county": "Costilla",
@@ -165,7 +165,7 @@
       "dem_candidate": "Michael F. Bennet",
       "rep_candidate": "Ken Buck",
       "margin": -656,
-      "margin_pct": -48.5207100591716,
+      "margin_pct": -45.335176226675884,
       "winner": "DEM",
       "color": "#08306b"
     },
@@ -178,9 +178,9 @@
       "dem_candidate": "Michael F. Bennet",
       "rep_candidate": "Ken Buck",
       "margin": 243,
-      "margin_pct": 20.40302267002519,
+      "margin_pct": 18.706697459584294,
       "winner": "REP",
-      "color": "#cb181d"
+      "color": "#e93a2d"
     },
     {
       "county": "Custer",
@@ -191,7 +191,7 @@
       "dem_candidate": "Michael F. Bennet",
       "rep_candidate": "Ken Buck",
       "margin": 773,
-      "margin_pct": 36.240037505860286,
+      "margin_pct": 33.99296394019349,
       "winner": "REP",
       "color": "#a50f15"
     },
@@ -204,7 +204,7 @@
       "dem_candidate": "Michael F. Bennet",
       "rep_candidate": "Ken Buck",
       "margin": 4093,
-      "margin_pct": 34.230994396587775,
+      "margin_pct": 31.52098575279168,
       "winner": "REP",
       "color": "#a50f15"
     },
@@ -217,7 +217,7 @@
       "dem_candidate": "Michael F. Bennet",
       "rep_candidate": "Ken Buck",
       "margin": -89644,
-      "margin_pct": -49.27064668960438,
+      "margin_pct": -47.15201691589916,
       "winner": "DEM",
       "color": "#08306b"
     },
@@ -230,7 +230,7 @@
       "dem_candidate": "Michael F. Bennet",
       "rep_candidate": "Ken Buck",
       "margin": 242,
-      "margin_pct": 26.593406593406595,
+      "margin_pct": 24.51874366767984,
       "winner": "REP",
       "color": "#cb181d"
     },
@@ -243,7 +243,7 @@
       "dem_candidate": "Michael F. Bennet",
       "rep_candidate": "Ken Buck",
       "margin": 28973,
-      "margin_pct": 26.102036955287883,
+      "margin_pct": 25.01251791356596,
       "winner": "REP",
       "color": "#cb181d"
     },
@@ -256,9 +256,9 @@
       "dem_candidate": "Michael F. Bennet",
       "rep_candidate": "Ken Buck",
       "margin": -1705,
-      "margin_pct": -12.437085126559195,
+      "margin_pct": -11.737574005231997,
       "winner": "DEM",
-      "color": "#6baed6"
+      "color": "#3f8fc9"
     },
     {
       "county": "El Paso",
@@ -269,7 +269,7 @@
       "dem_candidate": "Michael F. Bennet",
       "rep_candidate": "Ken Buck",
       "margin": 50643,
-      "margin_pct": 27.678761743921036,
+      "margin_pct": 26.129286904657484,
       "winner": "REP",
       "color": "#cb181d"
     },
@@ -282,7 +282,7 @@
       "dem_candidate": "Michael F. Bennet",
       "rep_candidate": "Ken Buck",
       "margin": 4927,
-      "margin_pct": 48.20467664612073,
+      "margin_pct": 45.364146947794865,
       "winner": "REP",
       "color": "#67000d"
     },
@@ -295,7 +295,7 @@
       "dem_candidate": "Michael F. Bennet",
       "rep_candidate": "Ken Buck",
       "margin": 4150,
-      "margin_pct": 28.581267217630852,
+      "margin_pct": 26.146673387096776,
       "winner": "REP",
       "color": "#cb181d"
     },
@@ -308,7 +308,7 @@
       "dem_candidate": "Michael F. Bennet",
       "rep_candidate": "Ken Buck",
       "margin": 361,
-      "margin_pct": 2.1898695784046103,
+      "margin_pct": 2.031399471048337,
       "winner": "REP",
       "color": "#fcae91"
     },
@@ -321,9 +321,9 @@
       "dem_candidate": "Michael F. Bennet",
       "rep_candidate": "Ken Buck",
       "margin": -258,
-      "margin_pct": -10.496338486574452,
+      "margin_pct": -9.702895825498308,
       "winner": "DEM",
-      "color": "#6baed6"
+      "color": "#5b9fd0"
     },
     {
       "county": "Grand",
@@ -334,9 +334,9 @@
       "dem_candidate": "Michael F. Bennet",
       "rep_candidate": "Ken Buck",
       "margin": 462,
-      "margin_pct": 7.633840052875082,
+      "margin_pct": 7.13293191292265,
       "winner": "REP",
-      "color": "#fb6a4a"
+      "color": "#f7634b"
     },
     {
       "county": "Gunnison",
@@ -347,9 +347,9 @@
       "dem_candidate": "Michael F. Bennet",
       "rep_candidate": "Ken Buck",
       "margin": -1058,
-      "margin_pct": -18.203716448726773,
+      "margin_pct": -16.900958466453673,
       "winner": "DEM",
-      "color": "#6baed6"
+      "color": "#3f8fc9"
     },
     {
       "county": "Hinsdale",
@@ -360,9 +360,9 @@
       "dem_candidate": "Michael F. Bennet",
       "rep_candidate": "Ken Buck",
       "margin": 89,
-      "margin_pct": 16.512059369202227,
+      "margin_pct": 15.532286212914483,
       "winner": "REP",
-      "color": "#ef3b2c"
+      "color": "#e93a2d"
     },
     {
       "county": "Huerfano",
@@ -373,9 +373,9 @@
       "dem_candidate": "Michael F. Bennet",
       "rep_candidate": "Ken Buck",
       "margin": -325,
-      "margin_pct": -11.882998171846435,
+      "margin_pct": -11.168384879725087,
       "winner": "DEM",
-      "color": "#6baed6"
+      "color": "#3f8fc9"
     },
     {
       "county": "Jackson",
@@ -386,9 +386,9 @@
       "dem_candidate": "Michael F. Bennet",
       "rep_candidate": "Ken Buck",
       "margin": 215,
-      "margin_pct": 33.026113671274956,
+      "margin_pct": 29.532967032967033,
       "winner": "REP",
-      "color": "#a50f15"
+      "color": "#cb181d"
     },
     {
       "county": "Jefferson",
@@ -399,9 +399,9 @@
       "dem_candidate": "Michael F. Bennet",
       "rep_candidate": "Ken Buck",
       "margin": -5297,
-      "margin_pct": -2.4914044898899865,
+      "margin_pct": -2.351640643382598,
       "winner": "DEM",
-      "color": "#c6dbef"
+      "color": "#9ecae1"
     },
     {
       "county": "Kiowa",
@@ -412,7 +412,7 @@
       "dem_candidate": "Michael F. Bennet",
       "rep_candidate": "Ken Buck",
       "margin": 351,
-      "margin_pct": 49.22861150070126,
+      "margin_pct": 46.42857142857143,
       "winner": "REP",
       "color": "#67000d"
     },
@@ -425,7 +425,7 @@
       "dem_candidate": "Michael F. Bennet",
       "rep_candidate": "Ken Buck",
       "margin": 1272,
-      "margin_pct": 46.22093023255814,
+      "margin_pct": 43.25059503570215,
       "winner": "REP",
       "color": "#67000d"
     },
@@ -438,9 +438,9 @@
       "dem_candidate": "Michael F. Bennet",
       "rep_candidate": "Ken Buck",
       "margin": -1026,
-      "margin_pct": -5.2272264112492355,
+      "margin_pct": -5.006587615283268,
       "winner": "DEM",
-      "color": "#c6dbef"
+      "color": "#9ecae1"
     },
     {
       "county": "Lake",
@@ -451,9 +451,9 @@
       "dem_candidate": "Michael F. Bennet",
       "rep_candidate": "Ken Buck",
       "margin": -418,
-      "margin_pct": -20.92092092092092,
+      "margin_pct": -19.30715935334873,
       "winner": "DEM",
-      "color": "#3182bd"
+      "color": "#3f8fc9"
     },
     {
       "county": "Larimer",
@@ -464,9 +464,9 @@
       "dem_candidate": "Michael F. Bennet",
       "rep_candidate": "Ken Buck",
       "margin": -2502,
-      "margin_pct": -2.1492998883257455,
+      "margin_pct": -2.0230279116400918,
       "winner": "DEM",
-      "color": "#c6dbef"
+      "color": "#9ecae1"
     },
     {
       "county": "Las Animas",
@@ -477,9 +477,9 @@
       "dem_candidate": "Michael F. Bennet",
       "rep_candidate": "Ken Buck",
       "margin": -556,
-      "margin_pct": -10.842433697347893,
+      "margin_pct": -10.171972191730699,
       "winner": "DEM",
-      "color": "#6baed6"
+      "color": "#3f8fc9"
     },
     {
       "county": "Lincoln",
@@ -490,7 +490,7 @@
       "dem_candidate": "Michael F. Bennet",
       "rep_candidate": "Ken Buck",
       "margin": 752,
-      "margin_pct": 43.82284382284382,
+      "margin_pct": 40.803038524145414,
       "winner": "REP",
       "color": "#67000d"
     },
@@ -503,9 +503,9 @@
       "dem_candidate": "Michael F. Bennet",
       "rep_candidate": "Ken Buck",
       "margin": 2093,
-      "margin_pct": 30.452495271351665,
+      "margin_pct": 28.19994610617084,
       "winner": "REP",
-      "color": "#a50f15"
+      "color": "#cb181d"
     },
     {
       "county": "Mesa",
@@ -516,9 +516,9 @@
       "dem_candidate": "Michael F. Bennet",
       "rep_candidate": "Ken Buck",
       "margin": 15461,
-      "margin_pct": 30.612810612810616,
+      "margin_pct": 28.363603008622274,
       "winner": "REP",
-      "color": "#a50f15"
+      "color": "#cb181d"
     },
     {
       "county": "Mineral",
@@ -529,7 +529,7 @@
       "dem_candidate": "Michael F. Bennet",
       "rep_candidate": "Ken Buck",
       "margin": 23,
-      "margin_pct": 4.448742746615087,
+      "margin_pct": 4.035087719298246,
       "winner": "REP",
       "color": "#fcae91"
     },
@@ -542,7 +542,7 @@
       "dem_candidate": "Michael F. Bennet",
       "rep_candidate": "Ken Buck",
       "margin": 1976,
-      "margin_pct": 47.22753346080306,
+      "margin_pct": 43.37137840210711,
       "winner": "REP",
       "color": "#67000d"
     },
@@ -555,7 +555,7 @@
       "dem_candidate": "Michael F. Bennet",
       "rep_candidate": "Ken Buck",
       "margin": 2299,
-      "margin_pct": 25.552962098477273,
+      "margin_pct": 24.045601924484885,
       "winner": "REP",
       "color": "#cb181d"
     },
@@ -568,7 +568,7 @@
       "dem_candidate": "Michael F. Bennet",
       "rep_candidate": "Ken Buck",
       "margin": 5260,
-      "margin_pct": 36.240870883285105,
+      "margin_pct": 33.401066802133606,
       "winner": "REP",
       "color": "#a50f15"
     },
@@ -581,7 +581,7 @@
       "dem_candidate": "Michael F. Bennet",
       "rep_candidate": "Ken Buck",
       "margin": 1885,
-      "margin_pct": 24.871355060034304,
+      "margin_pct": 23.274478330658106,
       "winner": "REP",
       "color": "#cb181d"
     },
@@ -594,9 +594,9 @@
       "dem_candidate": "Michael F. Bennet",
       "rep_candidate": "Ken Buck",
       "margin": 644,
-      "margin_pct": 10.89678510998308,
+      "margin_pct": 10.162537478302037,
       "winner": "REP",
-      "color": "#ef3b2c"
+      "color": "#e93a2d"
     },
     {
       "county": "Ouray",
@@ -607,9 +607,9 @@
       "dem_candidate": "Michael F. Bennet",
       "rep_candidate": "Ken Buck",
       "margin": -131,
-      "margin_pct": -5.327368849125661,
+      "margin_pct": -5.034588777863182,
       "winner": "DEM",
-      "color": "#c6dbef"
+      "color": "#9ecae1"
     },
     {
       "county": "Park",
@@ -620,9 +620,9 @@
       "dem_candidate": "Michael F. Bennet",
       "rep_candidate": "Ken Buck",
       "margin": 1242,
-      "margin_pct": 17.901412510810033,
+      "margin_pct": 16.56220829443926,
       "winner": "REP",
-      "color": "#ef3b2c"
+      "color": "#e93a2d"
     },
     {
       "county": "Phillips",
@@ -633,7 +633,7 @@
       "dem_candidate": "Michael F. Bennet",
       "rep_candidate": "Ken Buck",
       "margin": 719,
-      "margin_pct": 39.311098961180974,
+      "margin_pct": 37.21532091097309,
       "winner": "REP",
       "color": "#a50f15"
     },
@@ -646,7 +646,7 @@
       "dem_candidate": "Michael F. Bennet",
       "rep_candidate": "Ken Buck",
       "margin": -3140,
-      "margin_pct": -44.58960522578813,
+      "margin_pct": -42.87274713271436,
       "winner": "DEM",
       "color": "#08306b"
     },
@@ -659,9 +659,9 @@
       "dem_candidate": "Michael F. Bennet",
       "rep_candidate": "Ken Buck",
       "margin": 1089,
-      "margin_pct": 31.5377932232841,
+      "margin_pct": 29.464285714285715,
       "winner": "REP",
-      "color": "#a50f15"
+      "color": "#cb181d"
     },
     {
       "county": "Pueblo",
@@ -672,9 +672,9 @@
       "dem_candidate": "Michael F. Bennet",
       "rep_candidate": "Ken Buck",
       "margin": -6748,
-      "margin_pct": -13.2808502263334,
+      "margin_pct": -12.637887442644443,
       "winner": "DEM",
-      "color": "#6baed6"
+      "color": "#3f8fc9"
     },
     {
       "county": "Rio Blanco",
@@ -685,7 +685,7 @@
       "dem_candidate": "Michael F. Bennet",
       "rep_candidate": "Ken Buck",
       "margin": 1403,
-      "margin_pct": 59.37367752856538,
+      "margin_pct": 55.43263532200711,
       "winner": "REP",
       "color": "#67000d"
     },
@@ -698,9 +698,9 @@
       "dem_candidate": "Michael F. Bennet",
       "rep_candidate": "Ken Buck",
       "margin": 421,
-      "margin_pct": 10.112899351429258,
+      "margin_pct": 9.537834164023561,
       "winner": "REP",
-      "color": "#ef3b2c"
+      "color": "#f7634b"
     },
     {
       "county": "Routt",
@@ -711,9 +711,9 @@
       "dem_candidate": "Michael F. Bennet",
       "rep_candidate": "Ken Buck",
       "margin": -1585,
-      "margin_pct": -17.656232594407932,
+      "margin_pct": -16.86529048733773,
       "winner": "DEM",
-      "color": "#6baed6"
+      "color": "#3f8fc9"
     },
     {
       "county": "Saguache",
@@ -724,9 +724,9 @@
       "dem_candidate": "Michael F. Bennet",
       "rep_candidate": "Ken Buck",
       "margin": -544,
-      "margin_pct": -24.504504504504503,
+      "margin_pct": -22.895622895622896,
       "winner": "DEM",
-      "color": "#3182bd"
+      "color": "#2876b5"
     },
     {
       "county": "San Juan",
@@ -737,9 +737,9 @@
       "dem_candidate": "Michael F. Bennet",
       "rep_candidate": "Ken Buck",
       "margin": -57,
-      "margin_pct": -13.86861313868613,
+      "margin_pct": -12.780269058295964,
       "winner": "DEM",
-      "color": "#6baed6"
+      "color": "#3f8fc9"
     },
     {
       "county": "San Miguel",
@@ -750,7 +750,7 @@
       "dem_candidate": "Michael F. Bennet",
       "rep_candidate": "Ken Buck",
       "margin": -1298,
-      "margin_pct": -45.86572438162544,
+      "margin_pct": -43.0514096185738,
       "winner": "DEM",
       "color": "#08306b"
     },
@@ -763,9 +763,9 @@
       "dem_candidate": "Michael F. Bennet",
       "rep_candidate": "Ken Buck",
       "margin": 195,
-      "margin_pct": 19.716885743174924,
+      "margin_pct": 17.988929889298895,
       "winner": "REP",
-      "color": "#ef3b2c"
+      "color": "#e93a2d"
     },
     {
       "county": "Summit",
@@ -776,9 +776,9 @@
       "dem_candidate": "Michael F. Bennet",
       "rep_candidate": "Ken Buck",
       "margin": -2119,
-      "margin_pct": -22.20010476689366,
+      "margin_pct": -21.18364490652804,
       "winner": "DEM",
-      "color": "#3182bd"
+      "color": "#2876b5"
     },
     {
       "county": "Teller",
@@ -789,7 +789,7 @@
       "dem_candidate": "Michael F. Bennet",
       "rep_candidate": "Ken Buck",
       "margin": 3267,
-      "margin_pct": 35.39161520961976,
+      "margin_pct": 33.43909928352098,
       "winner": "REP",
       "color": "#a50f15"
     },
@@ -802,7 +802,7 @@
       "dem_candidate": "Michael F. Bennet",
       "rep_candidate": "Ken Buck",
       "margin": 1149,
-      "margin_pct": 55.00239348970799,
+      "margin_pct": 51.38640429338104,
       "winner": "REP",
       "color": "#67000d"
     },
@@ -815,7 +815,7 @@
       "dem_candidate": "Michael F. Bennet",
       "rep_candidate": "Ken Buck",
       "margin": 16093,
-      "margin_pct": 21.494303535414247,
+      "margin_pct": 20.256781421108943,
       "winner": "REP",
       "color": "#cb181d"
     },
@@ -828,7 +828,7 @@
       "dem_candidate": "Michael F. Bennet",
       "rep_candidate": "Ken Buck",
       "margin": 1604,
-      "margin_pct": 44.260485651214125,
+      "margin_pct": 41.890833115696005,
       "winner": "REP",
       "color": "#67000d"
     }

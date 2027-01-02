@@ -9,9 +9,9 @@
       "dem_candidate": "Michael Bennet",
       "rep_candidate": "Joe O'Dea",
       "margin": -26897,
-      "margin_pct": -17.457762431118525,
+      "margin_pct": -16.885766661644315,
       "winner": "DEM",
-      "color": "#6baed6"
+      "color": "#3f8fc9"
     },
     {
       "county": "Alamosa",
@@ -22,9 +22,9 @@
       "dem_candidate": "Michael Bennet",
       "rep_candidate": "Joe O'Dea",
       "margin": -265,
-      "margin_pct": -4.622361765218908,
+      "margin_pct": -4.4688026981450255,
       "winner": "DEM",
-      "color": "#c6dbef"
+      "color": "#9ecae1"
     },
     {
       "county": "Arapahoe",
@@ -35,9 +35,9 @@
       "dem_candidate": "Michael Bennet",
       "rep_candidate": "Joe O'Dea",
       "margin": -58645,
-      "margin_pct": -23.391474646106474,
+      "margin_pct": -22.790688636716926,
       "winner": "DEM",
-      "color": "#3182bd"
+      "color": "#2876b5"
     },
     {
       "county": "Archuleta",
@@ -48,9 +48,9 @@
       "dem_candidate": "Michael Bennet",
       "rep_candidate": "Joe O'Dea",
       "margin": 671,
-      "margin_pct": 8.914574199548293,
+      "margin_pct": 8.57727214623546,
       "winner": "REP",
-      "color": "#fb6a4a"
+      "color": "#f7634b"
     },
     {
       "county": "Baca",
@@ -61,7 +61,7 @@
       "dem_candidate": "Michael Bennet",
       "rep_candidate": "Joe O'Dea",
       "margin": 932,
-      "margin_pct": 55.67502986857825,
+      "margin_pct": 53.409742120343836,
       "winner": "REP",
       "color": "#67000d"
     },
@@ -74,7 +74,7 @@
       "dem_candidate": "Michael Bennet",
       "rep_candidate": "Joe O'Dea",
       "margin": 464,
-      "margin_pct": 26.605504587155966,
+      "margin_pct": 25.635359116022098,
       "winner": "REP",
       "color": "#cb181d"
     },
@@ -87,7 +87,7 @@
       "dem_candidate": "Michael Bennet",
       "rep_candidate": "Joe O'Dea",
       "margin": -94369,
-      "margin_pct": -58.22192059721751,
+      "margin_pct": -57.04329218903007,
       "winner": "DEM",
       "color": "#08306b"
     },
@@ -100,9 +100,9 @@
       "dem_candidate": "Michael Bennet",
       "rep_candidate": "Joe O'Dea",
       "margin": -10642,
-      "margin_pct": -29.082859641451687,
+      "margin_pct": -28.346163066350584,
       "winner": "DEM",
-      "color": "#3182bd"
+      "color": "#2876b5"
     },
     {
       "county": "Chaffee",
@@ -113,9 +113,9 @@
       "dem_candidate": "Michael Bennet",
       "rep_candidate": "Joe O'Dea",
       "margin": -1753,
-      "margin_pct": -15.295349445947126,
+      "margin_pct": -14.854673332768408,
       "winner": "DEM",
-      "color": "#6baed6"
+      "color": "#3f8fc9"
     },
     {
       "county": "Cheyenne",
@@ -126,7 +126,7 @@
       "dem_candidate": "Michael Bennet",
       "rep_candidate": "Joe O'Dea",
       "margin": 643,
-      "margin_pct": 72.81993204983013,
+      "margin_pct": 70.11995637949836,
       "winner": "REP",
       "color": "#67000d"
     },
@@ -139,9 +139,9 @@
       "dem_candidate": "Michael Bennet",
       "rep_candidate": "Joe O'Dea",
       "margin": -926,
-      "margin_pct": -18.497802636835797,
+      "margin_pct": -17.845442281749854,
       "winner": "DEM",
-      "color": "#6baed6"
+      "color": "#3f8fc9"
     },
     {
       "county": "Conejos",
@@ -152,7 +152,7 @@
       "dem_candidate": "Michael Bennet",
       "rep_candidate": "Joe O'Dea",
       "margin": 35,
-      "margin_pct": 1.0376519418914911,
+      "margin_pct": 1.015375689004932,
       "winner": "REP",
       "color": "#fcae91"
     },
@@ -165,7 +165,7 @@
       "dem_candidate": "Michael Bennet",
       "rep_candidate": "Joe O'Dea",
       "margin": -590,
-      "margin_pct": -36.28536285362854,
+      "margin_pct": -34.99406880189798,
       "winner": "DEM",
       "color": "#08519c"
     },
@@ -178,7 +178,7 @@
       "dem_candidate": "Michael Bennet",
       "rep_candidate": "Joe O'Dea",
       "margin": 417,
-      "margin_pct": 32.55269320843091,
+      "margin_pct": 30.327272727272724,
       "winner": "REP",
       "color": "#a50f15"
     },
@@ -191,7 +191,7 @@
       "dem_candidate": "Michael Bennet",
       "rep_candidate": "Joe O'Dea",
       "margin": 1051,
-      "margin_pct": 33.12322722975102,
+      "margin_pct": 31.580528846153843,
       "winner": "REP",
       "color": "#a50f15"
     },
@@ -204,7 +204,7 @@
       "dem_candidate": "Michael Bennet",
       "rep_candidate": "Joe O'Dea",
       "margin": 4501,
-      "margin_pct": 29.416378014508854,
+      "margin_pct": 28.276165347405453,
       "winner": "REP",
       "color": "#cb181d"
     },
@@ -217,7 +217,7 @@
       "dem_candidate": "Michael Bennet",
       "rep_candidate": "Joe O'Dea",
       "margin": -176837,
-      "margin_pct": -63.15584587197903,
+      "margin_pct": -62.01956293773739,
       "winner": "DEM",
       "color": "#08306b"
     },
@@ -230,7 +230,7 @@
       "dem_candidate": "Michael Bennet",
       "rep_candidate": "Joe O'Dea",
       "margin": 520,
-      "margin_pct": 42.41435562805872,
+      "margin_pct": 40.46692607003891,
       "winner": "REP",
       "color": "#67000d"
     },
@@ -243,9 +243,9 @@
       "dem_candidate": "Michael Bennet",
       "rep_candidate": "Joe O'Dea",
       "margin": 15805,
-      "margin_pct": 8.490419068390716,
+      "margin_pct": 8.27864000879982,
       "winner": "REP",
-      "color": "#fb6a4a"
+      "color": "#f7634b"
     },
     {
       "county": "Eagle",
@@ -256,9 +256,9 @@
       "dem_candidate": "Michael Bennet",
       "rep_candidate": "Joe O'Dea",
       "margin": -6184,
-      "margin_pct": -28.450496871549504,
+      "margin_pct": -27.8621311106105,
       "winner": "DEM",
-      "color": "#3182bd"
+      "color": "#2876b5"
     },
     {
       "county": "El Paso",
@@ -269,9 +269,9 @@
       "dem_candidate": "Michael Bennet",
       "rep_candidate": "Joe O'Dea",
       "margin": 25971,
-      "margin_pct": 9.477809932887865,
+      "margin_pct": 9.134458126259588,
       "winner": "REP",
-      "color": "#fb6a4a"
+      "color": "#f7634b"
     },
     {
       "county": "Elbert",
@@ -282,7 +282,7 @@
       "dem_candidate": "Michael Bennet",
       "rep_candidate": "Joe O'Dea",
       "margin": 8073,
-      "margin_pct": 51.35169518478469,
+      "margin_pct": 49.667774086378735,
       "winner": "REP",
       "color": "#67000d"
     },
@@ -295,7 +295,7 @@
       "dem_candidate": "Michael Bennet",
       "rep_candidate": "Joe O'Dea",
       "margin": 5483,
-      "margin_pct": 28.726358254309215,
+      "margin_pct": 27.431458875325195,
       "winner": "REP",
       "color": "#cb181d"
     },
@@ -308,9 +308,9 @@
       "dem_candidate": "Michael Bennet",
       "rep_candidate": "Joe O'Dea",
       "margin": -1853,
-      "margin_pct": -7.818235517488715,
+      "margin_pct": -7.558637568835406,
       "winner": "DEM",
-      "color": "#9ecae1"
+      "color": "#5b9fd0"
     },
     {
       "county": "Gilpin",
@@ -321,9 +321,9 @@
       "dem_candidate": "Michael Bennet",
       "rep_candidate": "Joe O'Dea",
       "margin": -529,
-      "margin_pct": -16.035162170354653,
+      "margin_pct": -15.495020503807849,
       "winner": "DEM",
-      "color": "#6baed6"
+      "color": "#3f8fc9"
     },
     {
       "county": "Grand",
@@ -334,9 +334,9 @@
       "dem_candidate": "Michael Bennet",
       "rep_candidate": "Joe O'Dea",
       "margin": -88,
-      "margin_pct": -1.1375387797311272,
+      "margin_pct": -1.1020663744520975,
       "winner": "DEM",
-      "color": "#c6dbef"
+      "color": "#9ecae1"
     },
     {
       "county": "Gunnison",
@@ -347,7 +347,7 @@
       "dem_candidate": "Michael Bennet",
       "rep_candidate": "Joe O'Dea",
       "margin": -3088,
-      "margin_pct": -34.704427961339626,
+      "margin_pct": -33.697075512876474,
       "winner": "DEM",
       "color": "#08519c"
     },
@@ -360,9 +360,9 @@
       "dem_candidate": "Michael Bennet",
       "rep_candidate": "Joe O'Dea",
       "margin": 49,
-      "margin_pct": 9.8989898989899,
+      "margin_pct": 9.477756286266924,
       "winner": "REP",
-      "color": "#fb6a4a"
+      "color": "#f7634b"
     },
     {
       "county": "Huerfano",
@@ -373,9 +373,9 @@
       "dem_candidate": "Michael Bennet",
       "rep_candidate": "Joe O'Dea",
       "margin": -306,
-      "margin_pct": -8.234660925726587,
+      "margin_pct": -7.9480519480519485,
       "winner": "DEM",
-      "color": "#9ecae1"
+      "color": "#5b9fd0"
     },
     {
       "county": "Jackson",
@@ -386,7 +386,7 @@
       "dem_candidate": "Michael Bennet",
       "rep_candidate": "Joe O'Dea",
       "margin": 345,
-      "margin_pct": 53.32302936630603,
+      "margin_pct": 50.36496350364964,
       "winner": "REP",
       "color": "#67000d"
     },
@@ -399,9 +399,9 @@
       "dem_candidate": "Michael Bennet",
       "rep_candidate": "Joe O'Dea",
       "margin": -60400,
-      "margin_pct": -20.659743600268165,
+      "margin_pct": -20.10886754448754,
       "winner": "DEM",
-      "color": "#3182bd"
+      "color": "#2876b5"
     },
     {
       "county": "Kiowa",
@@ -412,7 +412,7 @@
       "dem_candidate": "Michael Bennet",
       "rep_candidate": "Joe O'Dea",
       "margin": 482,
-      "margin_pct": 66.7590027700831,
+      "margin_pct": 64.35246995994659,
       "winner": "REP",
       "color": "#67000d"
     },
@@ -425,7 +425,7 @@
       "dem_candidate": "Michael Bennet",
       "rep_candidate": "Joe O'Dea",
       "margin": 1877,
-      "margin_pct": 63.86526029261653,
+      "margin_pct": 61.98811096433289,
       "winner": "REP",
       "color": "#67000d"
     },
@@ -438,9 +438,9 @@
       "dem_candidate": "Michael Bennet",
       "rep_candidate": "Joe O'Dea",
       "margin": -6480,
-      "margin_pct": -22.38960679980651,
+      "margin_pct": -21.79689865114871,
       "winner": "DEM",
-      "color": "#3182bd"
+      "color": "#2876b5"
     },
     {
       "county": "Lake",
@@ -451,9 +451,9 @@
       "dem_candidate": "Michael Bennet",
       "rep_candidate": "Joe O'Dea",
       "margin": -745,
-      "margin_pct": -25.877040639110803,
+      "margin_pct": -24.874791318864776,
       "winner": "DEM",
-      "color": "#3182bd"
+      "color": "#2876b5"
     },
     {
       "county": "Larimer",
@@ -464,9 +464,9 @@
       "dem_candidate": "Michael Bennet",
       "rep_candidate": "Joe O'Dea",
       "margin": -30893,
-      "margin_pct": -18.16818494580655,
+      "margin_pct": -17.624641294363972,
       "winner": "DEM",
-      "color": "#6baed6"
+      "color": "#3f8fc9"
     },
     {
       "county": "Las Animas",
@@ -477,9 +477,9 @@
       "dem_candidate": "Michael Bennet",
       "rep_candidate": "Joe O'Dea",
       "margin": -125,
-      "margin_pct": -1.9358835372463992,
+      "margin_pct": -1.8732204405814474,
       "winner": "DEM",
-      "color": "#c6dbef"
+      "color": "#9ecae1"
     },
     {
       "county": "Lincoln",
@@ -490,7 +490,7 @@
       "dem_candidate": "Michael Bennet",
       "rep_candidate": "Joe O'Dea",
       "margin": 1223,
-      "margin_pct": 60.39506172839506,
+      "margin_pct": 58.07217473884141,
       "winner": "REP",
       "color": "#67000d"
     },
@@ -503,7 +503,7 @@
       "dem_candidate": "Michael Bennet",
       "rep_candidate": "Joe O'Dea",
       "margin": 4026,
-      "margin_pct": 50.74363498865642,
+      "margin_pct": 48.723224010649886,
       "winner": "REP",
       "color": "#67000d"
     },
@@ -516,9 +516,9 @@
       "dem_candidate": "Michael Bennet",
       "rep_candidate": "Joe O'Dea",
       "margin": 13034,
-      "margin_pct": 18.48846775795058,
+      "margin_pct": 17.74782135076253,
       "winner": "REP",
-      "color": "#ef3b2c"
+      "color": "#e93a2d"
     },
     {
       "county": "Mineral",
@@ -529,9 +529,9 @@
       "dem_candidate": "Michael Bennet",
       "rep_candidate": "Joe O'Dea",
       "margin": 59,
-      "margin_pct": 8.689248895434462,
+      "margin_pct": 8.321579689703809,
       "winner": "REP",
-      "color": "#fb6a4a"
+      "color": "#f7634b"
     },
     {
       "county": "Moffat",
@@ -542,7 +542,7 @@
       "dem_candidate": "Michael Bennet",
       "rep_candidate": "Joe O'Dea",
       "margin": 3081,
-      "margin_pct": 59.03429775819122,
+      "margin_pct": 57.07669507224898,
       "winner": "REP",
       "color": "#67000d"
     },
@@ -555,9 +555,9 @@
       "dem_candidate": "Michael Bennet",
       "rep_candidate": "Joe O'Dea",
       "margin": 1888,
-      "margin_pct": 15.691489361702127,
+      "margin_pct": 15.093132944280118,
       "winner": "REP",
-      "color": "#ef3b2c"
+      "color": "#e93a2d"
     },
     {
       "county": "Montrose",
@@ -568,7 +568,7 @@
       "dem_candidate": "Michael Bennet",
       "rep_candidate": "Joe O'Dea",
       "margin": 5639,
-      "margin_pct": 27.98650057074793,
+      "margin_pct": 27.068932411674346,
       "winner": "REP",
       "color": "#cb181d"
     },
@@ -581,7 +581,7 @@
       "dem_candidate": "Michael Bennet",
       "rep_candidate": "Joe O'Dea",
       "margin": 4214,
-      "margin_pct": 43.06151645207439,
+      "margin_pct": 41.43966958402989,
       "winner": "REP",
       "color": "#67000d"
     },
@@ -594,9 +594,9 @@
       "dem_candidate": "Michael Bennet",
       "rep_candidate": "Joe O'Dea",
       "margin": 906,
-      "margin_pct": 12.924393723252498,
+      "margin_pct": 12.52072968490879,
       "winner": "REP",
-      "color": "#ef3b2c"
+      "color": "#e93a2d"
     },
     {
       "county": "Ouray",
@@ -607,9 +607,9 @@
       "dem_candidate": "Michael Bennet",
       "rep_candidate": "Joe O'Dea",
       "margin": -833,
-      "margin_pct": -23.888729566963004,
+      "margin_pct": -23.359506449803703,
       "winner": "DEM",
-      "color": "#3182bd"
+      "color": "#2876b5"
     },
     {
       "county": "Park",
@@ -620,9 +620,9 @@
       "dem_candidate": "Michael Bennet",
       "rep_candidate": "Joe O'Dea",
       "margin": 1156,
-      "margin_pct": 12.011637572734829,
+      "margin_pct": 11.508213041314086,
       "winner": "REP",
-      "color": "#ef3b2c"
+      "color": "#e93a2d"
     },
     {
       "county": "Phillips",
@@ -633,7 +633,7 @@
       "dem_candidate": "Michael Bennet",
       "rep_candidate": "Joe O'Dea",
       "margin": 1103,
-      "margin_pct": 57.961114030478186,
+      "margin_pct": 55.67895002523978,
       "winner": "REP",
       "color": "#67000d"
     },
@@ -646,7 +646,7 @@
       "dem_candidate": "Michael Bennet",
       "rep_candidate": "Joe O'Dea",
       "margin": -4876,
-      "margin_pct": -51.663488027124394,
+      "margin_pct": -50.89239119089866,
       "winner": "DEM",
       "color": "#08306b"
     },
@@ -659,7 +659,7 @@
       "dem_candidate": "Michael Bennet",
       "rep_candidate": "Joe O'Dea",
       "margin": 1784,
-      "margin_pct": 43.21705426356589,
+      "margin_pct": 41.71148000935235,
       "winner": "REP",
       "color": "#67000d"
     },
@@ -672,9 +672,9 @@
       "dem_candidate": "Michael Bennet",
       "rep_candidate": "Joe O'Dea",
       "margin": -6088,
-      "margin_pct": -9.355502965854258,
+      "margin_pct": -9.039078275329612,
       "winner": "DEM",
-      "color": "#9ecae1"
+      "color": "#5b9fd0"
     },
     {
       "county": "Rio Blanco",
@@ -685,7 +685,7 @@
       "dem_candidate": "Michael Bennet",
       "rep_candidate": "Joe O'Dea",
       "margin": 1866,
-      "margin_pct": 63.991769547325106,
+      "margin_pct": 61.767626613704074,
       "winner": "REP",
       "color": "#67000d"
     },
@@ -698,9 +698,9 @@
       "dem_candidate": "Michael Bennet",
       "rep_candidate": "Joe O'Dea",
       "margin": 489,
-      "margin_pct": 10.27095148078135,
+      "margin_pct": 9.890776699029127,
       "winner": "REP",
-      "color": "#ef3b2c"
+      "color": "#f7634b"
     },
     {
       "county": "Routt",
@@ -711,9 +711,9 @@
       "dem_candidate": "Michael Bennet",
       "rep_candidate": "Joe O'Dea",
       "margin": -3901,
-      "margin_pct": -28.740882634642308,
+      "margin_pct": -28.131535299632223,
       "winner": "DEM",
-      "color": "#3182bd"
+      "color": "#2876b5"
     },
     {
       "county": "Saguache",
@@ -724,9 +724,9 @@
       "dem_candidate": "Michael Bennet",
       "rep_candidate": "Joe O'Dea",
       "margin": -507,
-      "margin_pct": -19.15375897242161,
+      "margin_pct": -18.29664381089859,
       "winner": "DEM",
-      "color": "#6baed6"
+      "color": "#3f8fc9"
     },
     {
       "county": "San Juan",
@@ -737,7 +737,7 @@
       "dem_candidate": "Michael Bennet",
       "rep_candidate": "Joe O'Dea",
       "margin": -186,
-      "margin_pct": -36.18677042801556,
+      "margin_pct": -34.572490706319705,
       "winner": "DEM",
       "color": "#08519c"
     },
@@ -750,7 +750,7 @@
       "dem_candidate": "Michael Bennet",
       "rep_candidate": "Joe O'Dea",
       "margin": -2222,
-      "margin_pct": -55.577788894447224,
+      "margin_pct": -54.42076904237081,
       "winner": "DEM",
       "color": "#08306b"
     },
@@ -763,7 +763,7 @@
       "dem_candidate": "Michael Bennet",
       "rep_candidate": "Joe O'Dea",
       "margin": 499,
-      "margin_pct": 44.75336322869955,
+      "margin_pct": 42.943201376936315,
       "winner": "REP",
       "color": "#67000d"
     },
@@ -776,7 +776,7 @@
       "dem_candidate": "Michael Bennet",
       "rep_candidate": "Joe O'Dea",
       "margin": -5499,
-      "margin_pct": -39.50147259535953,
+      "margin_pct": -38.60572872788543,
       "winner": "DEM",
       "color": "#08519c"
     },
@@ -789,7 +789,7 @@
       "dem_candidate": "Michael Bennet",
       "rep_candidate": "Joe O'Dea",
       "margin": 4087,
-      "margin_pct": 31.158039185789434,
+      "margin_pct": 30.1467876373829,
       "winner": "REP",
       "color": "#a50f15"
     },
@@ -802,7 +802,7 @@
       "dem_candidate": "Michael Bennet",
       "rep_candidate": "Joe O'Dea",
       "margin": 1617,
-      "margin_pct": 69.96971008221549,
+      "margin_pct": 67.31890091590341,
       "winner": "REP",
       "color": "#67000d"
     },
@@ -815,9 +815,9 @@
       "dem_candidate": "Michael Bennet",
       "rep_candidate": "Joe O'Dea",
       "margin": 23914,
-      "margin_pct": 19.258770093096672,
+      "margin_pct": 18.597091531223267,
       "winner": "REP",
-      "color": "#ef3b2c"
+      "color": "#e93a2d"
     },
     {
       "county": "Yuma",
@@ -828,7 +828,7 @@
       "dem_candidate": "Michael Bennet",
       "rep_candidate": "Joe O'Dea",
       "margin": 2346,
-      "margin_pct": 61.317302665969684,
+      "margin_pct": 59.137887572472906,
       "winner": "REP",
       "color": "#67000d"
     }

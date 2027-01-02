@@ -28,7 +28,12 @@
         "other_candidate": "Tom Tancredo",
         "other_candidate_party": "ACN",
         "other_candidate_votes": 39905,
-        "other_candidate_party_label": "American Constitution"
+        "other_candidate_party_label": "American Constitution",
+        "winner_margin_votes": 103625,
+        "winner_margin_pct": 53.46676160402865,
+        "winner_candidate": "John Hickenlooper",
+        "winner_votes": 143530,
+        "winner_party": "DEM"
       },
       "2": {
         "dem_votes": 163183,
@@ -40,11 +45,16 @@
         "margin": -141756,
         "margin_pct": -54.627852667113686,
         "winner": "DEM",
-        "color": "#08306b",
+        "color": "#08519c",
         "other_candidate": "Tom Tancredo",
         "other_candidate_party": "ACN",
         "other_candidate_votes": 71517,
-        "other_candidate_party_label": "American Constitution"
+        "other_candidate_party_label": "American Constitution",
+        "winner_margin_votes": 91666,
+        "winner_margin_pct": 35.324901539149266,
+        "winner_candidate": "John Hickenlooper",
+        "winner_votes": 163183,
+        "winner_party": "DEM"
       },
       "3": {
         "dem_votes": 120866,
@@ -56,11 +66,16 @@
         "margin": -71453,
         "margin_pct": -28.01935587597495,
         "winner": "DEM",
-        "color": "#3182bd",
+        "color": "#3f8fc9",
         "other_candidate": "Tom Tancredo",
         "other_candidate_party": "ACN",
         "other_candidate_votes": 79320,
-        "other_candidate_party_label": "American Constitution"
+        "other_candidate_party_label": "American Constitution",
+        "winner_margin_votes": 41546,
+        "winner_margin_pct": 16.291718461411772,
+        "winner_candidate": "John Hickenlooper",
+        "winner_votes": 120866,
+        "winner_party": "DEM"
       },
       "4": {
         "dem_votes": 106861,
@@ -116,11 +131,16 @@
         "margin": -163782,
         "margin_pct": -44.57744753817261,
         "winner": "DEM",
-        "color": "#08306b",
+        "color": "#3f8fc9",
         "other_candidate": "Tom Tancredo",
         "other_candidate_party": "ACN",
         "other_candidate_votes": 147074,
-        "other_candidate_party_label": "American Constitution"
+        "other_candidate_party_label": "American Constitution",
+        "winner_margin_votes": 42860,
+        "winner_margin_pct": 11.66544187692224,
+        "winner_candidate": "John Hickenlooper",
+        "winner_votes": 189934,
+        "winner_party": "DEM"
       },
       "7": {
         "dem_votes": 52745,
@@ -132,11 +152,16 @@
         "margin": -39495,
         "margin_pct": -34.8612435123398,
         "winner": "DEM",
-        "color": "#08519c",
+        "color": "#5b9fd0",
         "other_candidate": "Tom Tancredo",
         "other_candidate_party": "ACN",
         "other_candidate_votes": 45676,
-        "other_candidate_party_label": "American Constitution"
+        "other_candidate_party_label": "American Constitution",
+        "winner_margin_votes": 7069,
+        "winner_margin_pct": 6.2396285704198,
+        "winner_candidate": "John Hickenlooper",
+        "winner_votes": 52745,
+        "winner_party": "DEM"
       },
       "8": {
         "dem_votes": 80005,
@@ -148,11 +173,16 @@
         "margin": -63551,
         "margin_pct": -37.460727274870756,
         "winner": "DEM",
-        "color": "#08519c",
+        "color": "#9ecae1",
         "other_candidate": "Tom Tancredo",
         "other_candidate_party": "ACN",
         "other_candidate_votes": 70750,
-        "other_candidate_party_label": "American Constitution"
+        "other_candidate_party_label": "American Constitution",
+        "winner_margin_votes": 9255,
+        "winner_margin_pct": 5.455445719641373,
+        "winner_candidate": "John Hickenlooper",
+        "winner_votes": 80005,
+        "winner_party": "DEM"
       }
     }
   }

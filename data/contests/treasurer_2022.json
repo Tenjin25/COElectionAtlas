@@ -9,9 +9,9 @@
       "dem_candidate": "Dave Young",
       "rep_candidate": "Lang Sias",
       "margin": -24742,
-      "margin_pct": -15.678943499531064,
+      "margin_pct": -15.022009046477033,
       "winner": "DEM",
-      "color": "#6baed6"
+      "color": "#3f8fc9"
     },
     {
       "county": "Alamosa",
@@ -22,7 +22,7 @@
       "dem_candidate": "Dave Young",
       "rep_candidate": "Lang Sias",
       "margin": -16,
-      "margin_pct": -0.2909090909090909,
+      "margin_pct": -0.2782608695652174,
       "winner": "DEM",
       "color": "#f7f7f7"
     },
@@ -35,9 +35,9 @@
       "dem_candidate": "Dave Young",
       "rep_candidate": "Lang Sias",
       "margin": -48171,
-      "margin_pct": -19.708047115042366,
+      "margin_pct": -19.119952687335527,
       "winner": "DEM",
-      "color": "#6baed6"
+      "color": "#3f8fc9"
     },
     {
       "county": "Archuleta",
@@ -48,9 +48,9 @@
       "dem_candidate": "Dave Young",
       "rep_candidate": "Lang Sias",
       "margin": 958,
-      "margin_pct": 13.254012174875484,
+      "margin_pct": 12.751231199254626,
       "winner": "REP",
-      "color": "#ef3b2c"
+      "color": "#e93a2d"
     },
     {
       "county": "Baca",
@@ -61,7 +61,7 @@
       "dem_candidate": "Dave Young",
       "rep_candidate": "Lang Sias",
       "margin": 982,
-      "margin_pct": 60.993788819875775,
+      "margin_pct": 58.48719475878499,
       "winner": "REP",
       "color": "#67000d"
     },
@@ -74,7 +74,7 @@
       "dem_candidate": "Dave Young",
       "rep_candidate": "Lang Sias",
       "margin": 557,
-      "margin_pct": 32.978093546477204,
+      "margin_pct": 31.4334085778781,
       "winner": "REP",
       "color": "#a50f15"
     },
@@ -87,7 +87,7 @@
       "dem_candidate": "Dave Young",
       "rep_candidate": "Lang Sias",
       "margin": -86783,
-      "margin_pct": -55.14688594177941,
+      "margin_pct": -53.752911154055795,
       "winner": "DEM",
       "color": "#08306b"
     },
@@ -100,9 +100,9 @@
       "dem_candidate": "Dave Young",
       "rep_candidate": "Lang Sias",
       "margin": -9183,
-      "margin_pct": -25.645823442343673,
+      "margin_pct": -24.963301255912576,
       "winner": "DEM",
-      "color": "#3182bd"
+      "color": "#2876b5"
     },
     {
       "county": "Chaffee",
@@ -113,9 +113,9 @@
       "dem_candidate": "Dave Young",
       "rep_candidate": "Lang Sias",
       "margin": -1351,
-      "margin_pct": -12.34579183039386,
+      "margin_pct": -11.927253465171713,
       "winner": "DEM",
-      "color": "#6baed6"
+      "color": "#3f8fc9"
     },
     {
       "county": "Cheyenne",
@@ -126,7 +126,7 @@
       "dem_candidate": "Dave Young",
       "rep_candidate": "Lang Sias",
       "margin": 650,
-      "margin_pct": 75.23148148148148,
+      "margin_pct": 73.44632768361582,
       "winner": "REP",
       "color": "#67000d"
     },
@@ -139,9 +139,9 @@
       "dem_candidate": "Dave Young",
       "rep_candidate": "Lang Sias",
       "margin": -744,
-      "margin_pct": -15.333882934872218,
+      "margin_pct": -14.671662394005129,
       "winner": "DEM",
-      "color": "#6baed6"
+      "color": "#3f8fc9"
     },
     {
       "county": "Conejos",
@@ -152,9 +152,9 @@
       "dem_candidate": "Dave Young",
       "rep_candidate": "Lang Sias",
       "margin": 220,
-      "margin_pct": 6.802721088435375,
+      "margin_pct": 6.508875739644971,
       "winner": "REP",
-      "color": "#fb6a4a"
+      "color": "#f7634b"
     },
     {
       "county": "Costilla",
@@ -165,7 +165,7 @@
       "dem_candidate": "Dave Young",
       "rep_candidate": "Lang Sias",
       "margin": -513,
-      "margin_pct": -34.2228152101401,
+      "margin_pct": -31.745049504950494,
       "winner": "DEM",
       "color": "#08519c"
     },
@@ -178,7 +178,7 @@
       "dem_candidate": "Dave Young",
       "rep_candidate": "Lang Sias",
       "margin": 531,
-      "margin_pct": 42.37829209896249,
+      "margin_pct": 40.196820590461776,
       "winner": "REP",
       "color": "#67000d"
     },
@@ -191,7 +191,7 @@
       "dem_candidate": "Dave Young",
       "rep_candidate": "Lang Sias",
       "margin": 1158,
-      "margin_pct": 36.52996845425868,
+      "margin_pct": 35.30487804878049,
       "winner": "REP",
       "color": "#a50f15"
     },
@@ -204,7 +204,7 @@
       "dem_candidate": "Dave Young",
       "rep_candidate": "Lang Sias",
       "margin": 5257,
-      "margin_pct": 35.025651275901126,
+      "margin_pct": 33.79403445615839,
       "winner": "REP",
       "color": "#a50f15"
     },
@@ -217,7 +217,7 @@
       "dem_candidate": "Dave Young",
       "rep_candidate": "Lang Sias",
       "margin": -158346,
-      "margin_pct": -59.37900776240297,
+      "margin_pct": -57.740778016015405,
       "winner": "DEM",
       "color": "#08306b"
     },
@@ -230,7 +230,7 @@
       "dem_candidate": "Dave Young",
       "rep_candidate": "Lang Sias",
       "margin": 581,
-      "margin_pct": 48.37635303913406,
+      "margin_pct": 46.14773629864972,
       "winner": "REP",
       "color": "#67000d"
     },
@@ -243,9 +243,9 @@
       "dem_candidate": "Dave Young",
       "rep_candidate": "Lang Sias",
       "margin": 22932,
-      "margin_pct": 12.691911756566787,
+      "margin_pct": 12.355204034352338,
       "winner": "REP",
-      "color": "#ef3b2c"
+      "color": "#e93a2d"
     },
     {
       "county": "Eagle",
@@ -256,9 +256,9 @@
       "dem_candidate": "Dave Young",
       "rep_candidate": "Lang Sias",
       "margin": -4692,
-      "margin_pct": -22.736964528009302,
+      "margin_pct": -21.94677019505122,
       "winner": "DEM",
-      "color": "#3182bd"
+      "color": "#2876b5"
     },
     {
       "county": "El Paso",
@@ -269,9 +269,9 @@
       "dem_candidate": "Dave Young",
       "rep_candidate": "Lang Sias",
       "margin": 39860,
-      "margin_pct": 14.937566518265353,
+      "margin_pct": 14.409346916052721,
       "winner": "REP",
-      "color": "#ef3b2c"
+      "color": "#e93a2d"
     },
     {
       "county": "Elbert",
@@ -282,7 +282,7 @@
       "dem_candidate": "Dave Young",
       "rep_candidate": "Lang Sias",
       "margin": 8262,
-      "margin_pct": 54.07068062827225,
+      "margin_pct": 52.44049508092669,
       "winner": "REP",
       "color": "#67000d"
     },
@@ -295,7 +295,7 @@
       "dem_candidate": "Dave Young",
       "rep_candidate": "Lang Sias",
       "margin": 6476,
-      "margin_pct": 34.47247950601512,
+      "margin_pct": 33.23070607553366,
       "winner": "REP",
       "color": "#a50f15"
     },
@@ -308,9 +308,9 @@
       "dem_candidate": "Dave Young",
       "rep_candidate": "Lang Sias",
       "margin": -837,
-      "margin_pct": -3.6558200480454244,
+      "margin_pct": -3.5010666332036644,
       "winner": "DEM",
-      "color": "#c6dbef"
+      "color": "#9ecae1"
     },
     {
       "county": "Gilpin",
@@ -321,9 +321,9 @@
       "dem_candidate": "Dave Young",
       "rep_candidate": "Lang Sias",
       "margin": -429,
-      "margin_pct": -13.376987839101965,
+      "margin_pct": -12.802148612354522,
       "winner": "DEM",
-      "color": "#6baed6"
+      "color": "#3f8fc9"
     },
     {
       "county": "Grand",
@@ -334,7 +334,7 @@
       "dem_candidate": "Dave Young",
       "rep_candidate": "Lang Sias",
       "margin": 199,
-      "margin_pct": 2.6873733963538147,
+      "margin_pct": 2.561791967044284,
       "winner": "REP",
       "color": "#fcae91"
     },
@@ -347,9 +347,9 @@
       "dem_candidate": "Dave Young",
       "rep_candidate": "Lang Sias",
       "margin": -2392,
-      "margin_pct": -28.17432273262662,
+      "margin_pct": -27.110959990932788,
       "winner": "DEM",
-      "color": "#3182bd"
+      "color": "#2876b5"
     },
     {
       "county": "Hinsdale",
@@ -360,9 +360,9 @@
       "dem_candidate": "Dave Young",
       "rep_candidate": "Lang Sias",
       "margin": 88,
-      "margin_pct": 19.213973799126638,
+      "margin_pct": 18.333333333333332,
       "winner": "REP",
-      "color": "#ef3b2c"
+      "color": "#e93a2d"
     },
     {
       "county": "Huerfano",
@@ -373,9 +373,9 @@
       "dem_candidate": "Dave Young",
       "rep_candidate": "Lang Sias",
       "margin": -149,
-      "margin_pct": -4.146952407458948,
+      "margin_pct": -3.942842021698862,
       "winner": "DEM",
-      "color": "#c6dbef"
+      "color": "#9ecae1"
     },
     {
       "county": "Jackson",
@@ -386,7 +386,7 @@
       "dem_candidate": "Dave Young",
       "rep_candidate": "Lang Sias",
       "margin": 362,
-      "margin_pct": 57.82747603833865,
+      "margin_pct": 55.267175572519086,
       "winner": "REP",
       "color": "#67000d"
     },
@@ -399,9 +399,9 @@
       "dem_candidate": "Dave Young",
       "rep_candidate": "Lang Sias",
       "margin": -46531,
-      "margin_pct": -16.41994346833415,
+      "margin_pct": -15.889021683455695,
       "winner": "DEM",
-      "color": "#6baed6"
+      "color": "#3f8fc9"
     },
     {
       "county": "Kiowa",
@@ -412,7 +412,7 @@
       "dem_candidate": "Dave Young",
       "rep_candidate": "Lang Sias",
       "margin": 500,
-      "margin_pct": 71.22507122507122,
+      "margin_pct": 69.34812760055479,
       "winner": "REP",
       "color": "#67000d"
     },
@@ -425,7 +425,7 @@
       "dem_candidate": "Dave Young",
       "rep_candidate": "Lang Sias",
       "margin": 1824,
-      "margin_pct": 65.14285714285715,
+      "margin_pct": 63.136033229491176,
       "winner": "REP",
       "color": "#67000d"
     },
@@ -438,9 +438,9 @@
       "dem_candidate": "Dave Young",
       "rep_candidate": "Lang Sias",
       "margin": -5048,
-      "margin_pct": -18.213306393418964,
+      "margin_pct": -17.502253657860063,
       "winner": "DEM",
-      "color": "#6baed6"
+      "color": "#3f8fc9"
     },
     {
       "county": "Lake",
@@ -451,9 +451,9 @@
       "dem_candidate": "Dave Young",
       "rep_candidate": "Lang Sias",
       "margin": -677,
-      "margin_pct": -24.753199268738573,
+      "margin_pct": -23.32070272132277,
       "winner": "DEM",
-      "color": "#3182bd"
+      "color": "#2876b5"
     },
     {
       "county": "Larimer",
@@ -464,9 +464,9 @@
       "dem_candidate": "Dave Young",
       "rep_candidate": "Lang Sias",
       "margin": -24775,
-      "margin_pct": -14.665924737611661,
+      "margin_pct": -14.209678066910234,
       "winner": "DEM",
-      "color": "#6baed6"
+      "color": "#3f8fc9"
     },
     {
       "county": "Las Animas",
@@ -477,7 +477,7 @@
       "dem_candidate": "Dave Young",
       "rep_candidate": "Lang Sias",
       "margin": 157,
-      "margin_pct": 2.5164289148902066,
+      "margin_pct": 2.412786230213616,
       "winner": "REP",
       "color": "#fcae91"
     },
@@ -490,7 +490,7 @@
       "dem_candidate": "Dave Young",
       "rep_candidate": "Lang Sias",
       "margin": 1261,
-      "margin_pct": 63.462506290890786,
+      "margin_pct": 60.859073359073356,
       "winner": "REP",
       "color": "#67000d"
     },
@@ -503,7 +503,7 @@
       "dem_candidate": "Dave Young",
       "rep_candidate": "Lang Sias",
       "margin": 4092,
-      "margin_pct": 53.10147936672722,
+      "margin_pct": 51.07976532268131,
       "winner": "REP",
       "color": "#67000d"
     },
@@ -516,7 +516,7 @@
       "dem_candidate": "Dave Young",
       "rep_candidate": "Lang Sias",
       "margin": 17324,
-      "margin_pct": 25.35268980858163,
+      "margin_pct": 24.26466468709732,
       "winner": "REP",
       "color": "#cb181d"
     },
@@ -529,9 +529,9 @@
       "dem_candidate": "Dave Young",
       "rep_candidate": "Lang Sias",
       "margin": 81,
-      "margin_pct": 12.71585557299843,
+      "margin_pct": 12.272727272727273,
       "winner": "REP",
-      "color": "#ef3b2c"
+      "color": "#e93a2d"
     },
     {
       "county": "Moffat",
@@ -542,7 +542,7 @@
       "dem_candidate": "Dave Young",
       "rep_candidate": "Lang Sias",
       "margin": 3094,
-      "margin_pct": 61.364537881792934,
+      "margin_pct": 58.955792682926834,
       "winner": "REP",
       "color": "#67000d"
     },
@@ -555,9 +555,9 @@
       "dem_candidate": "Dave Young",
       "rep_candidate": "Lang Sias",
       "margin": 2426,
-      "margin_pct": 20.46221322537112,
+      "margin_pct": 19.733203188547257,
       "winner": "REP",
-      "color": "#cb181d"
+      "color": "#e93a2d"
     },
     {
       "county": "Montrose",
@@ -568,7 +568,7 @@
       "dem_candidate": "Dave Young",
       "rep_candidate": "Lang Sias",
       "margin": 6807,
-      "margin_pct": 34.43618151464562,
+      "margin_pct": 33.31375715753928,
       "winner": "REP",
       "color": "#a50f15"
     },
@@ -581,7 +581,7 @@
       "dem_candidate": "Dave Young",
       "rep_candidate": "Lang Sias",
       "margin": 4427,
-      "margin_pct": 46.36087548434391,
+      "margin_pct": 44.75786068142756,
       "winner": "REP",
       "color": "#67000d"
     },
@@ -594,9 +594,9 @@
       "dem_candidate": "Dave Young",
       "rep_candidate": "Lang Sias",
       "margin": 1322,
-      "margin_pct": 19.3841642228739,
+      "margin_pct": 18.49986006157291,
       "winner": "REP",
-      "color": "#ef3b2c"
+      "color": "#e93a2d"
     },
     {
       "county": "Ouray",
@@ -607,9 +607,9 @@
       "dem_candidate": "Dave Young",
       "rep_candidate": "Lang Sias",
       "margin": -716,
-      "margin_pct": -21.12094395280236,
+      "margin_pct": -20.55699109962676,
       "winner": "DEM",
-      "color": "#3182bd"
+      "color": "#2876b5"
     },
     {
       "county": "Park",
@@ -620,9 +620,9 @@
       "dem_candidate": "Dave Young",
       "rep_candidate": "Lang Sias",
       "margin": 1403,
-      "margin_pct": 14.826165063933214,
+      "margin_pct": 14.173148802909385,
       "winner": "REP",
-      "color": "#ef3b2c"
+      "color": "#e93a2d"
     },
     {
       "county": "Phillips",
@@ -633,7 +633,7 @@
       "dem_candidate": "Dave Young",
       "rep_candidate": "Lang Sias",
       "margin": 1099,
-      "margin_pct": 60.35145524437122,
+      "margin_pct": 58.20974576271186,
       "winner": "REP",
       "color": "#67000d"
     },
@@ -646,7 +646,7 @@
       "dem_candidate": "Dave Young",
       "rep_candidate": "Lang Sias",
       "margin": -4175,
-      "margin_pct": -46.99988742541934,
+      "margin_pct": -45.45949477351917,
       "winner": "DEM",
       "color": "#08306b"
     },
@@ -659,7 +659,7 @@
       "dem_candidate": "Dave Young",
       "rep_candidate": "Lang Sias",
       "margin": 1796,
-      "margin_pct": 44.78802992518703,
+      "margin_pct": 43.204233822468126,
       "winner": "REP",
       "color": "#67000d"
     },
@@ -672,9 +672,9 @@
       "dem_candidate": "Dave Young",
       "rep_candidate": "Lang Sias",
       "margin": -2437,
-      "margin_pct": -3.8739726898437374,
+      "margin_pct": -3.700947636982141,
       "winner": "DEM",
-      "color": "#c6dbef"
+      "color": "#9ecae1"
     },
     {
       "county": "Rio Blanco",
@@ -685,7 +685,7 @@
       "dem_candidate": "Dave Young",
       "rep_candidate": "Lang Sias",
       "margin": 1896,
-      "margin_pct": 66.90190543401553,
+      "margin_pct": 64.62167689161554,
       "winner": "REP",
       "color": "#67000d"
     },
@@ -698,9 +698,9 @@
       "dem_candidate": "Dave Young",
       "rep_candidate": "Lang Sias",
       "margin": 745,
-      "margin_pct": 16.24863685932388,
+      "margin_pct": 15.398925175692435,
       "winner": "REP",
-      "color": "#ef3b2c"
+      "color": "#e93a2d"
     },
     {
       "county": "Routt",
@@ -711,9 +711,9 @@
       "dem_candidate": "Dave Young",
       "rep_candidate": "Lang Sias",
       "margin": -3095,
-      "margin_pct": -24.287844306678178,
+      "margin_pct": -23.439866707058467,
       "winner": "DEM",
-      "color": "#3182bd"
+      "color": "#2876b5"
     },
     {
       "county": "Saguache",
@@ -724,9 +724,9 @@
       "dem_candidate": "Dave Young",
       "rep_candidate": "Lang Sias",
       "margin": -381,
-      "margin_pct": -15.053338601343341,
+      "margin_pct": -14.350282485875706,
       "winner": "DEM",
-      "color": "#6baed6"
+      "color": "#3f8fc9"
     },
     {
       "county": "San Juan",
@@ -737,7 +737,7 @@
       "dem_candidate": "Dave Young",
       "rep_candidate": "Lang Sias",
       "margin": -170,
-      "margin_pct": -34.13654618473896,
+      "margin_pct": -32.88201160541586,
       "winner": "DEM",
       "color": "#08519c"
     },
@@ -750,7 +750,7 @@
       "dem_candidate": "Dave Young",
       "rep_candidate": "Lang Sias",
       "margin": -1953,
-      "margin_pct": -51.08553492021972,
+      "margin_pct": -49.25598991172762,
       "winner": "DEM",
       "color": "#08306b"
     },
@@ -763,7 +763,7 @@
       "dem_candidate": "Dave Young",
       "rep_candidate": "Lang Sias",
       "margin": 539,
-      "margin_pct": 51.382268827454716,
+      "margin_pct": 49.26873857404022,
       "winner": "REP",
       "color": "#67000d"
     },
@@ -776,7 +776,7 @@
       "dem_candidate": "Dave Young",
       "rep_candidate": "Lang Sias",
       "margin": -4555,
-      "margin_pct": -35.801304723728684,
+      "margin_pct": -34.31778799065773,
       "winner": "DEM",
       "color": "#08519c"
     },
@@ -789,7 +789,7 @@
       "dem_candidate": "Dave Young",
       "rep_candidate": "Lang Sias",
       "margin": 4661,
-      "margin_pct": 35.96728142603596,
+      "margin_pct": 34.91647314405573,
       "winner": "REP",
       "color": "#a50f15"
     },
@@ -802,7 +802,7 @@
       "dem_candidate": "Dave Young",
       "rep_candidate": "Lang Sias",
       "margin": 1597,
-      "margin_pct": 71.64647824136384,
+      "margin_pct": 68.8955996548749,
       "winner": "REP",
       "color": "#67000d"
     },
@@ -815,9 +815,9 @@
       "dem_candidate": "Dave Young",
       "rep_candidate": "Lang Sias",
       "margin": 24041,
-      "margin_pct": 19.76779562067803,
+      "margin_pct": 19.08379373848987,
       "winner": "REP",
-      "color": "#ef3b2c"
+      "color": "#e93a2d"
     },
     {
       "county": "Yuma",
@@ -828,7 +828,7 @@
       "dem_candidate": "Dave Young",
       "rep_candidate": "Lang Sias",
       "margin": 2328,
-      "margin_pct": 62.01385189131593,
+      "margin_pct": 60.12396694214877,
       "winner": "REP",
       "color": "#67000d"
     }

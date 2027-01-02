@@ -59,7 +59,7 @@ def main():
                 "dem_candidate": dem_name,
                 "rep_candidate": rep_name,
                 "margin": margin,
-                "margin_pct": margin / (dem + rep) * 100 if dem + rep else 0,
+                "margin_pct": margin / total * 100 if total else 0.0,
                 "winner": "REP" if margin > 0 else "DEM" if margin < 0 else "TIE",
             }
             row["color"] = color_for_row(row)

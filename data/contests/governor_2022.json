@@ -9,9 +9,9 @@
       "dem_candidate": "Jared Polis / Dianne Primavera",
       "rep_candidate": "Heidi Ganahl / Danny Moore",
       "margin": -35665,
-      "margin_pct": -21.802121221383377,
+      "margin_pct": -21.276786140409488,
       "winner": "DEM",
-      "color": "#3182bd"
+      "color": "#2876b5"
     },
     {
       "county": "Alamosa",
@@ -22,9 +22,9 @@
       "dem_candidate": "Jared Polis / Dianne Primavera",
       "rep_candidate": "Heidi Ganahl / Danny Moore",
       "margin": -348,
-      "margin_pct": -6.109550561797753,
+      "margin_pct": -5.877385576760682,
       "winner": "DEM",
-      "color": "#9ecae1"
+      "color": "#5b9fd0"
     },
     {
       "county": "Arapahoe",
@@ -35,9 +35,9 @@
       "dem_candidate": "Jared Polis / Dianne Primavera",
       "rep_candidate": "Heidi Ganahl / Danny Moore",
       "margin": -72648,
-      "margin_pct": -28.83314811874901,
+      "margin_pct": -28.25385219697736,
       "winner": "DEM",
-      "color": "#3182bd"
+      "color": "#2876b5"
     },
     {
       "county": "Archuleta",
@@ -48,7 +48,7 @@
       "dem_candidate": "Jared Polis / Dianne Primavera",
       "rep_candidate": "Heidi Ganahl / Danny Moore",
       "margin": 320,
-      "margin_pct": 4.209418574059458,
+      "margin_pct": 4.097311139564661,
       "winner": "REP",
       "color": "#fcae91"
     },
@@ -61,7 +61,7 @@
       "dem_candidate": "Jared Polis / Dianne Primavera",
       "rep_candidate": "Heidi Ganahl / Danny Moore",
       "margin": 805,
-      "margin_pct": 57.45895788722342,
+      "margin_pct": 46.07899255867201,
       "winner": "REP",
       "color": "#67000d"
     },
@@ -74,7 +74,7 @@
       "dem_candidate": "Jared Polis / Dianne Primavera",
       "rep_candidate": "Heidi Ganahl / Danny Moore",
       "margin": 464,
-      "margin_pct": 27.0081490104773,
+      "margin_pct": 25.3551912568306,
       "winner": "REP",
       "color": "#cb181d"
     },
@@ -87,7 +87,7 @@
       "dem_candidate": "Jared Polis / Dianne Primavera",
       "rep_candidate": "Heidi Ganahl / Danny Moore",
       "margin": -101719,
-      "margin_pct": -62.547424474410775,
+      "margin_pct": -61.6191231970535,
       "winner": "DEM",
       "color": "#08306b"
     },
@@ -100,7 +100,7 @@
       "dem_candidate": "Jared Polis / Dianne Primavera",
       "rep_candidate": "Heidi Ganahl / Danny Moore",
       "margin": -13210,
-      "margin_pct": -35.89478832672137,
+      "margin_pct": -35.24546424759872,
       "winner": "DEM",
       "color": "#08519c"
     },
@@ -113,9 +113,9 @@
       "dem_candidate": "Jared Polis / Dianne Primavera",
       "rep_candidate": "Heidi Ganahl / Danny Moore",
       "margin": -2161,
-      "margin_pct": -18.868418754911374,
+      "margin_pct": -18.393054728061962,
       "winner": "DEM",
-      "color": "#6baed6"
+      "color": "#3f8fc9"
     },
     {
       "county": "Cheyenne",
@@ -126,7 +126,7 @@
       "dem_candidate": "Jared Polis / Dianne Primavera",
       "rep_candidate": "Heidi Ganahl / Danny Moore",
       "margin": 643,
-      "margin_pct": 73.6540664375716,
+      "margin_pct": 70.27322404371584,
       "winner": "REP",
       "color": "#67000d"
     },
@@ -139,9 +139,9 @@
       "dem_candidate": "Jared Polis / Dianne Primavera",
       "rep_candidate": "Heidi Ganahl / Danny Moore",
       "margin": -1199,
-      "margin_pct": -23.80385149890808,
+      "margin_pct": -23.146718146718147,
       "winner": "DEM",
-      "color": "#3182bd"
+      "color": "#2876b5"
     },
     {
       "county": "Conejos",
@@ -152,7 +152,7 @@
       "dem_candidate": "Jared Polis / Dianne Primavera",
       "rep_candidate": "Heidi Ganahl / Danny Moore",
       "margin": 43,
-      "margin_pct": 1.2793811365664982,
+      "margin_pct": 1.2463768115942029,
       "winner": "REP",
       "color": "#fcae91"
     },
@@ -165,7 +165,7 @@
       "dem_candidate": "Jared Polis / Dianne Primavera",
       "rep_candidate": "Heidi Ganahl / Danny Moore",
       "margin": -613,
-      "margin_pct": -37.67670559311617,
+      "margin_pct": -36.575178997613364,
       "winner": "DEM",
       "color": "#08519c"
     },
@@ -178,7 +178,7 @@
       "dem_candidate": "Jared Polis / Dianne Primavera",
       "rep_candidate": "Heidi Ganahl / Danny Moore",
       "margin": 456,
-      "margin_pct": 36.018957345971565,
+      "margin_pct": 33.09143686502177,
       "winner": "REP",
       "color": "#a50f15"
     },
@@ -191,7 +191,7 @@
       "dem_candidate": "Jared Polis / Dianne Primavera",
       "rep_candidate": "Heidi Ganahl / Danny Moore",
       "margin": 963,
-      "margin_pct": 29.69472710453284,
+      "margin_pct": 28.823705477401973,
       "winner": "REP",
       "color": "#cb181d"
     },
@@ -204,7 +204,7 @@
       "dem_candidate": "Jared Polis / Dianne Primavera",
       "rep_candidate": "Heidi Ganahl / Danny Moore",
       "margin": 4102,
-      "margin_pct": 26.62944689690989,
+      "margin_pct": 25.771188037946853,
       "winner": "REP",
       "color": "#cb181d"
     },
@@ -217,7 +217,7 @@
       "dem_candidate": "Jared Polis / Dianne Primavera",
       "rep_candidate": "Heidi Ganahl / Danny Moore",
       "margin": -188204,
-      "margin_pct": -67.14473271113394,
+      "margin_pct": -66.17022473490282,
       "winner": "DEM",
       "color": "#08306b"
     },
@@ -230,7 +230,7 @@
       "dem_candidate": "Jared Polis / Dianne Primavera",
       "rep_candidate": "Heidi Ganahl / Danny Moore",
       "margin": 458,
-      "margin_pct": 39.68804159445407,
+      "margin_pct": 35.25789068514242,
       "winner": "REP",
       "color": "#a50f15"
     },
@@ -243,9 +243,9 @@
       "dem_candidate": "Jared Polis / Dianne Primavera",
       "rep_candidate": "Heidi Ganahl / Danny Moore",
       "margin": 1290,
-      "margin_pct": 0.688609649075982,
+      "margin_pct": 0.6764906392574335,
       "winner": "REP",
-      "color": "#fee8c8"
+      "color": "#f4c9c5"
     },
     {
       "county": "Eagle",
@@ -256,7 +256,7 @@
       "dem_candidate": "Jared Polis / Dianne Primavera",
       "rep_candidate": "Heidi Ganahl / Danny Moore",
       "margin": -8569,
-      "margin_pct": -39.14394043214106,
+      "margin_pct": -38.56088560885609,
       "winner": "DEM",
       "color": "#08519c"
     },
@@ -269,7 +269,7 @@
       "dem_candidate": "Jared Polis / Dianne Primavera",
       "rep_candidate": "Heidi Ganahl / Danny Moore",
       "margin": 10937,
-      "margin_pct": 3.9365657540015335,
+      "margin_pct": 3.8371803373013784,
       "winner": "REP",
       "color": "#fcae91"
     },
@@ -282,7 +282,7 @@
       "dem_candidate": "Jared Polis / Dianne Primavera",
       "rep_candidate": "Heidi Ganahl / Danny Moore",
       "margin": 7500,
-      "margin_pct": 47.66141331977631,
+      "margin_pct": 46.07728696934325,
       "winner": "REP",
       "color": "#67000d"
     },
@@ -295,7 +295,7 @@
       "dem_candidate": "Jared Polis / Dianne Primavera",
       "rep_candidate": "Heidi Ganahl / Danny Moore",
       "margin": 4922,
-      "margin_pct": 25.56617494286308,
+      "margin_pct": 24.653143000250438,
       "winner": "REP",
       "color": "#cb181d"
     },
@@ -308,9 +308,9 @@
       "dem_candidate": "Jared Polis / Dianne Primavera",
       "rep_candidate": "Heidi Ganahl / Danny Moore",
       "margin": -2999,
-      "margin_pct": -12.554946205048772,
+      "margin_pct": -12.221859972287879,
       "winner": "DEM",
-      "color": "#6baed6"
+      "color": "#3f8fc9"
     },
     {
       "county": "Gilpin",
@@ -321,9 +321,9 @@
       "dem_candidate": "Jared Polis / Dianne Primavera",
       "rep_candidate": "Heidi Ganahl / Danny Moore",
       "margin": -721,
-      "margin_pct": -21.684210526315788,
+      "margin_pct": -21.100380450687737,
       "winner": "DEM",
-      "color": "#3182bd"
+      "color": "#2876b5"
     },
     {
       "county": "Grand",
@@ -334,9 +334,9 @@
       "dem_candidate": "Jared Polis / Dianne Primavera",
       "rep_candidate": "Heidi Ganahl / Danny Moore",
       "margin": -513,
-      "margin_pct": -6.567660990910255,
+      "margin_pct": -6.407694229328004,
       "winner": "DEM",
-      "color": "#9ecae1"
+      "color": "#5b9fd0"
     },
     {
       "county": "Gunnison",
@@ -347,7 +347,7 @@
       "dem_candidate": "Jared Polis / Dianne Primavera",
       "rep_candidate": "Heidi Ganahl / Danny Moore",
       "margin": -3451,
-      "margin_pct": -38.70135695861837,
+      "margin_pct": -37.77777777777778,
       "winner": "DEM",
       "color": "#08519c"
     },
@@ -360,9 +360,9 @@
       "dem_candidate": "Jared Polis / Dianne Primavera",
       "rep_candidate": "Heidi Ganahl / Danny Moore",
       "margin": 5,
-      "margin_pct": 1.0060362173038229,
+      "margin_pct": 0.9784735812133072,
       "winner": "REP",
-      "color": "#fcae91"
+      "color": "#f4c9c5"
     },
     {
       "county": "Huerfano",
@@ -373,9 +373,9 @@
       "dem_candidate": "Jared Polis / Dianne Primavera",
       "rep_candidate": "Heidi Ganahl / Danny Moore",
       "margin": -446,
-      "margin_pct": -11.868014901543374,
+      "margin_pct": -11.55739828971236,
       "winner": "DEM",
-      "color": "#6baed6"
+      "color": "#3f8fc9"
     },
     {
       "county": "Jackson",
@@ -386,7 +386,7 @@
       "dem_candidate": "Jared Polis / Dianne Primavera",
       "rep_candidate": "Heidi Ganahl / Danny Moore",
       "margin": 386,
-      "margin_pct": 57.95795795795796,
+      "margin_pct": 56.598240469208214,
       "winner": "REP",
       "color": "#67000d"
     },
@@ -399,9 +399,9 @@
       "dem_candidate": "Jared Polis / Dianne Primavera",
       "rep_candidate": "Heidi Ganahl / Danny Moore",
       "margin": -76760,
-      "margin_pct": -26.105646927587102,
+      "margin_pct": -25.572601735712023,
       "winner": "DEM",
-      "color": "#3182bd"
+      "color": "#2876b5"
     },
     {
       "county": "Kiowa",
@@ -412,7 +412,7 @@
       "dem_candidate": "Jared Polis / Dianne Primavera",
       "rep_candidate": "Heidi Ganahl / Danny Moore",
       "margin": 463,
-      "margin_pct": 70.04538577912254,
+      "margin_pct": 61.001317523056656,
       "winner": "REP",
       "color": "#67000d"
     },
@@ -425,7 +425,7 @@
       "dem_candidate": "Jared Polis / Dianne Primavera",
       "rep_candidate": "Heidi Ganahl / Danny Moore",
       "margin": 1990,
-      "margin_pct": 67.68707482993197,
+      "margin_pct": 65.7633840052875,
       "winner": "REP",
       "color": "#67000d"
     },
@@ -438,9 +438,9 @@
       "dem_candidate": "Jared Polis / Dianne Primavera",
       "rep_candidate": "Heidi Ganahl / Danny Moore",
       "margin": -7661,
-      "margin_pct": -26.381762457384895,
+      "margin_pct": -25.79113924050633,
       "winner": "DEM",
-      "color": "#3182bd"
+      "color": "#2876b5"
     },
     {
       "county": "Lake",
@@ -451,7 +451,7 @@
       "dem_candidate": "Jared Polis / Dianne Primavera",
       "rep_candidate": "Heidi Ganahl / Danny Moore",
       "margin": -908,
-      "margin_pct": -31.418685121107266,
+      "margin_pct": -30.521008403361343,
       "winner": "DEM",
       "color": "#08519c"
     },
@@ -464,9 +464,9 @@
       "dem_candidate": "Jared Polis / Dianne Primavera",
       "rep_candidate": "Heidi Ganahl / Danny Moore",
       "margin": -38839,
-      "margin_pct": -22.536657827396322,
+      "margin_pct": -22.026564130484097,
       "winner": "DEM",
-      "color": "#3182bd"
+      "color": "#2876b5"
     },
     {
       "county": "Las Animas",
@@ -477,9 +477,9 @@
       "dem_candidate": "Jared Polis / Dianne Primavera",
       "rep_candidate": "Heidi Ganahl / Danny Moore",
       "margin": -340,
-      "margin_pct": -5.245294662141315,
+      "margin_pct": -5.081452697653564,
       "winner": "DEM",
-      "color": "#c6dbef"
+      "color": "#9ecae1"
     },
     {
       "county": "Lincoln",
@@ -490,7 +490,7 @@
       "dem_candidate": "Jared Polis / Dianne Primavera",
       "rep_candidate": "Heidi Ganahl / Danny Moore",
       "margin": 1218,
-      "margin_pct": 60.96096096096096,
+      "margin_pct": 57.99999999999999,
       "winner": "REP",
       "color": "#67000d"
     },
@@ -503,7 +503,7 @@
       "dem_candidate": "Jared Polis / Dianne Primavera",
       "rep_candidate": "Heidi Ganahl / Danny Moore",
       "margin": 4065,
-      "margin_pct": 52.215799614643544,
+      "margin_pct": 49.236918604651166,
       "winner": "REP",
       "color": "#67000d"
     },
@@ -516,9 +516,9 @@
       "dem_candidate": "Jared Polis / Dianne Primavera",
       "rep_candidate": "Heidi Ganahl / Danny Moore",
       "margin": 9805,
-      "margin_pct": 13.820175624057395,
+      "margin_pct": 13.330886051855176,
       "winner": "REP",
-      "color": "#ef3b2c"
+      "color": "#e93a2d"
     },
     {
       "county": "Mineral",
@@ -529,9 +529,9 @@
       "dem_candidate": "Jared Polis / Dianne Primavera",
       "rep_candidate": "Heidi Ganahl / Danny Moore",
       "margin": 42,
-      "margin_pct": 6.158357771260997,
+      "margin_pct": 5.932203389830509,
       "winner": "REP",
-      "color": "#fb6a4a"
+      "color": "#f7634b"
     },
     {
       "county": "Moffat",
@@ -542,7 +542,7 @@
       "dem_candidate": "Jared Polis / Dianne Primavera",
       "rep_candidate": "Heidi Ganahl / Danny Moore",
       "margin": 3116,
-      "margin_pct": 59.5565749235474,
+      "margin_pct": 57.51199704688077,
       "winner": "REP",
       "color": "#67000d"
     },
@@ -555,9 +555,9 @@
       "dem_candidate": "Jared Polis / Dianne Primavera",
       "rep_candidate": "Heidi Ganahl / Danny Moore",
       "margin": 1585,
-      "margin_pct": 13.253616523120662,
+      "margin_pct": 12.659744408945686,
       "winner": "REP",
-      "color": "#ef3b2c"
+      "color": "#e93a2d"
     },
     {
       "county": "Montrose",
@@ -568,7 +568,7 @@
       "dem_candidate": "Jared Polis / Dianne Primavera",
       "rep_candidate": "Heidi Ganahl / Danny Moore",
       "margin": 5306,
-      "margin_pct": 26.05578471813003,
+      "margin_pct": 25.38755980861244,
       "winner": "REP",
       "color": "#cb181d"
     },
@@ -581,7 +581,7 @@
       "dem_candidate": "Jared Polis / Dianne Primavera",
       "rep_candidate": "Heidi Ganahl / Danny Moore",
       "margin": 4411,
-      "margin_pct": 45.15303511106561,
+      "margin_pct": 43.441008469568644,
       "winner": "REP",
       "color": "#67000d"
     },
@@ -594,9 +594,9 @@
       "dem_candidate": "Jared Polis / Dianne Primavera",
       "rep_candidate": "Heidi Ganahl / Danny Moore",
       "margin": 1102,
-      "margin_pct": 15.733866362078814,
+      "margin_pct": 15.208390836323488,
       "winner": "REP",
-      "color": "#ef3b2c"
+      "color": "#e93a2d"
     },
     {
       "county": "Ouray",
@@ -607,9 +607,9 @@
       "dem_candidate": "Jared Polis / Dianne Primavera",
       "rep_candidate": "Heidi Ganahl / Danny Moore",
       "margin": -987,
-      "margin_pct": -28.22419216471261,
+      "margin_pct": -27.678070667414474,
       "winner": "DEM",
-      "color": "#3182bd"
+      "color": "#2876b5"
     },
     {
       "county": "Park",
@@ -620,9 +620,9 @@
       "dem_candidate": "Jared Polis / Dianne Primavera",
       "rep_candidate": "Heidi Ganahl / Danny Moore",
       "margin": 808,
-      "margin_pct": 8.300801314978425,
+      "margin_pct": 8.039800995024876,
       "winner": "REP",
-      "color": "#fb6a4a"
+      "color": "#f7634b"
     },
     {
       "county": "Phillips",
@@ -633,7 +633,7 @@
       "dem_candidate": "Jared Polis / Dianne Primavera",
       "rep_candidate": "Heidi Ganahl / Danny Moore",
       "margin": 1135,
-      "margin_pct": 59.64266946925907,
+      "margin_pct": 57.64347384459116,
       "winner": "REP",
       "color": "#67000d"
     },
@@ -646,7 +646,7 @@
       "dem_candidate": "Jared Polis / Dianne Primavera",
       "rep_candidate": "Heidi Ganahl / Danny Moore",
       "margin": -5658,
-      "margin_pct": -59.733952702702695,
+      "margin_pct": -59.08521303258145,
       "winner": "DEM",
       "color": "#08306b"
     },
@@ -659,9 +659,9 @@
       "dem_candidate": "Jared Polis / Dianne Primavera",
       "rep_candidate": "Heidi Ganahl / Danny Moore",
       "margin": 1708,
-      "margin_pct": 42.84997491219267,
+      "margin_pct": 39.85067662155856,
       "winner": "REP",
-      "color": "#67000d"
+      "color": "#a50f15"
     },
     {
       "county": "Pueblo",
@@ -672,9 +672,9 @@
       "dem_candidate": "Jared Polis / Dianne Primavera",
       "rep_candidate": "Heidi Ganahl / Danny Moore",
       "margin": -7957,
-      "margin_pct": -12.195196714025167,
+      "margin_pct": -11.786052849863728,
       "winner": "DEM",
-      "color": "#6baed6"
+      "color": "#3f8fc9"
     },
     {
       "county": "Rio Blanco",
@@ -685,7 +685,7 @@
       "dem_candidate": "Jared Polis / Dianne Primavera",
       "rep_candidate": "Heidi Ganahl / Danny Moore",
       "margin": 1901,
-      "margin_pct": 65.21440823327616,
+      "margin_pct": 62.26662299377661,
       "winner": "REP",
       "color": "#67000d"
     },
@@ -698,9 +698,9 @@
       "dem_candidate": "Jared Polis / Dianne Primavera",
       "rep_candidate": "Heidi Ganahl / Danny Moore",
       "margin": 345,
-      "margin_pct": 7.45945945945946,
+      "margin_pct": 6.962663975782038,
       "winner": "REP",
-      "color": "#fb6a4a"
+      "color": "#f7634b"
     },
     {
       "county": "Routt",
@@ -711,7 +711,7 @@
       "dem_candidate": "Jared Polis / Dianne Primavera",
       "rep_candidate": "Heidi Ganahl / Danny Moore",
       "margin": -4823,
-      "margin_pct": -35.32556947191093,
+      "margin_pct": -34.76537158509335,
       "winner": "DEM",
       "color": "#08519c"
     },
@@ -724,9 +724,9 @@
       "dem_candidate": "Jared Polis / Dianne Primavera",
       "rep_candidate": "Heidi Ganahl / Danny Moore",
       "margin": -519,
-      "margin_pct": -19.651647103369935,
+      "margin_pct": -18.76355748373102,
       "winner": "DEM",
-      "color": "#6baed6"
+      "color": "#3f8fc9"
     },
     {
       "county": "San Juan",
@@ -737,7 +737,7 @@
       "dem_candidate": "Jared Polis / Dianne Primavera",
       "rep_candidate": "Heidi Ganahl / Danny Moore",
       "margin": -218,
-      "margin_pct": -41.44486692015209,
+      "margin_pct": -40.370370370370374,
       "winner": "DEM",
       "color": "#08306b"
     },
@@ -750,7 +750,7 @@
       "dem_candidate": "Jared Polis / Dianne Primavera",
       "rep_candidate": "Heidi Ganahl / Danny Moore",
       "margin": -2384,
-      "margin_pct": -59.39212755356253,
+      "margin_pct": -58.34557023984337,
       "winner": "DEM",
       "color": "#08306b"
     },
@@ -763,7 +763,7 @@
       "dem_candidate": "Jared Polis / Dianne Primavera",
       "rep_candidate": "Heidi Ganahl / Danny Moore",
       "margin": 495,
-      "margin_pct": 44.23592493297587,
+      "margin_pct": 42.59896729776248,
       "winner": "REP",
       "color": "#67000d"
     },
@@ -776,7 +776,7 @@
       "dem_candidate": "Jared Polis / Dianne Primavera",
       "rep_candidate": "Heidi Ganahl / Danny Moore",
       "margin": -6733,
-      "margin_pct": -47.97976198959596,
+      "margin_pct": -47.163070888203976,
       "winner": "DEM",
       "color": "#08306b"
     },
@@ -789,7 +789,7 @@
       "dem_candidate": "Jared Polis / Dianne Primavera",
       "rep_candidate": "Heidi Ganahl / Danny Moore",
       "margin": 3587,
-      "margin_pct": 27.024787161907632,
+      "margin_pct": 26.472324723247233,
       "winner": "REP",
       "color": "#cb181d"
     },
@@ -802,7 +802,7 @@
       "dem_candidate": "Jared Polis / Dianne Primavera",
       "rep_candidate": "Heidi Ganahl / Danny Moore",
       "margin": 1657,
-      "margin_pct": 72.5164113785558,
+      "margin_pct": 69.35956467141064,
       "winner": "REP",
       "color": "#67000d"
     },
@@ -815,9 +815,9 @@
       "dem_candidate": "Jared Polis / Dianne Primavera",
       "rep_candidate": "Heidi Ganahl / Danny Moore",
       "margin": 20356,
-      "margin_pct": 16.320313001090373,
+      "margin_pct": 15.843341142407946,
       "winner": "REP",
-      "color": "#ef3b2c"
+      "color": "#e93a2d"
     },
     {
       "county": "Yuma",
@@ -828,7 +828,7 @@
       "dem_candidate": "Jared Polis / Dianne Primavera",
       "rep_candidate": "Heidi Ganahl / Danny Moore",
       "margin": 2423,
-      "margin_pct": 64.87282463186078,
+      "margin_pct": 61.12512613521696,
       "winner": "REP",
       "color": "#67000d"
     }

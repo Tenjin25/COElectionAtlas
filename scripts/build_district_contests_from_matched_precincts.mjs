@@ -234,6 +234,16 @@ function existingPayloadSource(scope, contestType, year) {
   }
 }
 
+function atlasColor(winner, margin) {
+  if (winner === "OTHER") return "#7c3aed";
+  if (winner === "TIE") return "#f7f7f7";
+  const size = Math.round((Math.abs(margin)+Number.EPSILON)*100)/100;
+  for (const [threshold, rep, dem] of [[40,"#67000d","#08306b"],[30,"#a50f15","#08519c"],[20,"#cb181d","#2876b5"],[10,"#e93a2d","#3f8fc9"],[5.5,"#f7634b","#5b9fd0"],[1,"#fcae91","#9ecae1"],[.5,"#f4c9c5","#c7ddf0"]]) {
+    if (size >= threshold) return winner === "REP" ? rep : dem;
+  }
+  return "#f7f7f7";
+}
+
 function makePayload(scope, contestType, year, records, inputVotes, matchedVotes, allocatedVotes, usedFallback) {
   const results = {};
   for (const rec of records.sort((a, b) => Number(a.district) - Number(b.district))) {
@@ -244,31 +254,21 @@ function makePayload(scope, contestType, year, records, inputVotes, matchedVotes
     const marginPct = total > 0 ? (margin / total) * 100 : 0;
     const winner = margin > 0 ? "REP" : margin < 0 ? "DEM" : "TIE";
     const topOther = Array.from(rec.otherCandidates.entries()).sort((a, b) => b[1] - a[1])[0];
-    const otherWinner = topOther && topOther[1] > Math.max(rec.dem, rec.rep);
-    results[String(Number(rec.district))] = {
-      dem_votes: rec.dem,
-      rep_votes: rec.rep,
-      other_votes: rec.other,
-      total_votes: total,
-      dem_candidate: demCandidate,
-      rep_candidate: repCandidate,
-      margin,
-      margin_pct: marginPct,
-      winner: otherWinner ? "OTHER" : winner,
-      color: otherWinner ? "#7c3aed" : winner === "REP" ? "R" : winner === "DEM" ? "D" : "T",
-    };
-    if (contestType === "governor" && year === 2010 && topOther) {
-      results[String(Number(rec.district))].other_candidate = topOther[0].split(" / ")[0];
-      results[String(Number(rec.district))].other_candidate_party = "ACN";
-      results[String(Number(rec.district))].other_candidate_votes = topOther[1];
+    const ranked = [[rec.dem, "DEM", demCandidate], [rec.rep, "REP", repCandidate], ...Array.from(rec.otherCandidates.entries()).map(([name, votes]) => [votes, "OTHER", name.split(" / ")[0]])].sort((a,b) => b[0]-a[0]);
+    const [first, second] = ranked;
+    const actualWinner = first[0] === second[0] ? "TIE" : first[1];
+    const lead = first[0]-second[0];
+    const special = (contestType === "governor" && year === 2010) || actualWinner === "OTHER";
+    const leadPct = total ? lead / total * 100 : 0;
+    const row = {dem_votes:rec.dem, rep_votes:rec.rep, other_votes:rec.other, total_votes:total, dem_candidate:demCandidate, rep_candidate:repCandidate, margin, margin_pct:marginPct, winner:actualWinner};
+    if (special && topOther) {
+      row.other_candidate = topOther[0].split(" / ")[0];
+      row.other_candidate_party = contestType === "governor" && year === 2010 ? "ACN" : "OTHER";
+      row.other_candidate_votes = topOther[1];
+      Object.assign(row, {winner_candidate: actualWinner === "TIE" ? null : first[2], winner_party:actualWinner === "OTHER" ? row.other_candidate_party : actualWinner, winner_votes:first[0], winner_margin_votes:lead, winner_margin_pct:leadPct});
     }
-    if (otherWinner) {
-      results[String(Number(rec.district))].winner_candidate = topOther[0].split(" / ")[0];
-      results[String(Number(rec.district))].winner_party = contestType === "governor" && year === 2010 ? "ACN" : "OTHER";
-      results[String(Number(rec.district))].winner_votes = topOther[1];
-      results[String(Number(rec.district))].winner_margin_votes = topOther[1] - Math.max(rec.dem, rec.rep);
-      results[String(Number(rec.district))].winner_margin_pct = total > 0 ? (topOther[1] - Math.max(rec.dem, rec.rep)) / total * 100 : 0;
-    }
+    row.color = atlasColor(actualWinner, special ? leadPct : marginPct);
+    results[String(Number(rec.district))] = row;
   }
   return {
     year,

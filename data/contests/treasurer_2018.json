@@ -9,9 +9,9 @@
       "dem_candidate": "Dave Young",
       "rep_candidate": "Brian Watson",
       "margin": -23821,
-      "margin_pct": -14.759624023346737,
+      "margin_pct": -14.228033185404634,
       "winner": "DEM",
-      "color": "#6baed6"
+      "color": "#3f8fc9"
     },
     {
       "county": "Alamosa",
@@ -22,7 +22,7 @@
       "dem_candidate": "Dave Young",
       "rep_candidate": "Brian Watson",
       "margin": -326,
-      "margin_pct": -5.677464298153953,
+      "margin_pct": -5.484522207267832,
       "winner": "DEM",
       "color": "#9ecae1"
     },
@@ -35,9 +35,9 @@
       "dem_candidate": "Dave Young",
       "rep_candidate": "Brian Watson",
       "margin": -39729,
-      "margin_pct": -15.312245865435386,
+      "margin_pct": -14.908755220822497,
       "winner": "DEM",
-      "color": "#6baed6"
+      "color": "#3f8fc9"
     },
     {
       "county": "Archuleta",
@@ -48,9 +48,9 @@
       "dem_candidate": "Dave Young",
       "rep_candidate": "Brian Watson",
       "margin": 1071,
-      "margin_pct": 16.863486065186585,
+      "margin_pct": 16.1978221415608,
       "winner": "REP",
-      "color": "#ef3b2c"
+      "color": "#e93a2d"
     },
     {
       "county": "Baca",
@@ -61,7 +61,7 @@
       "dem_candidate": "Dave Young",
       "rep_candidate": "Brian Watson",
       "margin": 1094,
-      "margin_pct": 62.58581235697941,
+      "margin_pct": 60.0768808347062,
       "winner": "REP",
       "color": "#67000d"
     },
@@ -74,7 +74,7 @@
       "dem_candidate": "Dave Young",
       "rep_candidate": "Brian Watson",
       "margin": 428,
-      "margin_pct": 24.485125858123567,
+      "margin_pct": 23.43921139101862,
       "winner": "REP",
       "color": "#cb181d"
     },
@@ -87,7 +87,7 @@
       "dem_candidate": "Dave Young",
       "rep_candidate": "Brian Watson",
       "margin": -75420,
-      "margin_pct": -44.76230043326013,
+      "margin_pct": -43.96719075184946,
       "winner": "DEM",
       "color": "#08306b"
     },
@@ -100,9 +100,9 @@
       "dem_candidate": "Dave Young",
       "rep_candidate": "Brian Watson",
       "margin": -5724,
-      "margin_pct": -16.7153369933419,
+      "margin_pct": -16.290519964709567,
       "winner": "DEM",
-      "color": "#6baed6"
+      "color": "#3f8fc9"
     },
     {
       "county": "Chaffee",
@@ -113,9 +113,9 @@
       "dem_candidate": "Dave Young",
       "rep_candidate": "Brian Watson",
       "margin": -196,
-      "margin_pct": -1.9136887326694003,
+      "margin_pct": -1.8502784857925045,
       "winner": "DEM",
-      "color": "#c6dbef"
+      "color": "#9ecae1"
     },
     {
       "county": "Cheyenne",
@@ -126,7 +126,7 @@
       "dem_candidate": "Dave Young",
       "rep_candidate": "Brian Watson",
       "margin": 669,
-      "margin_pct": 71.24600638977637,
+      "margin_pct": 69.04024767801857,
       "winner": "REP",
       "color": "#67000d"
     },
@@ -139,9 +139,9 @@
       "dem_candidate": "Dave Young",
       "rep_candidate": "Brian Watson",
       "margin": -603,
-      "margin_pct": -11.995225780783768,
+      "margin_pct": -11.505437893531768,
       "winner": "DEM",
-      "color": "#6baed6"
+      "color": "#3f8fc9"
     },
     {
       "county": "Conejos",
@@ -152,7 +152,7 @@
       "dem_candidate": "Dave Young",
       "rep_candidate": "Brian Watson",
       "margin": 11,
-      "margin_pct": 0.3206062372486156,
+      "margin_pct": 0.312588803637397,
       "winner": "REP",
       "color": "#f7f7f7"
     },
@@ -165,7 +165,7 @@
       "dem_candidate": "Dave Young",
       "rep_candidate": "Brian Watson",
       "margin": -611,
-      "margin_pct": -39.4448030987734,
+      "margin_pct": -38.06853582554517,
       "winner": "DEM",
       "color": "#08519c"
     },
@@ -178,7 +178,7 @@
       "dem_candidate": "Dave Young",
       "rep_candidate": "Brian Watson",
       "margin": 508,
-      "margin_pct": 38.95705521472393,
+      "margin_pct": 36.99927166788055,
       "winner": "REP",
       "color": "#a50f15"
     },
@@ -191,9 +191,9 @@
       "dem_candidate": "Dave Young",
       "rep_candidate": "Brian Watson",
       "margin": 1101,
-      "margin_pct": 40.05092761004001,
+      "margin_pct": 38.8771186440678,
       "winner": "REP",
-      "color": "#67000d"
+      "color": "#a50f15"
     },
     {
       "county": "Delta",
@@ -204,7 +204,7 @@
       "dem_candidate": "Dave Young",
       "rep_candidate": "Brian Watson",
       "margin": 5189,
-      "margin_pct": 36.122520013922724,
+      "margin_pct": 34.76018220793141,
       "winner": "REP",
       "color": "#a50f15"
     },
@@ -217,7 +217,7 @@
       "dem_candidate": "Dave Young",
       "rep_candidate": "Brian Watson",
       "margin": -163654,
-      "margin_pct": -55.08195617784659,
+      "margin_pct": -53.95957664281711,
       "winner": "DEM",
       "color": "#08306b"
     },
@@ -230,7 +230,7 @@
       "dem_candidate": "Dave Young",
       "rep_candidate": "Brian Watson",
       "margin": 589,
-      "margin_pct": 53.6918869644485,
+      "margin_pct": 51.26196692776327,
       "winner": "REP",
       "color": "#67000d"
     },
@@ -243,9 +243,9 @@
       "dem_candidate": "Dave Young",
       "rep_candidate": "Brian Watson",
       "margin": 33815,
-      "margin_pct": 19.98085525032942,
+      "margin_pct": 19.53957898751293,
       "winner": "REP",
-      "color": "#ef3b2c"
+      "color": "#e93a2d"
     },
     {
       "county": "Eagle",
@@ -256,9 +256,9 @@
       "dem_candidate": "Dave Young",
       "rep_candidate": "Brian Watson",
       "margin": -4386,
-      "margin_pct": -21.086538461538463,
+      "margin_pct": -20.55776892430279,
       "winner": "DEM",
-      "color": "#3182bd"
+      "color": "#2876b5"
     },
     {
       "county": "El Paso",
@@ -269,9 +269,9 @@
       "dem_candidate": "Dave Young",
       "rep_candidate": "Brian Watson",
       "margin": 53671,
-      "margin_pct": 20.387766808103294,
+      "margin_pct": 19.69737006290416,
       "winner": "REP",
-      "color": "#cb181d"
+      "color": "#e93a2d"
     },
     {
       "county": "Elbert",
@@ -282,7 +282,7 @@
       "dem_candidate": "Dave Young",
       "rep_candidate": "Brian Watson",
       "margin": 7652,
-      "margin_pct": 54.54804676361562,
+      "margin_pct": 53.035763792625445,
       "winner": "REP",
       "color": "#67000d"
     },
@@ -295,7 +295,7 @@
       "dem_candidate": "Dave Young",
       "rep_candidate": "Brian Watson",
       "margin": 6980,
-      "margin_pct": 37.80738814862962,
+      "margin_pct": 36.22398671441175,
       "winner": "REP",
       "color": "#a50f15"
     },
@@ -308,7 +308,7 @@
       "dem_candidate": "Dave Young",
       "rep_candidate": "Brian Watson",
       "margin": 489,
-      "margin_pct": 2.152194005545531,
+      "margin_pct": 2.08911863972316,
       "winner": "REP",
       "color": "#fcae91"
     },
@@ -321,9 +321,9 @@
       "dem_candidate": "Dave Young",
       "rep_candidate": "Brian Watson",
       "margin": -280,
-      "margin_pct": -8.860759493670885,
+      "margin_pct": -8.459214501510575,
       "winner": "DEM",
-      "color": "#9ecae1"
+      "color": "#5b9fd0"
     },
     {
       "county": "Grand",
@@ -334,9 +334,9 @@
       "dem_candidate": "Dave Young",
       "rep_candidate": "Brian Watson",
       "margin": 551,
-      "margin_pct": 7.63898516567309,
+      "margin_pct": 7.376171352074968,
       "winner": "REP",
-      "color": "#fb6a4a"
+      "color": "#f7634b"
     },
     {
       "county": "Gunnison",
@@ -347,9 +347,9 @@
       "dem_candidate": "Dave Young",
       "rep_candidate": "Brian Watson",
       "margin": -2207,
-      "margin_pct": -26.735311932162325,
+      "margin_pct": -25.888563049853374,
       "winner": "DEM",
-      "color": "#3182bd"
+      "color": "#2876b5"
     },
     {
       "county": "Hinsdale",
@@ -360,7 +360,7 @@
       "dem_candidate": "Dave Young",
       "rep_candidate": "Brian Watson",
       "margin": 108,
-      "margin_pct": 21.09375,
+      "margin_pct": 20.0,
       "winner": "REP",
       "color": "#cb181d"
     },
@@ -373,9 +373,9 @@
       "dem_candidate": "Dave Young",
       "rep_candidate": "Brian Watson",
       "margin": -149,
-      "margin_pct": -4.363103953147877,
+      "margin_pct": -4.17250070008401,
       "winner": "DEM",
-      "color": "#c6dbef"
+      "color": "#9ecae1"
     },
     {
       "county": "Jackson",
@@ -386,7 +386,7 @@
       "dem_candidate": "Dave Young",
       "rep_candidate": "Brian Watson",
       "margin": 449,
-      "margin_pct": 62.10235131396957,
+      "margin_pct": 60.187667560321714,
       "winner": "REP",
       "color": "#67000d"
     },
@@ -399,9 +399,9 @@
       "dem_candidate": "Dave Young",
       "rep_candidate": "Brian Watson",
       "margin": -28981,
-      "margin_pct": -9.972437381929797,
+      "margin_pct": -9.69539835739257,
       "winner": "DEM",
-      "color": "#9ecae1"
+      "color": "#5b9fd0"
     },
     {
       "county": "Kiowa",
@@ -412,7 +412,7 @@
       "dem_candidate": "Dave Young",
       "rep_candidate": "Brian Watson",
       "margin": 529,
-      "margin_pct": 71.77747625508819,
+      "margin_pct": 70.15915119363395,
       "winner": "REP",
       "color": "#67000d"
     },
@@ -425,7 +425,7 @@
       "dem_candidate": "Dave Young",
       "rep_candidate": "Brian Watson",
       "margin": 1904,
-      "margin_pct": 64.49864498644986,
+      "margin_pct": 62.92134831460674,
       "winner": "REP",
       "color": "#67000d"
     },
@@ -438,9 +438,9 @@
       "dem_candidate": "Dave Young",
       "rep_candidate": "Brian Watson",
       "margin": -3673,
-      "margin_pct": -13.714947164034202,
+      "margin_pct": -13.319553234696837,
       "winner": "DEM",
-      "color": "#6baed6"
+      "color": "#3f8fc9"
     },
     {
       "county": "Lake",
@@ -451,9 +451,9 @@
       "dem_candidate": "Dave Young",
       "rep_candidate": "Brian Watson",
       "margin": -696,
-      "margin_pct": -26.54462242562929,
+      "margin_pct": -25.08108108108108,
       "winner": "DEM",
-      "color": "#3182bd"
+      "color": "#2876b5"
     },
     {
       "county": "Larimer",
@@ -464,9 +464,9 @@
       "dem_candidate": "Dave Young",
       "rep_candidate": "Brian Watson",
       "margin": -14530,
-      "margin_pct": -8.502147479783261,
+      "margin_pct": -8.273026971320553,
       "winner": "DEM",
-      "color": "#9ecae1"
+      "color": "#5b9fd0"
     },
     {
       "county": "Las Animas",
@@ -477,9 +477,9 @@
       "dem_candidate": "Dave Young",
       "rep_candidate": "Brian Watson",
       "margin": 41,
-      "margin_pct": 0.6873428331936295,
+      "margin_pct": 0.6653683868873742,
       "winner": "REP",
-      "color": "#fee8c8"
+      "color": "#f4c9c5"
     },
     {
       "county": "Lincoln",
@@ -490,7 +490,7 @@
       "dem_candidate": "Dave Young",
       "rep_candidate": "Brian Watson",
       "margin": 1264,
-      "margin_pct": 63.517587939698494,
+      "margin_pct": 61.839530332681015,
       "winner": "REP",
       "color": "#67000d"
     },
@@ -503,7 +503,7 @@
       "dem_candidate": "Dave Young",
       "rep_candidate": "Brian Watson",
       "margin": 4417,
-      "margin_pct": 54.416656400147836,
+      "margin_pct": 52.72141322511339,
       "winner": "REP",
       "color": "#67000d"
     },
@@ -516,7 +516,7 @@
       "dem_candidate": "Dave Young",
       "rep_candidate": "Brian Watson",
       "margin": 20870,
-      "margin_pct": 32.73314721289877,
+      "margin_pct": 31.575284434761556,
       "winner": "REP",
       "color": "#a50f15"
     },
@@ -529,9 +529,9 @@
       "dem_candidate": "Dave Young",
       "rep_candidate": "Brian Watson",
       "margin": 55,
-      "margin_pct": 9.769094138543517,
+      "margin_pct": 9.532062391681109,
       "winner": "REP",
-      "color": "#fb6a4a"
+      "color": "#f7634b"
     },
     {
       "county": "Moffat",
@@ -542,7 +542,7 @@
       "dem_candidate": "Dave Young",
       "rep_candidate": "Brian Watson",
       "margin": 3260,
-      "margin_pct": 63.79647749510763,
+      "margin_pct": 61.49783059800038,
       "winner": "REP",
       "color": "#67000d"
     },
@@ -555,7 +555,7 @@
       "dem_candidate": "Dave Young",
       "rep_candidate": "Brian Watson",
       "margin": 2608,
-      "margin_pct": 23.760932944606413,
+      "margin_pct": 22.931504440341158,
       "winner": "REP",
       "color": "#cb181d"
     },
@@ -568,9 +568,9 @@
       "dem_candidate": "Dave Young",
       "rep_candidate": "Brian Watson",
       "margin": 7371,
-      "margin_pct": 40.82525616172805,
+      "margin_pct": 39.54611298889426,
       "winner": "REP",
-      "color": "#67000d"
+      "color": "#a50f15"
     },
     {
       "county": "Morgan",
@@ -581,7 +581,7 @@
       "dem_candidate": "Dave Young",
       "rep_candidate": "Brian Watson",
       "margin": 4330,
-      "margin_pct": 42.78656126482213,
+      "margin_pct": 41.45127321462761,
       "winner": "REP",
       "color": "#67000d"
     },
@@ -594,9 +594,9 @@
       "dem_candidate": "Dave Young",
       "rep_candidate": "Brian Watson",
       "margin": 1378,
-      "margin_pct": 19.419391206313417,
+      "margin_pct": 18.661971830985916,
       "winner": "REP",
-      "color": "#ef3b2c"
+      "color": "#e93a2d"
     },
     {
       "county": "Ouray",
@@ -607,9 +607,9 @@
       "dem_candidate": "Dave Young",
       "rep_candidate": "Brian Watson",
       "margin": -497,
-      "margin_pct": -16.183653533051125,
+      "margin_pct": -15.74279379157428,
       "winner": "DEM",
-      "color": "#6baed6"
+      "color": "#3f8fc9"
     },
     {
       "county": "Park",
@@ -620,7 +620,7 @@
       "dem_candidate": "Dave Young",
       "rep_candidate": "Brian Watson",
       "margin": 1948,
-      "margin_pct": 21.755639937458117,
+      "margin_pct": 20.892320892320893,
       "winner": "REP",
       "color": "#cb181d"
     },
@@ -633,7 +633,7 @@
       "dem_candidate": "Dave Young",
       "rep_candidate": "Brian Watson",
       "margin": 1170,
-      "margin_pct": 59.754851889683344,
+      "margin_pct": 58.32502492522432,
       "winner": "REP",
       "color": "#67000d"
     },
@@ -646,7 +646,7 @@
       "dem_candidate": "Dave Young",
       "rep_candidate": "Brian Watson",
       "margin": -4158,
-      "margin_pct": -44.33781190019194,
+      "margin_pct": -43.38933528122717,
       "winner": "DEM",
       "color": "#08306b"
     },
@@ -659,7 +659,7 @@
       "dem_candidate": "Dave Young",
       "rep_candidate": "Brian Watson",
       "margin": 1825,
-      "margin_pct": 46.16746774601568,
+      "margin_pct": 44.79626902307315,
       "winner": "REP",
       "color": "#67000d"
     },
@@ -672,9 +672,9 @@
       "dem_candidate": "Dave Young",
       "rep_candidate": "Brian Watson",
       "margin": -3350,
-      "margin_pct": -5.298620776920157,
+      "margin_pct": -5.101807715151607,
       "winner": "DEM",
-      "color": "#c6dbef"
+      "color": "#9ecae1"
     },
     {
       "county": "Rio Blanco",
@@ -685,7 +685,7 @@
       "dem_candidate": "Dave Young",
       "rep_candidate": "Brian Watson",
       "margin": 1991,
-      "margin_pct": 69.78618997546442,
+      "margin_pct": 67.58316361167685,
       "winner": "REP",
       "color": "#67000d"
     },
@@ -698,9 +698,9 @@
       "dem_candidate": "Dave Young",
       "rep_candidate": "Brian Watson",
       "margin": 857,
-      "margin_pct": 18.114563517226802,
+      "margin_pct": 17.56507481041197,
       "winner": "REP",
-      "color": "#ef3b2c"
+      "color": "#e93a2d"
     },
     {
       "county": "Routt",
@@ -711,9 +711,9 @@
       "dem_candidate": "Dave Young",
       "rep_candidate": "Brian Watson",
       "margin": -2503,
-      "margin_pct": -19.939456703576834,
+      "margin_pct": -19.44832944832945,
       "winner": "DEM",
-      "color": "#6baed6"
+      "color": "#3f8fc9"
     },
     {
       "county": "Saguache",
@@ -724,9 +724,9 @@
       "dem_candidate": "Dave Young",
       "rep_candidate": "Brian Watson",
       "margin": -522,
-      "margin_pct": -20.714285714285715,
+      "margin_pct": -19.832826747720365,
       "winner": "DEM",
-      "color": "#3182bd"
+      "color": "#3f8fc9"
     },
     {
       "county": "San Juan",
@@ -737,9 +737,9 @@
       "dem_candidate": "Dave Young",
       "rep_candidate": "Brian Watson",
       "margin": -95,
-      "margin_pct": -22.24824355971897,
+      "margin_pct": -21.59090909090909,
       "winner": "DEM",
-      "color": "#3182bd"
+      "color": "#2876b5"
     },
     {
       "county": "San Miguel",
@@ -750,7 +750,7 @@
       "dem_candidate": "Dave Young",
       "rep_candidate": "Brian Watson",
       "margin": -1951,
-      "margin_pct": -49.96158770806658,
+      "margin_pct": -48.909501128102285,
       "winner": "DEM",
       "color": "#08306b"
     },
@@ -763,7 +763,7 @@
       "dem_candidate": "Dave Young",
       "rep_candidate": "Brian Watson",
       "margin": 596,
-      "margin_pct": 51.91637630662021,
+      "margin_pct": 50.50847457627119,
       "winner": "REP",
       "color": "#67000d"
     },
@@ -776,9 +776,9 @@
       "dem_candidate": "Dave Young",
       "rep_candidate": "Brian Watson",
       "margin": -4012,
-      "margin_pct": -30.347957639939487,
+      "margin_pct": -29.41348973607038,
       "winner": "DEM",
-      "color": "#08519c"
+      "color": "#2876b5"
     },
     {
       "county": "Teller",
@@ -789,7 +789,7 @@
       "dem_candidate": "Dave Young",
       "rep_candidate": "Brian Watson",
       "margin": 4795,
-      "margin_pct": 39.10773998858168,
+      "margin_pct": 37.836344985402036,
       "winner": "REP",
       "color": "#a50f15"
     },
@@ -802,7 +802,7 @@
       "dem_candidate": "Dave Young",
       "rep_candidate": "Brian Watson",
       "margin": 1697,
-      "margin_pct": 73.68649587494572,
+      "margin_pct": 71.75475687103594,
       "winner": "REP",
       "color": "#67000d"
     },
@@ -815,9 +815,9 @@
       "dem_candidate": "Dave Young",
       "rep_candidate": "Brian Watson",
       "margin": 21643,
-      "margin_pct": 18.27415882129438,
+      "margin_pct": 17.528670467798367,
       "winner": "REP",
-      "color": "#ef3b2c"
+      "color": "#e93a2d"
     },
     {
       "county": "Yuma",
@@ -828,7 +828,7 @@
       "dem_candidate": "Dave Young",
       "rep_candidate": "Brian Watson",
       "margin": 2510,
-      "margin_pct": 64.16155419222905,
+      "margin_pct": 62.60912945871788,
       "winner": "REP",
       "color": "#67000d"
     }

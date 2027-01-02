@@ -32,7 +32,7 @@
         "margin": -5985,
         "margin_pct": -8.806003089825646,
         "winner": "DEM",
-        "color": "#9ecae1"
+        "color": "#5b9fd0"
       },
       "4": {
         "dem_votes": 40943,
@@ -44,7 +44,7 @@
         "margin": 11370,
         "margin_pct": 12.192245003002487,
         "winner": "REP",
-        "color": "#ef3b2c"
+        "color": "#e93a2d"
       },
       "7": {
         "dem_votes": 0,
@@ -68,7 +68,7 @@
         "margin": -14883,
         "margin_pct": -19.678959129434475,
         "winner": "DEM",
-        "color": "#6baed6"
+        "color": "#3f8fc9"
       },
       "9": {
         "dem_votes": 38655,
@@ -80,7 +80,7 @@
         "margin": 12579,
         "margin_pct": 13.99392584187164,
         "winner": "REP",
-        "color": "#ef3b2c"
+        "color": "#e93a2d"
       },
       "11": {
         "dem_votes": 29075,
@@ -95,7 +95,12 @@
         "other_candidate": "Janet Turner",
         "other_candidate_party": "LBR",
         "other_candidate_votes": 1796,
-        "color": "#3182bd"
+        "color": "#2876b5",
+        "winner_margin_votes": 11955,
+        "winner_margin_pct": 24.91092079764956,
+        "winner_candidate": "Tony Exum Sr",
+        "winner_votes": 29075,
+        "winner_party": "DEM"
       },
       "15": {
         "dem_votes": 51682,
@@ -107,7 +112,7 @@
         "margin": -12917,
         "margin_pct": -14.281291806251176,
         "winner": "DEM",
-        "color": "#6baed6"
+        "color": "#3f8fc9"
       },
       "17": {
         "dem_votes": 65535,
@@ -131,7 +136,7 @@
         "margin": -18043,
         "margin_pct": -19.802447456511,
         "winner": "DEM",
-        "color": "#6baed6"
+        "color": "#3f8fc9"
       },
       "21": {
         "dem_votes": 37645,
@@ -143,7 +148,7 @@
         "margin": -16272,
         "margin_pct": -27.571249449320547,
         "winner": "DEM",
-        "color": "#3182bd"
+        "color": "#2876b5"
       },
       "22": {
         "dem_votes": 52181,
@@ -167,7 +172,7 @@
         "margin": -15803,
         "margin_pct": -24.15954503065234,
         "winner": "DEM",
-        "color": "#3182bd"
+        "color": "#2876b5"
       },
       "25": {
         "dem_votes": 51679,
@@ -182,7 +187,12 @@
         "other_candidate": "Mark Philip Bromley",
         "other_candidate_party": "UAF",
         "other_candidate_votes": 2009,
-        "color": "#08519c"
+        "color": "#08519c",
+        "winner_margin_votes": 26754,
+        "winner_margin_pct": 34.03253914746925,
+        "winner_candidate": "William Lindstedt",
+        "winner_votes": 51679,
+        "winner_party": "DEM"
       },
       "27": {
         "dem_votes": 46210,
@@ -197,7 +207,12 @@
         "other_candidate": "Michele Poague",
         "other_candidate_party": "LBR",
         "other_candidate_votes": 1513,
-        "color": "#3182bd"
+        "color": "#2876b5",
+        "winner_margin_votes": 17573,
+        "winner_margin_pct": 23.013357778941852,
+        "winner_candidate": "Tom Sullivan",
+        "winner_votes": 46210,
+        "winner_party": "DEM"
       },
       "29": {
         "dem_votes": 37659,
@@ -221,7 +236,7 @@
         "margin": -4703,
         "margin_pct": -4.89696893970158,
         "winner": "DEM",
-        "color": "#c6dbef"
+        "color": "#9ecae1"
       },
       "31": {
         "dem_votes": 69511,
@@ -260,7 +275,12 @@
         "other_candidate": "Jacob Luria",
         "other_candidate_party": "LBR",
         "other_candidate_votes": 1382,
-        "color": "#08306b"
+        "color": "#08306b",
+        "winner_margin_votes": 49018,
+        "winner_margin_pct": 71.79599847672613,
+        "winner_candidate": "Chela Garcia Irlando",
+        "winner_votes": 57955,
+        "winner_party": "DEM"
       },
       "35": {
         "dem_votes": 0,
@@ -275,7 +295,12 @@
         "other_candidate": "Travis Star Nelson",
         "other_candidate_party": "UAF",
         "other_candidate_votes": 2499,
-        "color": "#67000d"
+        "color": "#67000d",
+        "winner_margin_votes": 54475,
+        "winner_margin_pct": 88.70271766564083,
+        "winner_candidate": "Rod Pelton",
+        "winner_votes": 56974,
+        "winner_party": "REP"
       }
     }
   }

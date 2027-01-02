@@ -3,6 +3,7 @@
     "year": 2026,
     "contest_type": "treasurer",
     "geography": "county",
+    "margin_basis": "total_votes",
     "status": "certified",
     "certification_date": "2026-11-27",
     "source": "Colorado Political Data precinct export of Colorado Secretary of State county Clarity results",
@@ -21,9 +22,9 @@
       "dem_candidate": "Jeff Bridges",
       "rep_candidate": "Kevin Grantham",
       "margin": -54424,
-      "margin_pct": -28.705246946138104,
+      "margin_pct": -27.826976173432865,
       "winner": "DEM",
-      "color": "#3182bd"
+      "color": "#2876b5"
     },
     {
       "county": "Alamosa",
@@ -34,9 +35,9 @@
       "dem_candidate": "Jeff Bridges",
       "rep_candidate": "Kevin Grantham",
       "margin": -276,
-      "margin_pct": -4.72764645426516,
+      "margin_pct": -4.616928738708599,
       "winner": "DEM",
-      "color": "#c6dbef"
+      "color": "#9ecae1"
     },
     {
       "county": "Arapahoe",
@@ -47,7 +48,7 @@
       "dem_candidate": "Jeff Bridges",
       "rep_candidate": "Kevin Grantham",
       "margin": -82963,
-      "margin_pct": -32.09462465424863,
+      "margin_pct": -31.286249783161246,
       "winner": "DEM",
       "color": "#08519c"
     },
@@ -60,7 +61,7 @@
       "dem_candidate": "Jeff Bridges",
       "rep_candidate": "Kevin Grantham",
       "margin": 342,
-      "margin_pct": 4.910970706490523,
+      "margin_pct": 4.805395531825207,
       "winner": "REP",
       "color": "#fcae91"
     },
@@ -73,7 +74,7 @@
       "dem_candidate": "Jeff Bridges",
       "rep_candidate": "Kevin Grantham",
       "margin": 950,
-      "margin_pct": 66.15598885793872,
+      "margin_pct": 64.31956668923493,
       "winner": "REP",
       "color": "#67000d"
     },
@@ -86,7 +87,7 @@
       "dem_candidate": "Jeff Bridges",
       "rep_candidate": "Kevin Grantham",
       "margin": 560,
-      "margin_pct": 34.95630461922597,
+      "margin_pct": 33.939393939393945,
       "winner": "REP",
       "color": "#a50f15"
     },
@@ -99,7 +100,7 @@
       "dem_candidate": "Jeff Bridges",
       "rep_candidate": "Kevin Grantham",
       "margin": -102988,
-      "margin_pct": -61.93798263128774,
+      "margin_pct": -60.57440638987407,
       "winner": "DEM",
       "color": "#08306b"
     },
@@ -112,7 +113,7 @@
       "dem_candidate": "Jeff Bridges",
       "rep_candidate": "Kevin Grantham",
       "margin": -14073,
-      "margin_pct": -36.35025184037195,
+      "margin_pct": -35.55044712777244,
       "winner": "DEM",
       "color": "#08519c"
     },
@@ -125,9 +126,9 @@
       "dem_candidate": "Jeff Bridges",
       "rep_candidate": "Kevin Grantham",
       "margin": -2564,
-      "margin_pct": -20.69410815173527,
+      "margin_pct": -20.154063826442385,
       "winner": "DEM",
-      "color": "#3182bd"
+      "color": "#2876b5"
     },
     {
       "county": "Cheyenne",
@@ -138,7 +139,7 @@
       "dem_candidate": "Jeff Bridges",
       "rep_candidate": "Kevin Grantham",
       "margin": 626,
-      "margin_pct": 74.7016706443914,
+      "margin_pct": 73.6470588235294,
       "winner": "REP",
       "color": "#67000d"
     },
@@ -151,9 +152,9 @@
       "dem_candidate": "Jeff Bridges",
       "rep_candidate": "Kevin Grantham",
       "margin": -1162,
-      "margin_pct": -24.3197990791126,
+      "margin_pct": -23.399113975030204,
       "winner": "DEM",
-      "color": "#3182bd"
+      "color": "#2876b5"
     },
     {
       "county": "Conejos",
@@ -164,9 +165,9 @@
       "dem_candidate": "Jeff Bridges",
       "rep_candidate": "Kevin Grantham",
       "margin": 274,
-      "margin_pct": 8.130563798219585,
+      "margin_pct": 7.942028985507246,
       "winner": "REP",
-      "color": "#fb6a4a"
+      "color": "#f7634b"
     },
     {
       "county": "Costilla",
@@ -177,7 +178,7 @@
       "dem_candidate": "Jeff Bridges",
       "rep_candidate": "Kevin Grantham",
       "margin": -601,
-      "margin_pct": -34.6797461050202,
+      "margin_pct": -33.38888888888889,
       "winner": "DEM",
       "color": "#08519c"
     },
@@ -190,7 +191,7 @@
       "dem_candidate": "Jeff Bridges",
       "rep_candidate": "Kevin Grantham",
       "margin": 613,
-      "margin_pct": 47.77864380358535,
+      "margin_pct": 46.58054711246201,
       "winner": "REP",
       "color": "#67000d"
     },
@@ -203,7 +204,7 @@
       "dem_candidate": "Jeff Bridges",
       "rep_candidate": "Kevin Grantham",
       "margin": 1043,
-      "margin_pct": 36.027633851468046,
+      "margin_pct": 35.177065767284994,
       "winner": "REP",
       "color": "#a50f15"
     },
@@ -216,7 +217,7 @@
       "dem_candidate": "Jeff Bridges",
       "rep_candidate": "Kevin Grantham",
       "margin": 4499,
-      "margin_pct": 29.151817533856022,
+      "margin_pct": 28.265376641326885,
       "winner": "REP",
       "color": "#cb181d"
     },
@@ -229,7 +230,7 @@
       "dem_candidate": "Jeff Bridges",
       "rep_candidate": "Kevin Grantham",
       "margin": -197923,
-      "margin_pct": -66.98559249469491,
+      "margin_pct": -65.63478272404096,
       "winner": "DEM",
       "color": "#08306b"
     },
@@ -242,7 +243,7 @@
       "dem_candidate": "Jeff Bridges",
       "rep_candidate": "Kevin Grantham",
       "margin": 580,
-      "margin_pct": 51.41843971631206,
+      "margin_pct": 50.21645021645021,
       "winner": "REP",
       "color": "#67000d"
     },
@@ -255,7 +256,7 @@
       "dem_candidate": "Jeff Bridges",
       "rep_candidate": "Kevin Grantham",
       "margin": 7249,
-      "margin_pct": 3.6686150965358433,
+      "margin_pct": 3.5906936195717325,
       "winner": "REP",
       "color": "#fcae91"
     },
@@ -268,9 +269,9 @@
       "dem_candidate": "Jeff Bridges",
       "rep_candidate": "Kevin Grantham",
       "margin": -6776,
-      "margin_pct": -30.426582846879207,
+      "margin_pct": -29.586935638808836,
       "winner": "DEM",
-      "color": "#08519c"
+      "color": "#2876b5"
     },
     {
       "county": "El Paso",
@@ -281,9 +282,9 @@
       "dem_candidate": "Jeff Bridges",
       "rep_candidate": "Kevin Grantham",
       "margin": 2529,
-      "margin_pct": 0.8371594177951823,
+      "margin_pct": 0.8113024146592627,
       "winner": "REP",
-      "color": "#fee8c8"
+      "color": "#f4c9c5"
     },
     {
       "county": "Elbert",
@@ -294,7 +295,7 @@
       "dem_candidate": "Jeff Bridges",
       "rep_candidate": "Kevin Grantham",
       "margin": 8118,
-      "margin_pct": 48.92129685428468,
+      "margin_pct": 47.59057333802322,
       "winner": "REP",
       "color": "#67000d"
     },
@@ -307,7 +308,7 @@
       "dem_candidate": "Jeff Bridges",
       "rep_candidate": "Kevin Grantham",
       "margin": 7019,
-      "margin_pct": 36.22709677419355,
+      "margin_pct": 35.321054750402574,
       "winner": "REP",
       "color": "#a50f15"
     },
@@ -320,9 +321,9 @@
       "dem_candidate": "Jeff Bridges",
       "rep_candidate": "Kevin Grantham",
       "margin": -3136,
-      "margin_pct": -12.889436909165639,
+      "margin_pct": -12.496015301243226,
       "winner": "DEM",
-      "color": "#6baed6"
+      "color": "#3f8fc9"
     },
     {
       "county": "Gilpin",
@@ -333,9 +334,9 @@
       "dem_candidate": "Jeff Bridges",
       "rep_candidate": "Kevin Grantham",
       "margin": -590,
-      "margin_pct": -18.221124150710317,
+      "margin_pct": -17.39899734591566,
       "winner": "DEM",
-      "color": "#6baed6"
+      "color": "#3f8fc9"
     },
     {
       "county": "Grand",
@@ -346,9 +347,9 @@
       "dem_candidate": "Jeff Bridges",
       "rep_candidate": "Kevin Grantham",
       "margin": -255,
-      "margin_pct": -3.0882887247184208,
+      "margin_pct": -2.9782761037140855,
       "winner": "DEM",
-      "color": "#c6dbef"
+      "color": "#9ecae1"
     },
     {
       "county": "Gunnison",
@@ -359,7 +360,7 @@
       "dem_candidate": "Jeff Bridges",
       "rep_candidate": "Kevin Grantham",
       "margin": -3361,
-      "margin_pct": -37.473519901884266,
+      "margin_pct": -36.31550513236089,
       "winner": "DEM",
       "color": "#08519c"
     },
@@ -372,9 +373,9 @@
       "dem_candidate": "Jeff Bridges",
       "rep_candidate": "Kevin Grantham",
       "margin": 40,
-      "margin_pct": 8.403361344537815,
+      "margin_pct": 8.097165991902834,
       "winner": "REP",
-      "color": "#fb6a4a"
+      "color": "#f7634b"
     },
     {
       "county": "Huerfano",
@@ -385,9 +386,9 @@
       "dem_candidate": "Jeff Bridges",
       "rep_candidate": "Kevin Grantham",
       "margin": -73,
-      "margin_pct": -2.066232663458817,
+      "margin_pct": -2.003842986549547,
       "winner": "DEM",
-      "color": "#c6dbef"
+      "color": "#9ecae1"
     },
     {
       "county": "Jackson",
@@ -398,7 +399,7 @@
       "dem_candidate": "Jeff Bridges",
       "rep_candidate": "Kevin Grantham",
       "margin": 370,
-      "margin_pct": 60.45751633986928,
+      "margin_pct": 58.82352941176471,
       "winner": "REP",
       "color": "#67000d"
     },
@@ -411,9 +412,9 @@
       "dem_candidate": "Jeff Bridges",
       "rep_candidate": "Kevin Grantham",
       "margin": -79739,
-      "margin_pct": -26.96426699490398,
+      "margin_pct": -26.21492961265591,
       "winner": "DEM",
-      "color": "#3182bd"
+      "color": "#2876b5"
     },
     {
       "county": "Kiowa",
@@ -424,7 +425,7 @@
       "dem_candidate": "Jeff Bridges",
       "rep_candidate": "Kevin Grantham",
       "margin": 527,
-      "margin_pct": 77.61413843888072,
+      "margin_pct": 75.93659942363112,
       "winner": "REP",
       "color": "#67000d"
     },
@@ -437,7 +438,7 @@
       "dem_candidate": "Jeff Bridges",
       "rep_candidate": "Kevin Grantham",
       "margin": 1885,
-      "margin_pct": 66.91515796947107,
+      "margin_pct": 65.4741229593609,
       "winner": "REP",
       "color": "#67000d"
     },
@@ -450,9 +451,9 @@
       "dem_candidate": "Jeff Bridges",
       "rep_candidate": "Kevin Grantham",
       "margin": -8078,
-      "margin_pct": -28.361772347447513,
+      "margin_pct": -27.637881483508963,
       "winner": "DEM",
-      "color": "#3182bd"
+      "color": "#2876b5"
     },
     {
       "county": "Lake",
@@ -463,7 +464,7 @@
       "dem_candidate": "Jeff Bridges",
       "rep_candidate": "Kevin Grantham",
       "margin": -993,
-      "margin_pct": -31.796349663784824,
+      "margin_pct": -30.478821362799263,
       "winner": "DEM",
       "color": "#08519c"
     },
@@ -476,9 +477,9 @@
       "dem_candidate": "Jeff Bridges",
       "rep_candidate": "Kevin Grantham",
       "margin": -48372,
-      "margin_pct": -26.225846327340545,
+      "margin_pct": -25.530567328347413,
       "winner": "DEM",
-      "color": "#3182bd"
+      "color": "#2876b5"
     },
     {
       "county": "Las Animas",
@@ -489,7 +490,7 @@
       "dem_candidate": "Jeff Bridges",
       "rep_candidate": "Kevin Grantham",
       "margin": 147,
-      "margin_pct": 2.3968693950758193,
+      "margin_pct": 2.3333333333333335,
       "winner": "REP",
       "color": "#fcae91"
     },
@@ -502,7 +503,7 @@
       "dem_candidate": "Jeff Bridges",
       "rep_candidate": "Kevin Grantham",
       "margin": 1151,
-      "margin_pct": 61.25598722724853,
+      "margin_pct": 59.73015049299429,
       "winner": "REP",
       "color": "#67000d"
     },
@@ -515,7 +516,7 @@
       "dem_candidate": "Jeff Bridges",
       "rep_candidate": "Kevin Grantham",
       "margin": 3816,
-      "margin_pct": 53.385562395075546,
+      "margin_pct": 51.97493870879869,
       "winner": "REP",
       "color": "#67000d"
     },
@@ -528,9 +529,9 @@
       "dem_candidate": "Jeff Bridges",
       "rep_candidate": "Kevin Grantham",
       "margin": 11553,
-      "margin_pct": 15.868851558314907,
+      "margin_pct": 15.41468751667823,
       "winner": "REP",
-      "color": "#ef3b2c"
+      "color": "#e93a2d"
     },
     {
       "county": "Mineral",
@@ -541,9 +542,9 @@
       "dem_candidate": "Jeff Bridges",
       "rep_candidate": "Kevin Grantham",
       "margin": 66,
-      "margin_pct": 10.714285714285714,
+      "margin_pct": 10.476190476190476,
       "winner": "REP",
-      "color": "#ef3b2c"
+      "color": "#e93a2d"
     },
     {
       "county": "Moffat",
@@ -554,7 +555,7 @@
       "dem_candidate": "Jeff Bridges",
       "rep_candidate": "Kevin Grantham",
       "margin": 2818,
-      "margin_pct": 56.1578318055002,
+      "margin_pct": 54.464630846540395,
       "winner": "REP",
       "color": "#67000d"
     },
@@ -567,9 +568,9 @@
       "dem_candidate": "Jeff Bridges",
       "rep_candidate": "Kevin Grantham",
       "margin": 1469,
-      "margin_pct": 12.159589437960435,
+      "margin_pct": 11.826745028580628,
       "winner": "REP",
-      "color": "#ef3b2c"
+      "color": "#e93a2d"
     },
     {
       "county": "Montrose",
@@ -580,7 +581,7 @@
       "dem_candidate": "Jeff Bridges",
       "rep_candidate": "Kevin Grantham",
       "margin": 5141,
-      "margin_pct": 25.150432953378015,
+      "margin_pct": 24.547581530821756,
       "winner": "REP",
       "color": "#cb181d"
     },
@@ -593,7 +594,7 @@
       "dem_candidate": "Jeff Bridges",
       "rep_candidate": "Kevin Grantham",
       "margin": 3540,
-      "margin_pct": 36.330049261083744,
+      "margin_pct": 35.43188869982984,
       "winner": "REP",
       "color": "#a50f15"
     },
@@ -606,7 +607,7 @@
       "dem_candidate": "Jeff Bridges",
       "rep_candidate": "Kevin Grantham",
       "margin": 1567,
-      "margin_pct": 23.074657635105286,
+      "margin_pct": 22.443425952449157,
       "winner": "REP",
       "color": "#cb181d"
     },
@@ -619,9 +620,9 @@
       "dem_candidate": "Jeff Bridges",
       "rep_candidate": "Kevin Grantham",
       "margin": -849,
-      "margin_pct": -24.74497231127951,
+      "margin_pct": -24.194927329723566,
       "winner": "DEM",
-      "color": "#3182bd"
+      "color": "#2876b5"
     },
     {
       "county": "Park",
@@ -632,9 +633,9 @@
       "dem_candidate": "Jeff Bridges",
       "rep_candidate": "Kevin Grantham",
       "margin": 1055,
-      "margin_pct": 11.287043971327698,
+      "margin_pct": 10.921325051759833,
       "winner": "REP",
-      "color": "#ef3b2c"
+      "color": "#e93a2d"
     },
     {
       "county": "Phillips",
@@ -645,7 +646,7 @@
       "dem_candidate": "Jeff Bridges",
       "rep_candidate": "Kevin Grantham",
       "margin": 1085,
-      "margin_pct": 58.61696380334954,
+      "margin_pct": 57.46822033898306,
       "winner": "REP",
       "color": "#67000d"
     },
@@ -658,7 +659,7 @@
       "dem_candidate": "Jeff Bridges",
       "rep_candidate": "Kevin Grantham",
       "margin": -4385,
-      "margin_pct": -50.12001371585324,
+      "margin_pct": -48.98893978326444,
       "winner": "DEM",
       "color": "#08306b"
     },
@@ -671,7 +672,7 @@
       "dem_candidate": "Jeff Bridges",
       "rep_candidate": "Kevin Grantham",
       "margin": 1544,
-      "margin_pct": 42.32456140350877,
+      "margin_pct": 41.33868808567604,
       "winner": "REP",
       "color": "#67000d"
     },
@@ -684,9 +685,9 @@
       "dem_candidate": "Jeff Bridges",
       "rep_candidate": "Kevin Grantham",
       "margin": -5089,
-      "margin_pct": -7.675600669673158,
+      "margin_pct": -7.471956304692546,
       "winner": "DEM",
-      "color": "#9ecae1"
+      "color": "#5b9fd0"
     },
     {
       "county": "Rio Blanco",
@@ -697,7 +698,7 @@
       "dem_candidate": "Jeff Bridges",
       "rep_candidate": "Kevin Grantham",
       "margin": 1840,
-      "margin_pct": 65.01766784452296,
+      "margin_pct": 63.579820317899106,
       "winner": "REP",
       "color": "#67000d"
     },
@@ -710,9 +711,9 @@
       "dem_candidate": "Jeff Bridges",
       "rep_candidate": "Kevin Grantham",
       "margin": 552,
-      "margin_pct": 12.471757794848621,
+      "margin_pct": 12.12387436854821,
       "winner": "REP",
-      "color": "#ef3b2c"
+      "color": "#e93a2d"
     },
     {
       "county": "Routt",
@@ -723,7 +724,7 @@
       "dem_candidate": "Jeff Bridges",
       "rep_candidate": "Kevin Grantham",
       "margin": -4227,
-      "margin_pct": -32.49788575382486,
+      "margin_pct": -31.634485855410865,
       "winner": "DEM",
       "color": "#08519c"
     },
@@ -736,9 +737,9 @@
       "dem_candidate": "Jeff Bridges",
       "rep_candidate": "Kevin Grantham",
       "margin": -508,
-      "margin_pct": -18.91288160833954,
+      "margin_pct": -18.41246828561073,
       "winner": "DEM",
-      "color": "#6baed6"
+      "color": "#3f8fc9"
     },
     {
       "county": "San Juan",
@@ -749,7 +750,7 @@
       "dem_candidate": "Jeff Bridges",
       "rep_candidate": "Kevin Grantham",
       "margin": -225,
-      "margin_pct": -41.74397031539889,
+      "margin_pct": -40.32258064516129,
       "winner": "DEM",
       "color": "#08306b"
     },
@@ -762,7 +763,7 @@
       "dem_candidate": "Jeff Bridges",
       "rep_candidate": "Kevin Grantham",
       "margin": -2054,
-      "margin_pct": -53.04752066115702,
+      "margin_pct": -51.41426783479349,
       "winner": "DEM",
       "color": "#08306b"
     },
@@ -775,7 +776,7 @@
       "dem_candidate": "Jeff Bridges",
       "rep_candidate": "Kevin Grantham",
       "margin": 521,
-      "margin_pct": 53.54573484069887,
+      "margin_pct": 52.04795204795205,
       "winner": "REP",
       "color": "#67000d"
     },
@@ -788,7 +789,7 @@
       "dem_candidate": "Jeff Bridges",
       "rep_candidate": "Kevin Grantham",
       "margin": -6030,
-      "margin_pct": -44.12410361481048,
+      "margin_pct": -42.86933030001422,
       "winner": "DEM",
       "color": "#08306b"
     },
@@ -801,7 +802,7 @@
       "dem_candidate": "Jeff Bridges",
       "rep_candidate": "Kevin Grantham",
       "margin": 4118,
-      "margin_pct": 31.220621683093253,
+      "margin_pct": 30.393386965827734,
       "winner": "REP",
       "color": "#a50f15"
     },
@@ -814,7 +815,7 @@
       "dem_candidate": "Jeff Bridges",
       "rep_candidate": "Kevin Grantham",
       "margin": 1576,
-      "margin_pct": 72.0292504570384,
+      "margin_pct": 70.23172905525847,
       "winner": "REP",
       "color": "#67000d"
     },
@@ -827,9 +828,9 @@
       "dem_candidate": "Jeff Bridges",
       "rep_candidate": "Kevin Grantham",
       "margin": 12152,
-      "margin_pct": 8.54054509930703,
+      "margin_pct": 8.272350390404291,
       "winner": "REP",
-      "color": "#fb6a4a"
+      "color": "#f7634b"
     },
     {
       "county": "Yuma",
@@ -840,7 +841,7 @@
       "dem_candidate": "Jeff Bridges",
       "rep_candidate": "Kevin Grantham",
       "margin": 2124,
-      "margin_pct": 61.245674740484425,
+      "margin_pct": 59.983055634001694,
       "winner": "REP",
       "color": "#67000d"
     }

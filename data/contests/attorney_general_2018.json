@@ -9,9 +9,9 @@
       "dem_candidate": "Phil Weiser",
       "rep_candidate": "George Brauchler",
       "margin": -17191,
-      "margin_pct": -10.636876071205382,
+      "margin_pct": -10.216015450898826,
       "winner": "DEM",
-      "color": "#6baed6"
+      "color": "#3f8fc9"
     },
     {
       "county": "Alamosa",
@@ -22,9 +22,9 @@
       "dem_candidate": "Phil Weiser",
       "rep_candidate": "George Brauchler",
       "margin": -205,
-      "margin_pct": -3.530222145686241,
+      "margin_pct": -3.4303882195448465,
       "winner": "DEM",
-      "color": "#c6dbef"
+      "color": "#9ecae1"
     },
     {
       "county": "Arapahoe",
@@ -35,9 +35,9 @@
       "dem_candidate": "Phil Weiser",
       "rep_candidate": "George Brauchler",
       "margin": -34131,
-      "margin_pct": -13.121403060930273,
+      "margin_pct": -12.72547630587972,
       "winner": "DEM",
-      "color": "#6baed6"
+      "color": "#3f8fc9"
     },
     {
       "county": "Archuleta",
@@ -48,9 +48,9 @@
       "dem_candidate": "Phil Weiser",
       "rep_candidate": "George Brauchler",
       "margin": 1149,
-      "margin_pct": 17.861029068863672,
+      "margin_pct": 17.24966221288095,
       "winner": "REP",
-      "color": "#ef3b2c"
+      "color": "#e93a2d"
     },
     {
       "county": "Baca",
@@ -61,7 +61,7 @@
       "dem_candidate": "Phil Weiser",
       "rep_candidate": "George Brauchler",
       "margin": 1076,
-      "margin_pct": 61.27562642369021,
+      "margin_pct": 59.153380978559646,
       "winner": "REP",
       "color": "#67000d"
     },
@@ -74,9 +74,9 @@
       "dem_candidate": "Phil Weiser",
       "rep_candidate": "George Brauchler",
       "margin": 535,
-      "margin_pct": 30.174844895657078,
+      "margin_pct": 28.997289972899733,
       "winner": "REP",
-      "color": "#a50f15"
+      "color": "#cb181d"
     },
     {
       "county": "Boulder",
@@ -87,7 +87,7 @@
       "dem_candidate": "Phil Weiser",
       "rep_candidate": "George Brauchler",
       "margin": -88003,
-      "margin_pct": -52.01338116825164,
+      "margin_pct": -50.674290584116456,
       "winner": "DEM",
       "color": "#08306b"
     },
@@ -100,9 +100,9 @@
       "dem_candidate": "Phil Weiser",
       "rep_candidate": "George Brauchler",
       "margin": -5601,
-      "margin_pct": -16.302354687545478,
+      "margin_pct": -15.796598697013284,
       "winner": "DEM",
-      "color": "#6baed6"
+      "color": "#3f8fc9"
     },
     {
       "county": "Chaffee",
@@ -113,9 +113,9 @@
       "dem_candidate": "Phil Weiser",
       "rep_candidate": "George Brauchler",
       "margin": -192,
-      "margin_pct": -1.8637157833430402,
+      "margin_pct": -1.7957351290684627,
       "winner": "DEM",
-      "color": "#c6dbef"
+      "color": "#9ecae1"
     },
     {
       "county": "Cheyenne",
@@ -126,7 +126,7 @@
       "dem_candidate": "Phil Weiser",
       "rep_candidate": "George Brauchler",
       "margin": 692,
-      "margin_pct": 73.61702127659574,
+      "margin_pct": 71.34020618556701,
       "winner": "REP",
       "color": "#67000d"
     },
@@ -139,9 +139,9 @@
       "dem_candidate": "Phil Weiser",
       "rep_candidate": "George Brauchler",
       "margin": -564,
-      "margin_pct": -11.146245059288537,
+      "margin_pct": -10.629476064832264,
       "winner": "DEM",
-      "color": "#6baed6"
+      "color": "#3f8fc9"
     },
     {
       "county": "Conejos",
@@ -152,7 +152,7 @@
       "dem_candidate": "Phil Weiser",
       "rep_candidate": "George Brauchler",
       "margin": 108,
-      "margin_pct": 3.1358885017421603,
+      "margin_pct": 3.0690537084398977,
       "winner": "REP",
       "color": "#fcae91"
     },
@@ -165,7 +165,7 @@
       "dem_candidate": "Phil Weiser",
       "rep_candidate": "George Brauchler",
       "margin": -535,
-      "margin_pct": -34.316869788325846,
+      "margin_pct": -33.33333333333333,
       "winner": "DEM",
       "color": "#08519c"
     },
@@ -178,9 +178,9 @@
       "dem_candidate": "Phil Weiser",
       "rep_candidate": "George Brauchler",
       "margin": 528,
-      "margin_pct": 40.06069802731411,
+      "margin_pct": 38.095238095238095,
       "winner": "REP",
-      "color": "#67000d"
+      "color": "#a50f15"
     },
     {
       "county": "Custer",
@@ -191,7 +191,7 @@
       "dem_candidate": "Phil Weiser",
       "rep_candidate": "George Brauchler",
       "margin": 1088,
-      "margin_pct": 39.36324167872648,
+      "margin_pct": 38.16204840406875,
       "winner": "REP",
       "color": "#a50f15"
     },
@@ -204,7 +204,7 @@
       "dem_candidate": "Phil Weiser",
       "rep_candidate": "George Brauchler",
       "margin": 5318,
-      "margin_pct": 36.640485048918286,
+      "margin_pct": 35.49355936728292,
       "winner": "REP",
       "color": "#a50f15"
     },
@@ -217,7 +217,7 @@
       "dem_candidate": "Phil Weiser",
       "rep_candidate": "George Brauchler",
       "margin": -168266,
-      "margin_pct": -56.59233847913093,
+      "margin_pct": -55.06122422267161,
       "winner": "DEM",
       "color": "#08306b"
     },
@@ -230,7 +230,7 @@
       "dem_candidate": "Phil Weiser",
       "rep_candidate": "George Brauchler",
       "margin": 599,
-      "margin_pct": 53.72197309417041,
+      "margin_pct": 52.36013986013987,
       "winner": "REP",
       "color": "#67000d"
     },
@@ -243,7 +243,7 @@
       "dem_candidate": "Phil Weiser",
       "rep_candidate": "George Brauchler",
       "margin": 38423,
-      "margin_pct": 22.690256707039808,
+      "margin_pct": 22.030652439408968,
       "winner": "REP",
       "color": "#cb181d"
     },
@@ -256,9 +256,9 @@
       "dem_candidate": "Phil Weiser",
       "rep_candidate": "George Brauchler",
       "margin": -5345,
-      "margin_pct": -25.4027850387339,
+      "margin_pct": -24.640420431495482,
       "winner": "DEM",
-      "color": "#3182bd"
+      "color": "#2876b5"
     },
     {
       "county": "El Paso",
@@ -269,7 +269,7 @@
       "dem_candidate": "Phil Weiser",
       "rep_candidate": "George Brauchler",
       "margin": 56372,
-      "margin_pct": 21.39582194692415,
+      "margin_pct": 20.554518406160668,
       "winner": "REP",
       "color": "#cb181d"
     },
@@ -282,7 +282,7 @@
       "dem_candidate": "Phil Weiser",
       "rep_candidate": "George Brauchler",
       "margin": 8051,
-      "margin_pct": 57.18445912351729,
+      "margin_pct": 55.45911689743059,
       "winner": "REP",
       "color": "#67000d"
     },
@@ -295,7 +295,7 @@
       "dem_candidate": "Phil Weiser",
       "rep_candidate": "George Brauchler",
       "margin": 7326,
-      "margin_pct": 39.361702127659576,
+      "margin_pct": 37.80185758513932,
       "winner": "REP",
       "color": "#a50f15"
     },
@@ -308,7 +308,7 @@
       "dem_candidate": "Phil Weiser",
       "rep_candidate": "George Brauchler",
       "margin": 76,
-      "margin_pct": 0.330090340514246,
+      "margin_pct": 0.3192874847708272,
       "winner": "REP",
       "color": "#f7f7f7"
     },
@@ -321,9 +321,9 @@
       "dem_candidate": "Phil Weiser",
       "rep_candidate": "George Brauchler",
       "margin": -316,
-      "margin_pct": -9.98104864181933,
+      "margin_pct": -9.495192307692307,
       "winner": "DEM",
-      "color": "#9ecae1"
+      "color": "#5b9fd0"
     },
     {
       "county": "Grand",
@@ -334,9 +334,9 @@
       "dem_candidate": "Phil Weiser",
       "rep_candidate": "George Brauchler",
       "margin": 559,
-      "margin_pct": 7.669090410207162,
+      "margin_pct": 7.377590075227662,
       "winner": "REP",
-      "color": "#fb6a4a"
+      "color": "#f7634b"
     },
     {
       "county": "Gunnison",
@@ -347,9 +347,9 @@
       "dem_candidate": "Phil Weiser",
       "rep_candidate": "George Brauchler",
       "margin": -2359,
-      "margin_pct": -28.452538897599805,
+      "margin_pct": -27.414294015107494,
       "winner": "DEM",
-      "color": "#3182bd"
+      "color": "#2876b5"
     },
     {
       "county": "Hinsdale",
@@ -360,7 +360,7 @@
       "dem_candidate": "Phil Weiser",
       "rep_candidate": "George Brauchler",
       "margin": 121,
-      "margin_pct": 23.495145631067963,
+      "margin_pct": 22.36598890942699,
       "winner": "REP",
       "color": "#cb181d"
     },
@@ -373,9 +373,9 @@
       "dem_candidate": "Phil Weiser",
       "rep_candidate": "George Brauchler",
       "margin": -87,
-      "margin_pct": -2.5239338555265447,
+      "margin_pct": -2.426101505856107,
       "winner": "DEM",
-      "color": "#c6dbef"
+      "color": "#9ecae1"
     },
     {
       "county": "Jackson",
@@ -386,7 +386,7 @@
       "dem_candidate": "Phil Weiser",
       "rep_candidate": "George Brauchler",
       "margin": 415,
-      "margin_pct": 58.2047685834502,
+      "margin_pct": 55.929919137466314,
       "winner": "REP",
       "color": "#67000d"
     },
@@ -399,9 +399,9 @@
       "dem_candidate": "Phil Weiser",
       "rep_candidate": "George Brauchler",
       "margin": -22238,
-      "margin_pct": -7.640769093332967,
+      "margin_pct": -7.3821537644403135,
       "winner": "DEM",
-      "color": "#9ecae1"
+      "color": "#5b9fd0"
     },
     {
       "county": "Kiowa",
@@ -412,7 +412,7 @@
       "dem_candidate": "Phil Weiser",
       "rep_candidate": "George Brauchler",
       "margin": 526,
-      "margin_pct": 71.27371273712737,
+      "margin_pct": 69.76127320954907,
       "winner": "REP",
       "color": "#67000d"
     },
@@ -425,7 +425,7 @@
       "dem_candidate": "Phil Weiser",
       "rep_candidate": "George Brauchler",
       "margin": 1986,
-      "margin_pct": 67.18538565629228,
+      "margin_pct": 65.52292972616299,
       "winner": "REP",
       "color": "#67000d"
     },
@@ -438,9 +438,9 @@
       "dem_candidate": "Phil Weiser",
       "rep_candidate": "George Brauchler",
       "margin": -3852,
-      "margin_pct": -14.289953999109661,
+      "margin_pct": -13.840681254715964,
       "winner": "DEM",
-      "color": "#6baed6"
+      "color": "#3f8fc9"
     },
     {
       "county": "Lake",
@@ -451,9 +451,9 @@
       "dem_candidate": "Phil Weiser",
       "rep_candidate": "George Brauchler",
       "margin": -612,
-      "margin_pct": -23.18181818181818,
+      "margin_pct": -21.974865350089768,
       "winner": "DEM",
-      "color": "#3182bd"
+      "color": "#2876b5"
     },
     {
       "county": "Larimer",
@@ -464,9 +464,9 @@
       "dem_candidate": "Phil Weiser",
       "rep_candidate": "George Brauchler",
       "margin": -13452,
-      "margin_pct": -7.8561917443408795,
+      "margin_pct": -7.600429402791119,
       "winner": "DEM",
-      "color": "#9ecae1"
+      "color": "#5b9fd0"
     },
     {
       "county": "Las Animas",
@@ -477,7 +477,7 @@
       "dem_candidate": "Phil Weiser",
       "rep_candidate": "George Brauchler",
       "margin": 267,
-      "margin_pct": 4.459662602304994,
+      "margin_pct": 4.3036750483559,
       "winner": "REP",
       "color": "#fcae91"
     },
@@ -490,7 +490,7 @@
       "dem_candidate": "Phil Weiser",
       "rep_candidate": "George Brauchler",
       "margin": 1300,
-      "margin_pct": 65.19558676028085,
+      "margin_pct": 62.86266924564797,
       "winner": "REP",
       "color": "#67000d"
     },
@@ -503,7 +503,7 @@
       "dem_candidate": "Phil Weiser",
       "rep_candidate": "George Brauchler",
       "margin": 4523,
-      "margin_pct": 55.31368472544943,
+      "margin_pct": 53.57735133854536,
       "winner": "REP",
       "color": "#67000d"
     },
@@ -516,7 +516,7 @@
       "dem_candidate": "Phil Weiser",
       "rep_candidate": "George Brauchler",
       "margin": 21493,
-      "margin_pct": 33.481843814746156,
+      "margin_pct": 32.344133271132115,
       "winner": "REP",
       "color": "#a50f15"
     },
@@ -529,9 +529,9 @@
       "dem_candidate": "Phil Weiser",
       "rep_candidate": "George Brauchler",
       "margin": 64,
-      "margin_pct": 11.267605633802818,
+      "margin_pct": 10.829103214890017,
       "winner": "REP",
-      "color": "#ef3b2c"
+      "color": "#e93a2d"
     },
     {
       "county": "Moffat",
@@ -542,7 +542,7 @@
       "dem_candidate": "Phil Weiser",
       "rep_candidate": "George Brauchler",
       "margin": 3303,
-      "margin_pct": 64.17330483776958,
+      "margin_pct": 62.06313416009019,
       "winner": "REP",
       "color": "#67000d"
     },
@@ -555,7 +555,7 @@
       "dem_candidate": "Phil Weiser",
       "rep_candidate": "George Brauchler",
       "margin": 2640,
-      "margin_pct": 23.779499189335255,
+      "margin_pct": 23.044692737430168,
       "winner": "REP",
       "color": "#cb181d"
     },
@@ -568,7 +568,7 @@
       "dem_candidate": "Phil Weiser",
       "rep_candidate": "George Brauchler",
       "margin": 7527,
-      "margin_pct": 41.34578412524032,
+      "margin_pct": 40.19330378597746,
       "winner": "REP",
       "color": "#67000d"
     },
@@ -581,7 +581,7 @@
       "dem_candidate": "Phil Weiser",
       "rep_candidate": "George Brauchler",
       "margin": 4525,
-      "margin_pct": 44.46300481477842,
+      "margin_pct": 43.103448275862064,
       "winner": "REP",
       "color": "#67000d"
     },
@@ -594,7 +594,7 @@
       "dem_candidate": "Phil Weiser",
       "rep_candidate": "George Brauchler",
       "margin": 1651,
-      "margin_pct": 23.243699845135858,
+      "margin_pct": 22.392513223925132,
       "winner": "REP",
       "color": "#cb181d"
     },
@@ -607,9 +607,9 @@
       "dem_candidate": "Phil Weiser",
       "rep_candidate": "George Brauchler",
       "margin": -551,
-      "margin_pct": -17.837487860148915,
+      "margin_pct": -17.33794839521712,
       "winner": "DEM",
-      "color": "#6baed6"
+      "color": "#3f8fc9"
     },
     {
       "county": "Park",
@@ -620,7 +620,7 @@
       "dem_candidate": "Phil Weiser",
       "rep_candidate": "George Brauchler",
       "margin": 2081,
-      "margin_pct": 23.145367589812036,
+      "margin_pct": 22.166595654026416,
       "winner": "REP",
       "color": "#cb181d"
     },
@@ -633,7 +633,7 @@
       "dem_candidate": "Phil Weiser",
       "rep_candidate": "George Brauchler",
       "margin": 1146,
-      "margin_pct": 58.40978593272171,
+      "margin_pct": 57.01492537313433,
       "winner": "REP",
       "color": "#67000d"
     },
@@ -646,7 +646,7 @@
       "dem_candidate": "Phil Weiser",
       "rep_candidate": "George Brauchler",
       "margin": -4689,
-      "margin_pct": -49.95206136145733,
+      "margin_pct": -48.555452003727865,
       "winner": "DEM",
       "color": "#08306b"
     },
@@ -659,7 +659,7 @@
       "dem_candidate": "Phil Weiser",
       "rep_candidate": "George Brauchler",
       "margin": 1923,
-      "margin_pct": 48.15927873779113,
+      "margin_pct": 46.87957094100439,
       "winner": "REP",
       "color": "#67000d"
     },
@@ -672,9 +672,9 @@
       "dem_candidate": "Phil Weiser",
       "rep_candidate": "George Brauchler",
       "margin": -2130,
-      "margin_pct": -3.3571856381805003,
+      "margin_pct": -3.233347501366203,
       "winner": "DEM",
-      "color": "#c6dbef"
+      "color": "#9ecae1"
     },
     {
       "county": "Rio Blanco",
@@ -685,7 +685,7 @@
       "dem_candidate": "Phil Weiser",
       "rep_candidate": "George Brauchler",
       "margin": 1947,
-      "margin_pct": 67.53381893860562,
+      "margin_pct": 65.79925650557621,
       "winner": "REP",
       "color": "#67000d"
     },
@@ -698,9 +698,9 @@
       "dem_candidate": "Phil Weiser",
       "rep_candidate": "George Brauchler",
       "margin": 876,
-      "margin_pct": 18.512256973795434,
+      "margin_pct": 17.91044776119403,
       "winner": "REP",
-      "color": "#ef3b2c"
+      "color": "#e93a2d"
     },
     {
       "county": "Routt",
@@ -711,9 +711,9 @@
       "dem_candidate": "Phil Weiser",
       "rep_candidate": "George Brauchler",
       "margin": -2936,
-      "margin_pct": -23.194817506715122,
+      "margin_pct": -22.491190439711968,
       "winner": "DEM",
-      "color": "#3182bd"
+      "color": "#2876b5"
     },
     {
       "county": "Saguache",
@@ -724,9 +724,9 @@
       "dem_candidate": "Phil Weiser",
       "rep_candidate": "George Brauchler",
       "margin": -435,
-      "margin_pct": -17.296222664015904,
+      "margin_pct": -16.603053435114504,
       "winner": "DEM",
-      "color": "#6baed6"
+      "color": "#3f8fc9"
     },
     {
       "county": "San Juan",
@@ -737,9 +737,9 @@
       "dem_candidate": "Phil Weiser",
       "rep_candidate": "George Brauchler",
       "margin": -86,
-      "margin_pct": -19.90740740740741,
+      "margin_pct": -19.23937360178971,
       "winner": "DEM",
-      "color": "#6baed6"
+      "color": "#3f8fc9"
     },
     {
       "county": "San Miguel",
@@ -750,7 +750,7 @@
       "dem_candidate": "Phil Weiser",
       "rep_candidate": "George Brauchler",
       "margin": -2018,
-      "margin_pct": -51.743589743589745,
+      "margin_pct": -50.12419274714357,
       "winner": "DEM",
       "color": "#08306b"
     },
@@ -763,7 +763,7 @@
       "dem_candidate": "Phil Weiser",
       "rep_candidate": "George Brauchler",
       "margin": 602,
-      "margin_pct": 52.347826086956516,
+      "margin_pct": 50.75885328836425,
       "winner": "REP",
       "color": "#67000d"
     },
@@ -776,7 +776,7 @@
       "dem_candidate": "Phil Weiser",
       "rep_candidate": "George Brauchler",
       "margin": -4330,
-      "margin_pct": -32.527043269230774,
+      "margin_pct": -31.313277408157365,
       "winner": "DEM",
       "color": "#08519c"
     },
@@ -789,7 +789,7 @@
       "dem_candidate": "Phil Weiser",
       "rep_candidate": "George Brauchler",
       "margin": 4862,
-      "margin_pct": 39.406710974225966,
+      "margin_pct": 38.17225406296616,
       "winner": "REP",
       "color": "#a50f15"
     },
@@ -802,7 +802,7 @@
       "dem_candidate": "Phil Weiser",
       "rep_candidate": "George Brauchler",
       "margin": 1718,
-      "margin_pct": 73.73390557939913,
+      "margin_pct": 72.0335429769392,
       "winner": "REP",
       "color": "#67000d"
     },
@@ -815,7 +815,7 @@
       "dem_candidate": "Phil Weiser",
       "rep_candidate": "George Brauchler",
       "margin": 29469,
-      "margin_pct": 24.855559585361124,
+      "margin_pct": 23.875070890383213,
       "winner": "REP",
       "color": "#cb181d"
     },
@@ -828,7 +828,7 @@
       "dem_candidate": "Phil Weiser",
       "rep_candidate": "George Brauchler",
       "margin": 2552,
-      "margin_pct": 64.73871131405377,
+      "margin_pct": 63.45101939333665,
       "winner": "REP",
       "color": "#67000d"
     }

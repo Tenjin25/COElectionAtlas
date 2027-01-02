@@ -16,9 +16,9 @@
         "dem_candidate": "Ryan Howard Lucas",
         "rep_candidate": "Larry G. Liston",
         "margin": 15534.0,
-        "margin_pct": 18.44060875139486,
+        "margin_pct": 17.766137517727252,
         "winner": "REP",
-        "color": "#ef3b2c"
+        "color": "#e93a2d"
       },
       "12": {
         "dem_votes": 36971.0,
@@ -28,9 +28,9 @@
         "dem_candidate": "Marc Snyder",
         "rep_candidate": "Stan VanderWerf",
         "margin": -1099.0,
-        "margin_pct": -1.508724242549044,
+        "margin_pct": -1.4537421624910711,
         "winner": "DEM",
-        "color": "#c6dbef"
+        "color": "#9ecae1"
       },
       "13": {
         "dem_votes": 26060.0,
@@ -42,7 +42,7 @@
         "margin": 7985.0,
         "margin_pct": 13.285084435571084,
         "winner": "REP",
-        "color": "#ef3b2c"
+        "color": "#e93a2d"
       },
       "14": {
         "dem_votes": 58742.0,
@@ -52,7 +52,7 @@
         "dem_candidate": "Cathy Kipp",
         "rep_candidate": "Phoebe McWilliams",
         "margin": -34657.0,
-        "margin_pct": -41.84263585545776,
+        "margin_pct": -40.25857863067166,
         "winner": "DEM",
         "color": "#08306b"
       },
@@ -64,9 +64,9 @@
         "dem_candidate": "Chris Kolker",
         "rep_candidate": "Robyn Carnes",
         "margin": -4438.0,
-        "margin_pct": -4.306981619145591,
+        "margin_pct": -4.3064800978127975,
         "winner": "DEM",
-        "color": "#c6dbef"
+        "color": "#9ecae1"
       },
       "17": {
         "dem_votes": 63308.0,
@@ -88,7 +88,7 @@
         "dem_candidate": "Judy Amabile",
         "rep_candidate": "",
         "margin": -73150.0,
-        "margin_pct": -100.0,
+        "margin_pct": -90.47171444826478,
         "winner": "DEM",
         "color": "#08306b"
       },
@@ -100,9 +100,9 @@
         "dem_candidate": "Lindsey Daugherty",
         "rep_candidate": "Sam Bandimere",
         "margin": -14304.0,
-        "margin_pct": -14.978637848705706,
+        "margin_pct": -14.62561732497623,
         "winner": "DEM",
-        "color": "#6baed6"
+        "color": "#3f8fc9"
       },
       "2": {
         "dem_votes": 38261.0,
@@ -112,7 +112,7 @@
         "dem_candidate": "Jennifer Brady",
         "rep_candidate": "Lisa Frizell",
         "margin": 24920.0,
-        "margin_pct": 24.565761716054492,
+        "margin_pct": 23.935301688533723,
         "winner": "REP",
         "color": "#cb181d"
       },
@@ -126,7 +126,7 @@
         "margin": -1456.0,
         "margin_pct": -2.2256190767349437,
         "winner": "DEM",
-        "color": "#c6dbef"
+        "color": "#9ecae1"
       },
       "23": {
         "dem_votes": 1731.0,
@@ -148,9 +148,9 @@
         "dem_candidate": "Jeff Bridges",
         "rep_candidate": "Bob Lane",
         "margin": -20540.0,
-        "margin_pct": -27.00783674328091,
+        "margin_pct": -26.381360939145626,
         "winner": "DEM",
-        "color": "#3182bd"
+        "color": "#2876b5"
       },
       "28": {
         "dem_votes": 35064.0,
@@ -162,7 +162,7 @@
         "margin": -14921.0,
         "margin_pct": -27.027369717608273,
         "winner": "DEM",
-        "color": "#3182bd"
+        "color": "#2876b5"
       },
       "29": {
         "dem_votes": 45658.0,
@@ -184,7 +184,7 @@
         "dem_candidate": "Chris Hansen",
         "rep_candidate": "",
         "margin": -75769.0,
-        "margin_pct": -100.0,
+        "margin_pct": -83.92295423330822,
         "winner": "DEM",
         "color": "#08306b"
       },
@@ -222,7 +222,7 @@
         "margin": 11023.0,
         "margin_pct": 11.822306116539217,
         "winner": "REP",
-        "color": "#ef3b2c"
+        "color": "#e93a2d"
       }
     }
   }

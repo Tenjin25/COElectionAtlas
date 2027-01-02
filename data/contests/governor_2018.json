@@ -9,9 +9,9 @@
       "dem_candidate": "Jared Polis",
       "rep_candidate": "Walker Stapleton",
       "margin": -23984,
-      "margin_pct": -14.721877800557348,
+      "margin_pct": -14.006482319619238,
       "winner": "DEM",
-      "color": "#6baed6"
+      "color": "#3f8fc9"
     },
     {
       "county": "Alamosa",
@@ -22,9 +22,9 @@
       "dem_candidate": "Jared Polis",
       "rep_candidate": "Walker Stapleton",
       "margin": -343,
-      "margin_pct": -5.980819529206626,
+      "margin_pct": -5.678807947019868,
       "winner": "DEM",
-      "color": "#9ecae1"
+      "color": "#5b9fd0"
     },
     {
       "county": "Arapahoe",
@@ -35,9 +35,9 @@
       "dem_candidate": "Jared Polis",
       "rep_candidate": "Walker Stapleton",
       "margin": -48223,
-      "margin_pct": -18.41352634131254,
+      "margin_pct": -17.7852769786826,
       "winner": "DEM",
-      "color": "#6baed6"
+      "color": "#3f8fc9"
     },
     {
       "county": "Archuleta",
@@ -48,9 +48,9 @@
       "dem_candidate": "Jared Polis",
       "rep_candidate": "Walker Stapleton",
       "margin": 936,
-      "margin_pct": 14.320685434516525,
+      "margin_pct": 13.81345926800472,
       "winner": "REP",
-      "color": "#ef3b2c"
+      "color": "#e93a2d"
     },
     {
       "county": "Baca",
@@ -61,7 +61,7 @@
       "dem_candidate": "Jared Polis",
       "rep_candidate": "Walker Stapleton",
       "margin": 1123,
-      "margin_pct": 62.91316526610644,
+      "margin_pct": 59.957287773625204,
       "winner": "REP",
       "color": "#67000d"
     },
@@ -74,7 +74,7 @@
       "dem_candidate": "Jared Polis",
       "rep_candidate": "Walker Stapleton",
       "margin": 456,
-      "margin_pct": 26.32794457274827,
+      "margin_pct": 24.37199358631748,
       "winner": "REP",
       "color": "#cb181d"
     },
@@ -87,7 +87,7 @@
       "dem_candidate": "Jared Polis",
       "rep_candidate": "Walker Stapleton",
       "margin": -94693,
-      "margin_pct": -55.20202402952098,
+      "margin_pct": -53.72286709557363,
       "winner": "DEM",
       "color": "#08306b"
     },
@@ -100,9 +100,9 @@
       "dem_candidate": "Jared Polis",
       "rep_candidate": "Walker Stapleton",
       "margin": -7823,
-      "margin_pct": -22.35973361534284,
+      "margin_pct": -21.641584596658184,
       "winner": "DEM",
-      "color": "#3182bd"
+      "color": "#2876b5"
     },
     {
       "county": "Chaffee",
@@ -113,9 +113,9 @@
       "dem_candidate": "Jared Polis",
       "rep_candidate": "Walker Stapleton",
       "margin": -443,
-      "margin_pct": -4.2275026242962115,
+      "margin_pct": -4.0519528034391294,
       "winner": "DEM",
-      "color": "#c6dbef"
+      "color": "#9ecae1"
     },
     {
       "county": "Cheyenne",
@@ -126,7 +126,7 @@
       "dem_candidate": "Jared Polis",
       "rep_candidate": "Walker Stapleton",
       "margin": 671,
-      "margin_pct": 70.85533262935586,
+      "margin_pct": 68.46938775510203,
       "winner": "REP",
       "color": "#67000d"
     },
@@ -139,9 +139,9 @@
       "dem_candidate": "Jared Polis",
       "rep_candidate": "Walker Stapleton",
       "margin": -717,
-      "margin_pct": -13.930444919370508,
+      "margin_pct": -13.337053571428573,
       "winner": "DEM",
-      "color": "#6baed6"
+      "color": "#3f8fc9"
     },
     {
       "county": "Conejos",
@@ -152,7 +152,7 @@
       "dem_candidate": "Jared Polis",
       "rep_candidate": "Walker Stapleton",
       "margin": 104,
-      "margin_pct": 3.051643192488263,
+      "margin_pct": 2.937023439706298,
       "winner": "REP",
       "color": "#fcae91"
     },
@@ -165,7 +165,7 @@
       "dem_candidate": "Jared Polis",
       "rep_candidate": "Walker Stapleton",
       "margin": -502,
-      "margin_pct": -32.98291721419185,
+      "margin_pct": -31.19950279676818,
       "winner": "DEM",
       "color": "#08519c"
     },
@@ -178,7 +178,7 @@
       "dem_candidate": "Jared Polis",
       "rep_candidate": "Walker Stapleton",
       "margin": 488,
-      "margin_pct": 37.88819875776397,
+      "margin_pct": 35.158501440922194,
       "winner": "REP",
       "color": "#a50f15"
     },
@@ -191,7 +191,7 @@
       "dem_candidate": "Jared Polis",
       "rep_candidate": "Walker Stapleton",
       "margin": 974,
-      "margin_pct": 35.23878437047757,
+      "margin_pct": 34.02025847013622,
       "winner": "REP",
       "color": "#a50f15"
     },
@@ -204,7 +204,7 @@
       "dem_candidate": "Jared Polis",
       "rep_candidate": "Walker Stapleton",
       "margin": 4882,
-      "margin_pct": 33.63185450537338,
+      "margin_pct": 32.27555202961788,
       "winner": "REP",
       "color": "#a50f15"
     },
@@ -217,7 +217,7 @@
       "dem_candidate": "Jared Polis",
       "rep_candidate": "Walker Stapleton",
       "margin": -178611,
-      "margin_pct": -59.75350687323736,
+      "margin_pct": -57.89321854802637,
       "winner": "DEM",
       "color": "#08306b"
     },
@@ -230,7 +230,7 @@
       "dem_candidate": "Jared Polis",
       "rep_candidate": "Walker Stapleton",
       "margin": 598,
-      "margin_pct": 52.54833040421792,
+      "margin_pct": 50.50675675675676,
       "winner": "REP",
       "color": "#67000d"
     },
@@ -243,9 +243,9 @@
       "dem_candidate": "Jared Polis",
       "rep_candidate": "Walker Stapleton",
       "margin": 27550,
-      "margin_pct": 16.13980409617097,
+      "margin_pct": 15.596605544579118,
       "winner": "REP",
-      "color": "#ef3b2c"
+      "color": "#e93a2d"
     },
     {
       "county": "Eagle",
@@ -256,9 +256,9 @@
       "dem_candidate": "Jared Polis",
       "rep_candidate": "Walker Stapleton",
       "margin": -5998,
-      "margin_pct": -27.760807183189858,
+      "margin_pct": -26.865537937830332,
       "winner": "DEM",
-      "color": "#3182bd"
+      "color": "#2876b5"
     },
     {
       "county": "El Paso",
@@ -269,9 +269,9 @@
       "dem_candidate": "Jared Polis",
       "rep_candidate": "Walker Stapleton",
       "margin": 45852,
-      "margin_pct": 17.357662023016353,
+      "margin_pct": 16.595485935170036,
       "winner": "REP",
-      "color": "#ef3b2c"
+      "color": "#e93a2d"
     },
     {
       "county": "Elbert",
@@ -282,7 +282,7 @@
       "dem_candidate": "Jared Polis",
       "rep_candidate": "Walker Stapleton",
       "margin": 7617,
-      "margin_pct": 54.01744557123608,
+      "margin_pct": 52.10699138048981,
       "winner": "REP",
       "color": "#67000d"
     },
@@ -295,7 +295,7 @@
       "dem_candidate": "Jared Polis",
       "rep_candidate": "Walker Stapleton",
       "margin": 6552,
-      "margin_pct": 35.233383523338354,
+      "margin_pct": 33.46100812011644,
       "winner": "REP",
       "color": "#a50f15"
     },
@@ -308,9 +308,9 @@
       "dem_candidate": "Jared Polis",
       "rep_candidate": "Walker Stapleton",
       "margin": -355,
-      "margin_pct": -1.5283936797692341,
+      "margin_pct": -1.4756006318064678,
       "winner": "DEM",
-      "color": "#c6dbef"
+      "color": "#9ecae1"
     },
     {
       "county": "Gilpin",
@@ -321,9 +321,9 @@
       "dem_candidate": "Jared Polis",
       "rep_candidate": "Walker Stapleton",
       "margin": -402,
-      "margin_pct": -12.5,
+      "margin_pct": -11.935866983372922,
       "winner": "DEM",
-      "color": "#6baed6"
+      "color": "#3f8fc9"
     },
     {
       "county": "Grand",
@@ -334,7 +334,7 @@
       "dem_candidate": "Jared Polis",
       "rep_candidate": "Walker Stapleton",
       "margin": 241,
-      "margin_pct": 3.242297860890623,
+      "margin_pct": 3.1116849580374435,
       "winner": "REP",
       "color": "#fcae91"
     },
@@ -347,9 +347,9 @@
       "dem_candidate": "Jared Polis",
       "rep_candidate": "Walker Stapleton",
       "margin": -2599,
-      "margin_pct": -30.746480539453447,
+      "margin_pct": -29.58451906659078,
       "winner": "DEM",
-      "color": "#08519c"
+      "color": "#2876b5"
     },
     {
       "county": "Hinsdale",
@@ -360,9 +360,9 @@
       "dem_candidate": "Jared Polis",
       "rep_candidate": "Walker Stapleton",
       "margin": 100,
-      "margin_pct": 18.65671641791045,
+      "margin_pct": 17.985611510791365,
       "winner": "REP",
-      "color": "#ef3b2c"
+      "color": "#e93a2d"
     },
     {
       "county": "Huerfano",
@@ -373,9 +373,9 @@
       "dem_candidate": "Jared Polis",
       "rep_candidate": "Walker Stapleton",
       "margin": -151,
-      "margin_pct": -4.383164005805515,
+      "margin_pct": -4.181667128219329,
       "winner": "DEM",
-      "color": "#c6dbef"
+      "color": "#9ecae1"
     },
     {
       "county": "Jackson",
@@ -386,7 +386,7 @@
       "dem_candidate": "Jared Polis",
       "rep_candidate": "Walker Stapleton",
       "margin": 388,
-      "margin_pct": 52.43243243243243,
+      "margin_pct": 49.87146529562982,
       "winner": "REP",
       "color": "#67000d"
     },
@@ -399,9 +399,9 @@
       "dem_candidate": "Jared Polis",
       "rep_candidate": "Walker Stapleton",
       "margin": -39417,
-      "margin_pct": -13.430303278102032,
+      "margin_pct": -12.881498838223903,
       "winner": "DEM",
-      "color": "#6baed6"
+      "color": "#3f8fc9"
     },
     {
       "county": "Kiowa",
@@ -412,7 +412,7 @@
       "dem_candidate": "Jared Polis",
       "rep_candidate": "Walker Stapleton",
       "margin": 544,
-      "margin_pct": 74.31693989071039,
+      "margin_pct": 70.92568448500653,
       "winner": "REP",
       "color": "#67000d"
     },
@@ -425,7 +425,7 @@
       "dem_candidate": "Jared Polis",
       "rep_candidate": "Walker Stapleton",
       "margin": 1870,
-      "margin_pct": 63.09041835357625,
+      "margin_pct": 60.53739074134023,
       "winner": "REP",
       "color": "#67000d"
     },
@@ -438,9 +438,9 @@
       "dem_candidate": "Jared Polis",
       "rep_candidate": "Walker Stapleton",
       "margin": -4132,
-      "margin_pct": -14.978612339592548,
+      "margin_pct": -14.557497181510708,
       "winner": "DEM",
-      "color": "#6baed6"
+      "color": "#3f8fc9"
     },
     {
       "county": "Lake",
@@ -451,9 +451,9 @@
       "dem_candidate": "Jared Polis",
       "rep_candidate": "Walker Stapleton",
       "margin": -680,
-      "margin_pct": -25.411061285500747,
+      "margin_pct": -23.693379790940767,
       "winner": "DEM",
-      "color": "#3182bd"
+      "color": "#2876b5"
     },
     {
       "county": "Larimer",
@@ -464,9 +464,9 @@
       "dem_candidate": "Jared Polis",
       "rep_candidate": "Walker Stapleton",
       "margin": -23359,
-      "margin_pct": -13.474040020073488,
+      "margin_pct": -13.003518225745397,
       "winner": "DEM",
-      "color": "#6baed6"
+      "color": "#3f8fc9"
     },
     {
       "county": "Las Animas",
@@ -477,9 +477,9 @@
       "dem_candidate": "Jared Polis",
       "rep_candidate": "Walker Stapleton",
       "margin": 59,
-      "margin_pct": 0.9904314252140339,
+      "margin_pct": 0.9456643692899502,
       "winner": "REP",
-      "color": "#fee8c8"
+      "color": "#f4c9c5"
     },
     {
       "county": "Lincoln",
@@ -490,7 +490,7 @@
       "dem_candidate": "Jared Polis",
       "rep_candidate": "Walker Stapleton",
       "margin": 1261,
-      "margin_pct": 63.78351036924633,
+      "margin_pct": 60.80038572806171,
       "winner": "REP",
       "color": "#67000d"
     },
@@ -503,7 +503,7 @@
       "dem_candidate": "Jared Polis",
       "rep_candidate": "Walker Stapleton",
       "margin": 4482,
-      "margin_pct": 54.552093476144115,
+      "margin_pct": 52.18910107126222,
       "winner": "REP",
       "color": "#67000d"
     },
@@ -516,7 +516,7 @@
       "dem_candidate": "Jared Polis",
       "rep_candidate": "Walker Stapleton",
       "margin": 17320,
-      "margin_pct": 26.61912519595488,
+      "margin_pct": 25.63419471331735,
       "winner": "REP",
       "color": "#cb181d"
     },
@@ -529,9 +529,9 @@
       "dem_candidate": "Jared Polis",
       "rep_candidate": "Walker Stapleton",
       "margin": 60,
-      "margin_pct": 10.380622837370241,
+      "margin_pct": 9.966777408637874,
       "winner": "REP",
-      "color": "#ef3b2c"
+      "color": "#f7634b"
     },
     {
       "county": "Moffat",
@@ -542,7 +542,7 @@
       "dem_candidate": "Jared Polis",
       "rep_candidate": "Walker Stapleton",
       "margin": 3282,
-      "margin_pct": 63.43254735214534,
+      "margin_pct": 61.037753394085925,
       "winner": "REP",
       "color": "#67000d"
     },
@@ -555,7 +555,7 @@
       "dem_candidate": "Jared Polis",
       "rep_candidate": "Walker Stapleton",
       "margin": 2530,
-      "margin_pct": 22.318278052223008,
+      "margin_pct": 21.598087758238005,
       "winner": "REP",
       "color": "#cb181d"
     },
@@ -568,7 +568,7 @@
       "dem_candidate": "Jared Polis",
       "rep_candidate": "Walker Stapleton",
       "margin": 6611,
-      "margin_pct": 36.08427487582556,
+      "margin_pct": 34.910492686275546,
       "winner": "REP",
       "color": "#a50f15"
     },
@@ -581,7 +581,7 @@
       "dem_candidate": "Jared Polis",
       "rep_candidate": "Walker Stapleton",
       "margin": 4485,
-      "margin_pct": 44.08728988498968,
+      "margin_pct": 42.18000564281012,
       "winner": "REP",
       "color": "#67000d"
     },
@@ -594,9 +594,9 @@
       "dem_candidate": "Jared Polis",
       "rep_candidate": "Walker Stapleton",
       "margin": 1163,
-      "margin_pct": 16.640434969237372,
+      "margin_pct": 15.635923635385856,
       "winner": "REP",
-      "color": "#ef3b2c"
+      "color": "#e93a2d"
     },
     {
       "county": "Ouray",
@@ -607,9 +607,9 @@
       "dem_candidate": "Jared Polis",
       "rep_candidate": "Walker Stapleton",
       "margin": -631,
-      "margin_pct": -20.32206119162641,
+      "margin_pct": -19.76817042606516,
       "winner": "DEM",
-      "color": "#3182bd"
+      "color": "#3f8fc9"
     },
     {
       "county": "Park",
@@ -620,9 +620,9 @@
       "dem_candidate": "Jared Polis",
       "rep_candidate": "Walker Stapleton",
       "margin": 1807,
-      "margin_pct": 19.863691326811036,
+      "margin_pct": 18.977105650073515,
       "winner": "REP",
-      "color": "#ef3b2c"
+      "color": "#e93a2d"
     },
     {
       "county": "Phillips",
@@ -633,7 +633,7 @@
       "dem_candidate": "Jared Polis",
       "rep_candidate": "Walker Stapleton",
       "margin": 1186,
-      "margin_pct": 59.898989898989896,
+      "margin_pct": 57.68482490272373,
       "winner": "REP",
       "color": "#67000d"
     },
@@ -646,7 +646,7 @@
       "dem_candidate": "Jared Polis",
       "rep_candidate": "Walker Stapleton",
       "margin": -4890,
-      "margin_pct": -50.94811419045635,
+      "margin_pct": -49.745676500508644,
       "winner": "DEM",
       "color": "#08306b"
     },
@@ -659,7 +659,7 @@
       "dem_candidate": "Jared Polis",
       "rep_candidate": "Walker Stapleton",
       "margin": 1808,
-      "margin_pct": 45.336008024072214,
+      "margin_pct": 43.566265060240966,
       "winner": "REP",
       "color": "#67000d"
     },
@@ -672,9 +672,9 @@
       "dem_candidate": "Jared Polis",
       "rep_candidate": "Walker Stapleton",
       "margin": -4129,
-      "margin_pct": -6.531264335089134,
+      "margin_pct": -6.2131335018658955,
       "winner": "DEM",
-      "color": "#9ecae1"
+      "color": "#5b9fd0"
     },
     {
       "county": "Rio Blanco",
@@ -685,7 +685,7 @@
       "dem_candidate": "Jared Polis",
       "rep_candidate": "Walker Stapleton",
       "margin": 1985,
-      "margin_pct": 67.03816278284364,
+      "margin_pct": 65.01801506714708,
       "winner": "REP",
       "color": "#67000d"
     },
@@ -698,9 +698,9 @@
       "dem_candidate": "Jared Polis",
       "rep_candidate": "Walker Stapleton",
       "margin": 883,
-      "margin_pct": 18.759294667516464,
+      "margin_pct": 17.907118231596026,
       "winner": "REP",
-      "color": "#ef3b2c"
+      "color": "#e93a2d"
     },
     {
       "county": "Routt",
@@ -711,9 +711,9 @@
       "dem_candidate": "Jared Polis",
       "rep_candidate": "Walker Stapleton",
       "margin": -3376,
-      "margin_pct": -26.06949806949807,
+      "margin_pct": -25.275136632477352,
       "winner": "DEM",
-      "color": "#3182bd"
+      "color": "#2876b5"
     },
     {
       "county": "Saguache",
@@ -724,9 +724,9 @@
       "dem_candidate": "Jared Polis",
       "rep_candidate": "Walker Stapleton",
       "margin": -515,
-      "margin_pct": -20.251671254423908,
+      "margin_pct": -19.288389513108616,
       "winner": "DEM",
-      "color": "#3182bd"
+      "color": "#3f8fc9"
     },
     {
       "county": "San Juan",
@@ -737,9 +737,9 @@
       "dem_candidate": "Jared Polis",
       "rep_candidate": "Walker Stapleton",
       "margin": -104,
-      "margin_pct": -23.74429223744292,
+      "margin_pct": -23.11111111111111,
       "winner": "DEM",
-      "color": "#3182bd"
+      "color": "#2876b5"
     },
     {
       "county": "San Miguel",
@@ -750,7 +750,7 @@
       "dem_candidate": "Jared Polis",
       "rep_candidate": "Walker Stapleton",
       "margin": -2124,
-      "margin_pct": -53.50125944584383,
+      "margin_pct": -51.995104039167686,
       "winner": "DEM",
       "color": "#08306b"
     },
@@ -763,7 +763,7 @@
       "dem_candidate": "Jared Polis",
       "rep_candidate": "Walker Stapleton",
       "margin": 569,
-      "margin_pct": 49.521322889469104,
+      "margin_pct": 47.06368899917287,
       "winner": "REP",
       "color": "#67000d"
     },
@@ -776,7 +776,7 @@
       "dem_candidate": "Jared Polis",
       "rep_candidate": "Walker Stapleton",
       "margin": -5256,
-      "margin_pct": -38.247707757240576,
+      "margin_pct": -36.93864642631246,
       "winner": "DEM",
       "color": "#08519c"
     },
@@ -789,7 +789,7 @@
       "dem_candidate": "Jared Polis",
       "rep_candidate": "Walker Stapleton",
       "margin": 4423,
-      "margin_pct": 35.68374344493748,
+      "margin_pct": 34.350730040385216,
       "winner": "REP",
       "color": "#a50f15"
     },
@@ -802,7 +802,7 @@
       "dem_candidate": "Jared Polis",
       "rep_candidate": "Walker Stapleton",
       "margin": 1710,
-      "margin_pct": 74.41253263707573,
+      "margin_pct": 71.57806613645877,
       "winner": "REP",
       "color": "#67000d"
     },
@@ -815,7 +815,7 @@
       "dem_candidate": "Jared Polis",
       "rep_candidate": "Walker Stapleton",
       "margin": 26233,
-      "margin_pct": 21.945139243259522,
+      "margin_pct": 20.924129789745717,
       "winner": "REP",
       "color": "#cb181d"
     },
@@ -828,7 +828,7 @@
       "dem_candidate": "Jared Polis",
       "rep_candidate": "Walker Stapleton",
       "margin": 2567,
-      "margin_pct": 64.8068669527897,
+      "margin_pct": 62.579229644076065,
       "winner": "REP",
       "color": "#67000d"
     }

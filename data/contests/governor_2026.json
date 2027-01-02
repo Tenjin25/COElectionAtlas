@@ -3,6 +3,7 @@
     "year": 2026,
     "contest_type": "governor",
     "geography": "county",
+    "margin_basis": "total_votes",
     "status": "certified",
     "certification_date": "2026-11-27",
     "source": "Colorado Political Data precinct export of Colorado Secretary of State county Clarity results",
@@ -21,7 +22,7 @@
       "dem_candidate": "Phil Weiser",
       "rep_candidate": "Victor Marx",
       "margin": -66148,
-      "margin_pct": -35.522952333899,
+      "margin_pct": -33.4562375135928,
       "winner": "DEM",
       "color": "#08519c"
     },
@@ -34,9 +35,9 @@
       "dem_candidate": "Phil Weiser",
       "rep_candidate": "Victor Marx",
       "margin": -702,
-      "margin_pct": -12.066002062564456,
+      "margin_pct": -11.45374449339207,
       "winner": "DEM",
-      "color": "#6baed6"
+      "color": "#3f8fc9"
     },
     {
       "county": "Arapahoe",
@@ -47,7 +48,7 @@
       "dem_candidate": "Phil Weiser",
       "rep_candidate": "Victor Marx",
       "margin": -107291,
-      "margin_pct": -42.66671438740491,
+      "margin_pct": -40.132489470416175,
       "winner": "DEM",
       "color": "#08306b"
     },
@@ -60,9 +61,9 @@
       "dem_candidate": "Phil Weiser",
       "rep_candidate": "Victor Marx",
       "margin": 43,
-      "margin_pct": 0.5988023952095809,
+      "margin_pct": 0.5729513657561626,
       "winner": "REP",
-      "color": "#fee8c8"
+      "color": "#f4c9c5"
     },
     {
       "county": "Baca",
@@ -73,7 +74,7 @@
       "dem_candidate": "Phil Weiser",
       "rep_candidate": "Victor Marx",
       "margin": 943,
-      "margin_pct": 63.41627437794216,
+      "margin_pct": 59.34550031466331,
       "winner": "REP",
       "color": "#67000d"
     },
@@ -86,9 +87,9 @@
       "dem_candidate": "Phil Weiser",
       "rep_candidate": "Victor Marx",
       "margin": 498,
-      "margin_pct": 32.549019607843135,
+      "margin_pct": 29.94588093806374,
       "winner": "REP",
-      "color": "#a50f15"
+      "color": "#cb181d"
     },
     {
       "county": "Boulder",
@@ -99,7 +100,7 @@
       "dem_candidate": "Phil Weiser",
       "rep_candidate": "Victor Marx",
       "margin": -116440,
-      "margin_pct": -70.08378274268104,
+      "margin_pct": -67.2034167315961,
       "winner": "DEM",
       "color": "#08306b"
     },
@@ -112,7 +113,7 @@
       "dem_candidate": "Phil Weiser",
       "rep_candidate": "Victor Marx",
       "margin": -17620,
-      "margin_pct": -46.05331939362258,
+      "margin_pct": -43.79924929777027,
       "winner": "DEM",
       "color": "#08306b"
     },
@@ -125,9 +126,9 @@
       "dem_candidate": "Phil Weiser",
       "rep_candidate": "Victor Marx",
       "margin": -3354,
-      "margin_pct": -27.224025974025974,
+      "margin_pct": -25.987912598791258,
       "winner": "DEM",
-      "color": "#3182bd"
+      "color": "#2876b5"
     },
     {
       "county": "Cheyenne",
@@ -138,7 +139,7 @@
       "dem_candidate": "Phil Weiser",
       "rep_candidate": "Victor Marx",
       "margin": 572,
-      "margin_pct": 72.22222222222221,
+      "margin_pct": 65.44622425629291,
       "winner": "REP",
       "color": "#67000d"
     },
@@ -151,7 +152,7 @@
       "dem_candidate": "Phil Weiser",
       "rep_candidate": "Victor Marx",
       "margin": -1608,
-      "margin_pct": -34.183673469387756,
+      "margin_pct": -31.634861302380486,
       "winner": "DEM",
       "color": "#08519c"
     },
@@ -164,7 +165,7 @@
       "dem_candidate": "Phil Weiser",
       "rep_candidate": "Victor Marx",
       "margin": 116,
-      "margin_pct": 3.5151515151515147,
+      "margin_pct": 3.327596098680436,
       "winner": "REP",
       "color": "#fcae91"
     },
@@ -177,7 +178,7 @@
       "dem_candidate": "Phil Weiser",
       "rep_candidate": "Victor Marx",
       "margin": -642,
-      "margin_pct": -37.0242214532872,
+      "margin_pct": -34.59051724137931,
       "winner": "DEM",
       "color": "#08519c"
     },
@@ -190,7 +191,7 @@
       "dem_candidate": "Phil Weiser",
       "rep_candidate": "Victor Marx",
       "margin": 560,
-      "margin_pct": 45.088566827697264,
+      "margin_pct": 41.75988068605518,
       "winner": "REP",
       "color": "#67000d"
     },
@@ -203,9 +204,9 @@
       "dem_candidate": "Phil Weiser",
       "rep_candidate": "Victor Marx",
       "margin": 922,
-      "margin_pct": 30.753835890593727,
+      "margin_pct": 28.930028239723875,
       "winner": "REP",
-      "color": "#a50f15"
+      "color": "#cb181d"
     },
     {
       "county": "Delta",
@@ -216,7 +217,7 @@
       "dem_candidate": "Phil Weiser",
       "rep_candidate": "Victor Marx",
       "margin": 3822,
-      "margin_pct": 24.824629773967263,
+      "margin_pct": 23.573675445630048,
       "winner": "REP",
       "color": "#cb181d"
     },
@@ -229,7 +230,7 @@
       "dem_candidate": "Phil Weiser",
       "rep_candidate": "Victor Marx",
       "margin": -222989,
-      "margin_pct": -75.54314132684692,
+      "margin_pct": -72.55449990238823,
       "winner": "DEM",
       "color": "#08306b"
     },
@@ -242,7 +243,7 @@
       "dem_candidate": "Phil Weiser",
       "rep_candidate": "Victor Marx",
       "margin": 563,
-      "margin_pct": 48.24335904027421,
+      "margin_pct": 45.95918367346939,
       "winner": "REP",
       "color": "#67000d"
     },
@@ -255,9 +256,9 @@
       "dem_candidate": "Phil Weiser",
       "rep_candidate": "Victor Marx",
       "margin": -17808,
-      "margin_pct": -9.257930690289779,
+      "margin_pct": -8.6545330838578,
       "winner": "DEM",
-      "color": "#9ecae1"
+      "color": "#5b9fd0"
     },
     {
       "county": "Eagle",
@@ -268,9 +269,9 @@
       "dem_candidate": "Phil Weiser",
       "rep_candidate": "Victor Marx",
       "margin": -8983,
-      "margin_pct": -40.08299495783321,
+      "margin_pct": -38.397093396024786,
       "winner": "DEM",
-      "color": "#08306b"
+      "color": "#08519c"
     },
     {
       "county": "El Paso",
@@ -281,9 +282,9 @@
       "dem_candidate": "Phil Weiser",
       "rep_candidate": "Victor Marx",
       "margin": -17670,
-      "margin_pct": -5.99230868359118,
+      "margin_pct": -5.60546651947162,
       "winner": "DEM",
-      "color": "#9ecae1"
+      "color": "#5b9fd0"
     },
     {
       "county": "Elbert",
@@ -294,9 +295,9 @@
       "dem_candidate": "Phil Weiser",
       "rep_candidate": "Victor Marx",
       "margin": 6270,
-      "margin_pct": 40.64039408866995,
+      "margin_pct": 36.324662534036264,
       "winner": "REP",
-      "color": "#67000d"
+      "color": "#a50f15"
     },
     {
       "county": "Fremont",
@@ -307,7 +308,7 @@
       "dem_candidate": "Phil Weiser",
       "rep_candidate": "Victor Marx",
       "margin": 5448,
-      "margin_pct": 28.502668201318404,
+      "margin_pct": 27.035879112699124,
       "winner": "REP",
       "color": "#cb181d"
     },
@@ -320,9 +321,9 @@
       "dem_candidate": "Phil Weiser",
       "rep_candidate": "Victor Marx",
       "margin": -4595,
-      "margin_pct": -18.936740160725325,
+      "margin_pct": -18.10694723568586,
       "winner": "DEM",
-      "color": "#6baed6"
+      "color": "#3f8fc9"
     },
     {
       "county": "Gilpin",
@@ -333,9 +334,9 @@
       "dem_candidate": "Phil Weiser",
       "rep_candidate": "Victor Marx",
       "margin": -848,
-      "margin_pct": -26.40099626400996,
+      "margin_pct": -24.325874928284566,
       "winner": "DEM",
-      "color": "#3182bd"
+      "color": "#2876b5"
     },
     {
       "county": "Grand",
@@ -346,9 +347,9 @@
       "dem_candidate": "Phil Weiser",
       "rep_candidate": "Victor Marx",
       "margin": -941,
-      "margin_pct": -11.443512100206737,
+      "margin_pct": -10.693181818181818,
       "winner": "DEM",
-      "color": "#6baed6"
+      "color": "#3f8fc9"
     },
     {
       "county": "Gunnison",
@@ -359,7 +360,7 @@
       "dem_candidate": "Phil Weiser",
       "rep_candidate": "Victor Marx",
       "margin": -3951,
-      "margin_pct": -44.26890756302521,
+      "margin_pct": -41.92487266553481,
       "winner": "DEM",
       "color": "#08306b"
     },
@@ -372,7 +373,7 @@
       "dem_candidate": "Phil Weiser",
       "rep_candidate": "Victor Marx",
       "margin": 10,
-      "margin_pct": 2.1459227467811157,
+      "margin_pct": 2.0,
       "winner": "REP",
       "color": "#fcae91"
     },
@@ -385,9 +386,9 @@
       "dem_candidate": "Phil Weiser",
       "rep_candidate": "Victor Marx",
       "margin": -150,
-      "margin_pct": -4.23968343697004,
+      "margin_pct": -3.9819485001327317,
       "winner": "DEM",
-      "color": "#c6dbef"
+      "color": "#9ecae1"
     },
     {
       "county": "Jackson",
@@ -398,7 +399,7 @@
       "dem_candidate": "Phil Weiser",
       "rep_candidate": "Victor Marx",
       "margin": 301,
-      "margin_pct": 51.27768313458262,
+      "margin_pct": 46.957878315132604,
       "winner": "REP",
       "color": "#67000d"
     },
@@ -411,7 +412,7 @@
       "dem_candidate": "Phil Weiser",
       "rep_candidate": "Victor Marx",
       "margin": -110736,
-      "margin_pct": -38.30926665236735,
+      "margin_pct": -35.90335507800848,
       "winner": "DEM",
       "color": "#08519c"
     },
@@ -424,7 +425,7 @@
       "dem_candidate": "Phil Weiser",
       "rep_candidate": "Victor Marx",
       "margin": 469,
-      "margin_pct": 75.28089887640449,
+      "margin_pct": 67.8726483357453,
       "winner": "REP",
       "color": "#67000d"
     },
@@ -437,7 +438,7 @@
       "dem_candidate": "Phil Weiser",
       "rep_candidate": "Victor Marx",
       "margin": 1561,
-      "margin_pct": 59.24098671726755,
+      "margin_pct": 53.6426116838488,
       "winner": "REP",
       "color": "#67000d"
     },
@@ -450,7 +451,7 @@
       "dem_candidate": "Phil Weiser",
       "rep_candidate": "Victor Marx",
       "margin": -9530,
-      "margin_pct": -33.044382801664355,
+      "margin_pct": -31.785738109532385,
       "winner": "DEM",
       "color": "#08519c"
     },
@@ -463,7 +464,7 @@
       "dem_candidate": "Phil Weiser",
       "rep_candidate": "Victor Marx",
       "margin": -1074,
-      "margin_pct": -34.2911877394636,
+      "margin_pct": -31.973801726704377,
       "winner": "DEM",
       "color": "#08519c"
     },
@@ -476,7 +477,7 @@
       "dem_candidate": "Phil Weiser",
       "rep_candidate": "Victor Marx",
       "margin": -64182,
-      "margin_pct": -35.044172408897815,
+      "margin_pct": -33.121919752290026,
       "winner": "DEM",
       "color": "#08519c"
     },
@@ -489,7 +490,7 @@
       "dem_candidate": "Phil Weiser",
       "rep_candidate": "Victor Marx",
       "margin": 16,
-      "margin_pct": 0.2588996763754045,
+      "margin_pct": 0.24382810118866197,
       "winner": "REP",
       "color": "#f7f7f7"
     },
@@ -502,7 +503,7 @@
       "dem_candidate": "Phil Weiser",
       "rep_candidate": "Victor Marx",
       "margin": 833,
-      "margin_pct": 49.97000599880024,
+      "margin_pct": 42.435048395313295,
       "winner": "REP",
       "color": "#67000d"
     },
@@ -515,7 +516,7 @@
       "dem_candidate": "Phil Weiser",
       "rep_candidate": "Victor Marx",
       "margin": 3319,
-      "margin_pct": 45.78562560353152,
+      "margin_pct": 42.53492246571831,
       "winner": "REP",
       "color": "#67000d"
     },
@@ -528,9 +529,9 @@
       "dem_candidate": "Phil Weiser",
       "rep_candidate": "Victor Marx",
       "margin": 7715,
-      "margin_pct": 10.656224533488032,
+      "margin_pct": 10.116838668222767,
       "winner": "REP",
-      "color": "#ef3b2c"
+      "color": "#e93a2d"
     },
     {
       "county": "Mineral",
@@ -541,7 +542,7 @@
       "dem_candidate": "Phil Weiser",
       "rep_candidate": "Victor Marx",
       "margin": 14,
-      "margin_pct": 2.3890784982935154,
+      "margin_pct": 2.19435736677116,
       "winner": "REP",
       "color": "#fcae91"
     },
@@ -554,7 +555,7 @@
       "dem_candidate": "Phil Weiser",
       "rep_candidate": "Victor Marx",
       "margin": 2530,
-      "margin_pct": 51.71708912510221,
+      "margin_pct": 47.65492559804107,
       "winner": "REP",
       "color": "#67000d"
     },
@@ -567,9 +568,9 @@
       "dem_candidate": "Phil Weiser",
       "rep_candidate": "Victor Marx",
       "margin": 1107,
-      "margin_pct": 9.228845352230096,
+      "margin_pct": 8.808084022915342,
       "winner": "REP",
-      "color": "#fb6a4a"
+      "color": "#f7634b"
     },
     {
       "county": "Montrose",
@@ -580,9 +581,9 @@
       "dem_candidate": "Phil Weiser",
       "rep_candidate": "Victor Marx",
       "margin": 4103,
-      "margin_pct": 20.109787776307407,
+      "margin_pct": 19.243035362536347,
       "winner": "REP",
-      "color": "#cb181d"
+      "color": "#e93a2d"
     },
     {
       "county": "Morgan",
@@ -593,7 +594,7 @@
       "dem_candidate": "Phil Weiser",
       "rep_candidate": "Victor Marx",
       "margin": 2687,
-      "margin_pct": 28.630793819925415,
+      "margin_pct": 26.35605689063266,
       "winner": "REP",
       "color": "#cb181d"
     },
@@ -606,9 +607,9 @@
       "dem_candidate": "Phil Weiser",
       "rep_candidate": "Victor Marx",
       "margin": 1256,
-      "margin_pct": 18.74067442554461,
+      "margin_pct": 17.655327523193705,
       "winner": "REP",
-      "color": "#ef3b2c"
+      "color": "#e93a2d"
     },
     {
       "county": "Ouray",
@@ -619,9 +620,9 @@
       "dem_candidate": "Phil Weiser",
       "rep_candidate": "Victor Marx",
       "margin": -1059,
-      "margin_pct": -31.192930780559646,
+      "margin_pct": -29.9660441426146,
       "winner": "DEM",
-      "color": "#08519c"
+      "color": "#2876b5"
     },
     {
       "county": "Park",
@@ -632,7 +633,7 @@
       "dem_candidate": "Phil Weiser",
       "rep_candidate": "Victor Marx",
       "margin": 301,
-      "margin_pct": 3.3552558243228177,
+      "margin_pct": 3.076765818256159,
       "winner": "REP",
       "color": "#fcae91"
     },
@@ -645,7 +646,7 @@
       "dem_candidate": "Phil Weiser",
       "rep_candidate": "Victor Marx",
       "margin": 869,
-      "margin_pct": 49.685534591194966,
+      "margin_pct": 45.40229885057471,
       "winner": "REP",
       "color": "#67000d"
     },
@@ -658,7 +659,7 @@
       "dem_candidate": "Phil Weiser",
       "rep_candidate": "Victor Marx",
       "margin": -5098,
-      "margin_pct": -57.7742520398912,
+      "margin_pct": -56.08360836083608,
       "winner": "DEM",
       "color": "#08306b"
     },
@@ -671,7 +672,7 @@
       "dem_candidate": "Phil Weiser",
       "rep_candidate": "Victor Marx",
       "margin": 1292,
-      "margin_pct": 34.69387755102041,
+      "margin_pct": 32.364729458917836,
       "winner": "REP",
       "color": "#a50f15"
     },
@@ -684,9 +685,9 @@
       "dem_candidate": "Phil Weiser",
       "rep_candidate": "Victor Marx",
       "margin": -6370,
-      "margin_pct": -9.792166266986412,
+      "margin_pct": -9.288015980636601,
       "winner": "DEM",
-      "color": "#9ecae1"
+      "color": "#5b9fd0"
     },
     {
       "county": "Rio Blanco",
@@ -697,7 +698,7 @@
       "dem_candidate": "Phil Weiser",
       "rep_candidate": "Victor Marx",
       "margin": 1717,
-      "margin_pct": 62.36832546313112,
+      "margin_pct": 58.902229845626074,
       "winner": "REP",
       "color": "#67000d"
     },
@@ -710,9 +711,9 @@
       "dem_candidate": "Phil Weiser",
       "rep_candidate": "Victor Marx",
       "margin": 294,
-      "margin_pct": 6.422018348623854,
+      "margin_pct": 6.065607592325149,
       "winner": "REP",
-      "color": "#fb6a4a"
+      "color": "#f7634b"
     },
     {
       "county": "Routt",
@@ -723,9 +724,9 @@
       "dem_candidate": "Phil Weiser",
       "rep_candidate": "Victor Marx",
       "margin": -5458,
-      "margin_pct": -42.2184405940594,
+      "margin_pct": -39.84523288071251,
       "winner": "DEM",
-      "color": "#08306b"
+      "color": "#08519c"
     },
     {
       "county": "Saguache",
@@ -736,9 +737,9 @@
       "dem_candidate": "Phil Weiser",
       "rep_candidate": "Victor Marx",
       "margin": -633,
-      "margin_pct": -23.788049605411498,
+      "margin_pct": -22.494669509594882,
       "winner": "DEM",
-      "color": "#3182bd"
+      "color": "#2876b5"
     },
     {
       "county": "San Juan",
@@ -749,7 +750,7 @@
       "dem_candidate": "Phil Weiser",
       "rep_candidate": "Victor Marx",
       "margin": -250,
-      "margin_pct": -45.78754578754579,
+      "margin_pct": -43.47826086956522,
       "winner": "DEM",
       "color": "#08306b"
     },
@@ -762,7 +763,7 @@
       "dem_candidate": "Phil Weiser",
       "rep_candidate": "Victor Marx",
       "margin": -2307,
-      "margin_pct": -58.7172308475439,
+      "margin_pct": -56.392080175996085,
       "winner": "DEM",
       "color": "#08306b"
     },
@@ -775,7 +776,7 @@
       "dem_candidate": "Phil Weiser",
       "rep_candidate": "Victor Marx",
       "margin": 469,
-      "margin_pct": 47.80835881753313,
+      "margin_pct": 43.627906976744185,
       "winner": "REP",
       "color": "#67000d"
     },
@@ -788,7 +789,7 @@
       "dem_candidate": "Phil Weiser",
       "rep_candidate": "Victor Marx",
       "margin": -7596,
-      "margin_pct": -54.8051948051948,
+      "margin_pct": -52.127367554213556,
       "winner": "DEM",
       "color": "#08306b"
     },
@@ -801,7 +802,7 @@
       "dem_candidate": "Phil Weiser",
       "rep_candidate": "Victor Marx",
       "margin": 3281,
-      "margin_pct": 25.49141480848419,
+      "margin_pct": 23.96990064289889,
       "winner": "REP",
       "color": "#cb181d"
     },
@@ -814,7 +815,7 @@
       "dem_candidate": "Phil Weiser",
       "rep_candidate": "Victor Marx",
       "margin": 1242,
-      "margin_pct": 64.08668730650155,
+      "margin_pct": 55.42168674698795,
       "winner": "REP",
       "color": "#67000d"
     },
@@ -827,7 +828,7 @@
       "dem_candidate": "Phil Weiser",
       "rep_candidate": "Victor Marx",
       "margin": 445,
-      "margin_pct": 0.3215434083601286,
+      "margin_pct": 0.2993186297260394,
       "winner": "REP",
       "color": "#f7f7f7"
     },
@@ -840,7 +841,7 @@
       "dem_candidate": "Phil Weiser",
       "rep_candidate": "Victor Marx",
       "margin": 1775,
-      "margin_pct": 52.686257049569605,
+      "margin_pct": 47.676604888530754,
       "winner": "REP",
       "color": "#67000d"
     }

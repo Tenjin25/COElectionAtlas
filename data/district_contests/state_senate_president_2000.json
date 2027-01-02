@@ -17,7 +17,7 @@
         "dem_candidate": "Al Gore and Joe Lieberman",
         "rep_candidate": "George W. Bush and Dick Cheney",
         "margin": 23434.754792610544,
-        "margin_pct": 29.162798012688256,
+        "margin_pct": 27.690984563350668,
         "winner": "REP",
         "color": "#cb181d"
       },
@@ -29,7 +29,7 @@
         "dem_candidate": "Al Gore and Joe Lieberman",
         "rep_candidate": "George W. Bush and Dick Cheney",
         "margin": 5136.560970088064,
-        "margin_pct": 34.82180470132277,
+        "margin_pct": 33.552913888083495,
         "winner": "REP",
         "color": "#a50f15"
       },
@@ -41,9 +41,9 @@
         "dem_candidate": "Al Gore and Joe Lieberman",
         "rep_candidate": "George W. Bush and Dick Cheney",
         "margin": -6061,
-        "margin_pct": -11.720003867349899,
+        "margin_pct": -11.235309383457531,
         "winner": "DEM",
-        "color": "#6baed6"
+        "color": "#3f8fc9"
       },
       "4": {
         "dem_votes": 83203.51082057031,
@@ -53,9 +53,9 @@
         "dem_candidate": "Al Gore and Joe Lieberman",
         "rep_candidate": "George W. Bush and Dick Cheney",
         "margin": 40649.86213733943,
-        "margin_pct": 19.63221960822549,
+        "margin_pct": 18.533515178539858,
         "winner": "REP",
-        "color": "#ef3b2c"
+        "color": "#e93a2d"
       },
       "5": {
         "dem_votes": 12955.282525538409,
@@ -65,9 +65,9 @@
         "dem_candidate": "Al Gore and Joe Lieberman",
         "rep_candidate": "George W. Bush and Dick Cheney",
         "margin": 4667.802460864208,
-        "margin_pct": 15.26504794293353,
+        "margin_pct": 13.566579209744182,
         "winner": "REP",
-        "color": "#ef3b2c"
+        "color": "#e93a2d"
       },
       "6": {
         "dem_votes": 26105.691202048194,
@@ -77,9 +77,9 @@
         "dem_candidate": "Al Gore and Joe Lieberman",
         "rep_candidate": "George W. Bush and Dick Cheney",
         "margin": 13330.273331032371,
-        "margin_pct": 20.338627673526506,
+        "margin_pct": 18.482801060097703,
         "winner": "REP",
-        "color": "#cb181d"
+        "color": "#e93a2d"
       },
       "7": {
         "dem_votes": 16013.283926741373,
@@ -89,7 +89,7 @@
         "dem_candidate": "Al Gore and Joe Lieberman",
         "rep_candidate": "George W. Bush and Dick Cheney",
         "margin": 17789.037468687173,
-        "margin_pct": 35.70976876350501,
+        "margin_pct": 33.447481457317664,
         "winner": "REP",
         "color": "#a50f15"
       },
@@ -101,9 +101,9 @@
         "dem_candidate": "Al Gore and Joe Lieberman",
         "rep_candidate": "George W. Bush and Dick Cheney",
         "margin": 8116.197584580641,
-        "margin_pct": 12.714295292160374,
+        "margin_pct": 11.519435889857164,
         "winner": "REP",
-        "color": "#ef3b2c"
+        "color": "#e93a2d"
       },
       "9": {
         "dem_votes": 6563.1928644838035,
@@ -113,7 +113,7 @@
         "dem_candidate": "Al Gore and Joe Lieberman",
         "rep_candidate": "George W. Bush and Dick Cheney",
         "margin": 7061.918631755377,
-        "margin_pct": 34.98024651091834,
+        "margin_pct": 33.12213272762593,
         "winner": "REP",
         "color": "#a50f15"
       },
@@ -125,7 +125,7 @@
         "dem_candidate": "Al Gore and Joe Lieberman",
         "rep_candidate": "George W. Bush and Dick Cheney",
         "margin": 1812.3458466600043,
-        "margin_pct": 34.980246510918334,
+        "margin_pct": 33.12213272762594,
         "winner": "REP",
         "color": "#a50f15"
       },
@@ -137,7 +137,7 @@
         "dem_candidate": "Al Gore and Joe Lieberman",
         "rep_candidate": "George W. Bush and Dick Cheney",
         "margin": 3345.6781987237086,
-        "margin_pct": 34.980246510918334,
+        "margin_pct": 33.12213272762593,
         "winner": "REP",
         "color": "#a50f15"
       },
@@ -149,7 +149,7 @@
         "dem_candidate": "Al Gore and Joe Lieberman",
         "rep_candidate": "George W. Bush and Dick Cheney",
         "margin": 11202.5249519174,
-        "margin_pct": 34.98127052341661,
+        "margin_pct": 33.12303650357484,
         "winner": "REP",
         "color": "#a50f15"
       },
@@ -161,7 +161,7 @@
         "dem_candidate": "Al Gore and Joe Lieberman",
         "rep_candidate": "George W. Bush and Dick Cheney",
         "margin": 221.54954707981506,
-        "margin_pct": 3.7291168757646953,
+        "margin_pct": 3.515955289990782,
         "winner": "REP",
         "color": "#fcae91"
       },
@@ -173,9 +173,9 @@
         "dem_candidate": "Al Gore and Joe Lieberman",
         "rep_candidate": "George W. Bush and Dick Cheney",
         "margin": 417.5284250645668,
-        "margin_pct": 15.093470004793335,
+        "margin_pct": 13.813408471616459,
         "winner": "REP",
-        "color": "#ef3b2c"
+        "color": "#e93a2d"
       },
       "15": {
         "dem_votes": 93987.555493969,
@@ -185,9 +185,9 @@
         "dem_candidate": "Al Gore and Joe Lieberman",
         "rep_candidate": "George W. Bush and Dick Cheney",
         "margin": 1545.362014084385,
-        "margin_pct": 0.8154063725178095,
+        "margin_pct": 0.7269977542587297,
         "winner": "REP",
-        "color": "#fee8c8"
+        "color": "#f4c9c5"
       },
       "16": {
         "dem_votes": 5090.929698530392,
@@ -197,9 +197,9 @@
         "dem_candidate": "Al Gore and Joe Lieberman",
         "rep_candidate": "George W. Bush and Dick Cheney",
         "margin": 952.4884088819381,
-        "margin_pct": 8.554505620648635,
+        "margin_pct": 8.07106209877569,
         "winner": "REP",
-        "color": "#fb6a4a"
+        "color": "#f7634b"
       },
       "17": {
         "dem_votes": 8453.620518882377,
@@ -209,9 +209,9 @@
         "dem_candidate": "Al Gore and Joe Lieberman",
         "rep_candidate": "George W. Bush and Dick Cheney",
         "margin": -2210.776651968288,
-        "margin_pct": -15.042915043599969,
+        "margin_pct": -13.04186565336063,
         "winner": "DEM",
-        "color": "#6baed6"
+        "color": "#3f8fc9"
       },
       "18": {
         "dem_votes": 9827.6685341986,
@@ -221,9 +221,9 @@
         "dem_candidate": "Al Gore and Joe Lieberman",
         "rep_candidate": "George W. Bush and Dick Cheney",
         "margin": -2683.6052425379776,
-        "margin_pct": -15.812206261997755,
+        "margin_pct": -13.686562674573507,
         "winner": "DEM",
-        "color": "#6baed6"
+        "color": "#3f8fc9"
       },
       "19": {
         "dem_votes": 7251.2479852138895,
@@ -233,9 +233,9 @@
         "dem_candidate": "Al Gore and Joe Lieberman",
         "rep_candidate": "George W. Bush and Dick Cheney",
         "margin": 1363.1298143290478,
-        "margin_pct": 8.591717924159653,
+        "margin_pct": 8.067138289866234,
         "winner": "REP",
-        "color": "#fb6a4a"
+        "color": "#f7634b"
       },
       "20": {
         "dem_votes": 33005.34641575089,
@@ -245,9 +245,9 @@
         "dem_candidate": "Al Gore and Joe Lieberman",
         "rep_candidate": "George W. Bush and Dick Cheney",
         "margin": 6175.4970295882595,
-        "margin_pct": 8.554956344796624,
+        "margin_pct": 8.032174154274012,
         "winner": "REP",
-        "color": "#fb6a4a"
+        "color": "#f7634b"
       },
       "21": {
         "dem_votes": 97836.47569624269,
@@ -257,7 +257,7 @@
         "dem_candidate": "Al Gore and Joe Lieberman",
         "rep_candidate": "George W. Bush and Dick Cheney",
         "margin": 4961.011723730742,
-        "margin_pct": 2.4726679604375374,
+        "margin_pct": 2.3414686662953037,
         "winner": "REP",
         "color": "#fcae91"
       },
@@ -269,9 +269,9 @@
         "dem_candidate": "Al Gore and Joe Lieberman",
         "rep_candidate": "George W. Bush and Dick Cheney",
         "margin": 1374.2929036679152,
-        "margin_pct": 8.560196625096944,
+        "margin_pct": 8.037106805723457,
         "winner": "REP",
-        "color": "#fb6a4a"
+        "color": "#f7634b"
       },
       "23": {
         "dem_votes": 3323.4026361383685,
@@ -281,9 +281,9 @@
         "dem_candidate": "Al Gore and Joe Lieberman",
         "rep_candidate": "George W. Bush and Dick Cheney",
         "margin": 1597.6566488981216,
-        "margin_pct": 19.37854361113298,
+        "margin_pct": 18.021699963963066,
         "winner": "REP",
-        "color": "#ef3b2c"
+        "color": "#e93a2d"
       },
       "24": {
         "dem_votes": 2937.740591261049,
@@ -293,9 +293,9 @@
         "dem_candidate": "Al Gore and Joe Lieberman",
         "rep_candidate": "George W. Bush and Dick Cheney",
         "margin": -356.6077999182803,
-        "margin_pct": -6.461605026894674,
+        "margin_pct": -6.09260838927419,
         "winner": "DEM",
-        "color": "#9ecae1"
+        "color": "#5b9fd0"
       },
       "25": {
         "dem_votes": 3147.1338084710037,
@@ -305,9 +305,9 @@
         "dem_candidate": "Al Gore and Joe Lieberman",
         "rep_candidate": "George W. Bush and Dick Cheney",
         "margin": -382.6484874734574,
-        "margin_pct": -6.472820374472555,
+        "margin_pct": -5.926681970604393,
         "winner": "DEM",
-        "color": "#9ecae1"
+        "color": "#5b9fd0"
       },
       "26": {
         "dem_votes": 12248.519657117506,
@@ -317,9 +317,9 @@
         "dem_candidate": "Al Gore and Joe Lieberman",
         "rep_candidate": "George W. Bush and Dick Cheney",
         "margin": -4509.604612589574,
-        "margin_pct": -22.562198100481233,
+        "margin_pct": -21.049453160780523,
         "winner": "DEM",
-        "color": "#3182bd"
+        "color": "#2876b5"
       },
       "27": {
         "dem_votes": 13133.71338503105,
@@ -329,9 +329,9 @@
         "dem_candidate": "Al Gore and Joe Lieberman",
         "rep_candidate": "George W. Bush and Dick Cheney",
         "margin": 2494.0357516437834,
-        "margin_pct": 8.671449686404399,
+        "margin_pct": 8.236214852874799,
         "winner": "REP",
-        "color": "#fb6a4a"
+        "color": "#f7634b"
       },
       "28": {
         "dem_votes": 13817.240921129045,
@@ -341,7 +341,7 @@
         "dem_candidate": "Al Gore and Joe Lieberman",
         "rep_candidate": "George W. Bush and Dick Cheney",
         "margin": 393.4872865848629,
-        "margin_pct": 1.4039093762948882,
+        "margin_pct": 1.3286415982773643,
         "winner": "REP",
         "color": "#fcae91"
       },
@@ -353,9 +353,9 @@
         "dem_candidate": "Al Gore and Joe Lieberman",
         "rep_candidate": "George W. Bush and Dick Cheney",
         "margin": 319.7650498941405,
-        "margin_pct": 8.326457762674245,
+        "margin_pct": 7.907036508975719,
         "winner": "REP",
-        "color": "#fb6a4a"
+        "color": "#f7634b"
       },
       "30": {
         "dem_votes": 4164.844098168289,
@@ -365,7 +365,7 @@
         "dem_candidate": "Al Gore and Joe Lieberman",
         "rep_candidate": "George W. Bush and Dick Cheney",
         "margin": 4449.935022896005,
-        "margin_pct": 34.82054945249962,
+        "margin_pct": 33.55168106260285,
         "winner": "REP",
         "color": "#a50f15"
       },
@@ -377,7 +377,7 @@
         "dem_candidate": "Al Gore and Joe Lieberman",
         "rep_candidate": "George W. Bush and Dick Cheney",
         "margin": -7557.011763332405,
-        "margin_pct": -33.417557553881316,
+        "margin_pct": -30.98646733211726,
         "winner": "DEM",
         "color": "#08519c"
       },
@@ -389,7 +389,7 @@
         "dem_candidate": "Al Gore and Joe Lieberman",
         "rep_candidate": "George W. Bush and Dick Cheney",
         "margin": -8927.087743438404,
-        "margin_pct": -33.042933890688964,
+        "margin_pct": -30.64552292750939,
         "winner": "DEM",
         "color": "#08519c"
       },
@@ -401,7 +401,7 @@
         "dem_candidate": "Al Gore and Joe Lieberman",
         "rep_candidate": "George W. Bush and Dick Cheney",
         "margin": -28821.25556437838,
-        "margin_pct": -33.4170253301571,
+        "margin_pct": -30.985991216123594,
         "winner": "DEM",
         "color": "#08519c"
       },
@@ -413,7 +413,7 @@
         "dem_candidate": "Al Gore and Joe Lieberman",
         "rep_candidate": "George W. Bush and Dick Cheney",
         "margin": -10647.33566895136,
-        "margin_pct": -33.421990397321025,
+        "margin_pct": -30.99050038353719,
         "winner": "DEM",
         "color": "#08519c"
       },
@@ -425,7 +425,7 @@
         "dem_candidate": "Al Gore and Joe Lieberman",
         "rep_candidate": "George W. Bush and Dick Cheney",
         "margin": 54862.2375339856,
-        "margin_pct": 33.29336869982373,
+        "margin_pct": 31.609369706129954,
         "winner": "REP",
         "color": "#a50f15"
       }

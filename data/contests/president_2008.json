@@ -9,9 +9,9 @@
       "dem_candidate": "Barack Obama/ Joe Biden",
       "rep_candidate": "John McCain/ Sarah Palin",
       "margin": -29469,
-      "margin_pct": -18.719865837467683,
+      "margin_pct": -18.36063326708245,
       "winner": "DEM",
-      "color": "#6baed6"
+      "color": "#3f8fc9"
     },
     {
       "county": "Alamosa",
@@ -22,9 +22,9 @@
       "dem_candidate": "Barack Obama/ Joe Biden",
       "rep_candidate": "John McCain/ Sarah Palin",
       "margin": -886,
-      "margin_pct": -14.392462638076672,
+      "margin_pct": -14.094813872096722,
       "winner": "DEM",
-      "color": "#6baed6"
+      "color": "#3f8fc9"
     },
     {
       "county": "Arapahoe",
@@ -35,9 +35,9 @@
       "dem_candidate": "Barack Obama/ Joe Biden",
       "rep_candidate": "John McCain/ Sarah Palin",
       "margin": -34356,
-      "margin_pct": -13.108374158692367,
+      "margin_pct": -12.908219239844302,
       "winner": "DEM",
-      "color": "#6baed6"
+      "color": "#3f8fc9"
     },
     {
       "county": "Archuleta",
@@ -48,9 +48,9 @@
       "dem_candidate": "Barack Obama/ Joe Biden",
       "rep_candidate": "John McCain/ Sarah Palin",
       "margin": 802,
-      "margin_pct": 12.38801359283287,
+      "margin_pct": 12.10566037735849,
       "winner": "REP",
-      "color": "#ef3b2c"
+      "color": "#e93a2d"
     },
     {
       "county": "Baca",
@@ -61,7 +61,7 @@
       "dem_candidate": "Barack Obama/ Joe Biden",
       "rep_candidate": "John McCain/ Sarah Palin",
       "margin": 1036,
-      "margin_pct": 49.146110056926,
+      "margin_pct": 47.632183908045974,
       "winner": "REP",
       "color": "#67000d"
     },
@@ -74,9 +74,9 @@
       "dem_candidate": "Barack Obama/ Joe Biden",
       "rep_candidate": "John McCain/ Sarah Palin",
       "margin": 278,
-      "margin_pct": 14.818763326226012,
+      "margin_pct": 14.479166666666668,
       "winner": "REP",
-      "color": "#ef3b2c"
+      "color": "#e93a2d"
     },
     {
       "county": "Boulder",
@@ -87,7 +87,7 @@
       "dem_candidate": "Barack Obama/ Joe Biden",
       "rep_candidate": "John McCain/ Sarah Palin",
       "margin": -79255,
-      "margin_pct": -46.87897411024293,
+      "margin_pct": -46.14206784930398,
       "winner": "DEM",
       "color": "#08306b"
     },
@@ -100,9 +100,9 @@
       "dem_candidate": "Barack Obama/ Joe Biden",
       "rep_candidate": "John McCain/ Sarah Palin",
       "margin": -3411,
-      "margin_pct": -11.792566983578219,
+      "margin_pct": -11.581163209180728,
       "winner": "DEM",
-      "color": "#6baed6"
+      "color": "#3f8fc9"
     },
     {
       "county": "Chaffee",
@@ -113,7 +113,7 @@
       "dem_candidate": "Barack Obama/ Joe Biden",
       "rep_candidate": "John McCain/ Sarah Palin",
       "margin": 11,
-      "margin_pct": 0.11299435028248588,
+      "margin_pct": 0.1108759197661526,
       "winner": "REP",
       "color": "#f7f7f7"
     },
@@ -126,7 +126,7 @@
       "dem_candidate": "Barack Obama/ Joe Biden",
       "rep_candidate": "John McCain/ Sarah Palin",
       "margin": 692,
-      "margin_pct": 63.60294117647059,
+      "margin_pct": 62.28622862286228,
       "winner": "REP",
       "color": "#67000d"
     },
@@ -139,9 +139,9 @@
       "dem_candidate": "Barack Obama/ Joe Biden",
       "rep_candidate": "John McCain/ Sarah Palin",
       "margin": -1032,
-      "margin_pct": -18.323863636363637,
+      "margin_pct": -17.894919368822613,
       "winner": "DEM",
-      "color": "#6baed6"
+      "color": "#3f8fc9"
     },
     {
       "county": "Conejos",
@@ -152,9 +152,9 @@
       "dem_candidate": "Barack Obama/ Joe Biden",
       "rep_candidate": "John McCain/ Sarah Palin",
       "margin": -501,
-      "margin_pct": -13.159968479117415,
+      "margin_pct": -12.93236964377904,
       "winner": "DEM",
-      "color": "#6baed6"
+      "color": "#3f8fc9"
     },
     {
       "county": "Costilla",
@@ -165,7 +165,7 @@
       "dem_candidate": "Barack Obama/ Joe Biden",
       "rep_candidate": "John McCain/ Sarah Palin",
       "margin": -830,
-      "margin_pct": -50,
+      "margin_pct": -48.909840895698295,
       "winner": "DEM",
       "color": "#08306b"
     },
@@ -178,7 +178,7 @@
       "dem_candidate": "Barack Obama/ Joe Biden",
       "rep_candidate": "John McCain/ Sarah Palin",
       "margin": 424,
-      "margin_pct": 27.748691099476442,
+      "margin_pct": 27.214377406931966,
       "winner": "REP",
       "color": "#cb181d"
     },
@@ -191,7 +191,7 @@
       "dem_candidate": "Barack Obama/ Joe Biden",
       "rep_candidate": "John McCain/ Sarah Palin",
       "margin": 760,
-      "margin_pct": 29.411764705882355,
+      "margin_pct": 28.908330163560294,
       "winner": "REP",
       "color": "#cb181d"
     },
@@ -204,7 +204,7 @@
       "dem_candidate": "Barack Obama/ Joe Biden",
       "rep_candidate": "John McCain/ Sarah Palin",
       "margin": 4983,
-      "margin_pct": 32.88891822321959,
+      "margin_pct": 32.28586238175456,
       "winner": "REP",
       "color": "#a50f15"
     },
@@ -217,7 +217,7 @@
       "dem_candidate": "Barack Obama/ Joe Biden",
       "rep_candidate": "John McCain/ Sarah Palin",
       "margin": -142315,
-      "margin_pct": -53.21201425318471,
+      "margin_pct": -52.41167740201007,
       "winner": "DEM",
       "color": "#08306b"
     },
@@ -230,7 +230,7 @@
       "dem_candidate": "Barack Obama/ Joe Biden",
       "rep_candidate": "John McCain/ Sarah Palin",
       "margin": 449,
-      "margin_pct": 37.82645324347094,
+      "margin_pct": 36.89400164338537,
       "winner": "REP",
       "color": "#a50f15"
     },
@@ -243,9 +243,9 @@
       "dem_candidate": "Barack Obama/ Joe Biden",
       "rep_candidate": "John McCain/ Sarah Palin",
       "margin": 26148,
-      "margin_pct": 17.424101074179703,
+      "margin_pct": 17.22314071361292,
       "winner": "REP",
-      "color": "#ef3b2c"
+      "color": "#e93a2d"
     },
     {
       "county": "Eagle",
@@ -256,9 +256,9 @@
       "dem_candidate": "Barack Obama/ Joe Biden",
       "rep_candidate": "John McCain/ Sarah Palin",
       "margin": -5010,
-      "margin_pct": -23.441886580572714,
+      "margin_pct": -23.13232985501893,
       "winner": "DEM",
-      "color": "#3182bd"
+      "color": "#2876b5"
     },
     {
       "county": "El Paso",
@@ -269,9 +269,9 @@
       "dem_candidate": "Barack Obama/ Joe Biden",
       "rep_candidate": "John McCain/ Sarah Palin",
       "margin": 51419,
-      "margin_pct": 19.099462515368643,
+      "margin_pct": 18.822732680516154,
       "winner": "REP",
-      "color": "#ef3b2c"
+      "color": "#e93a2d"
     },
     {
       "county": "Elbert",
@@ -282,7 +282,7 @@
       "dem_candidate": "Barack Obama/ Joe Biden",
       "rep_candidate": "John McCain/ Sarah Palin",
       "margin": 5289,
-      "margin_pct": 40.914365281967974,
+      "margin_pct": 40.04997728305316,
       "winner": "REP",
       "color": "#67000d"
     },
@@ -295,7 +295,7 @@
       "dem_candidate": "Barack Obama/ Joe Biden",
       "rep_candidate": "John McCain/ Sarah Palin",
       "margin": 5824,
-      "margin_pct": 29.84829848298483,
+      "margin_pct": 29.238415583111603,
       "winner": "REP",
       "color": "#cb181d"
     },
@@ -308,7 +308,7 @@
       "dem_candidate": "Barack Obama/ Joe Biden",
       "rep_candidate": "John McCain/ Sarah Palin",
       "margin": 2,
-      "margin_pct": 0.008804366966015144,
+      "margin_pct": 0.008664760419374404,
       "winner": "REP",
       "color": "#f7f7f7"
     },
@@ -321,9 +321,9 @@
       "dem_candidate": "Barack Obama/ Joe Biden",
       "rep_candidate": "John McCain/ Sarah Palin",
       "margin": -707,
-      "margin_pct": -21.600977696303087,
+      "margin_pct": -20.985455624814485,
       "winner": "DEM",
-      "color": "#3182bd"
+      "color": "#2876b5"
     },
     {
       "county": "Grand",
@@ -334,7 +334,7 @@
       "dem_candidate": "Barack Obama/ Joe Biden",
       "rep_candidate": "John McCain/ Sarah Palin",
       "margin": 91,
-      "margin_pct": 1.1145131659522352,
+      "margin_pct": 1.0951979780960404,
       "winner": "REP",
       "color": "#fcae91"
     },
@@ -347,9 +347,9 @@
       "dem_candidate": "Barack Obama/ Joe Biden",
       "rep_candidate": "John McCain/ Sarah Palin",
       "margin": -2426,
-      "margin_pct": -27.923572744014734,
+      "margin_pct": -27.34753691804757,
       "winner": "DEM",
-      "color": "#3182bd"
+      "color": "#2876b5"
     },
     {
       "county": "Hinsdale",
@@ -360,9 +360,9 @@
       "dem_candidate": "Barack Obama/ Joe Biden",
       "rep_candidate": "John McCain/ Sarah Palin",
       "margin": 104,
-      "margin_pct": 17.80821917808219,
+      "margin_pct": 17.362270450751254,
       "winner": "REP",
-      "color": "#ef3b2c"
+      "color": "#e93a2d"
     },
     {
       "county": "Huerfano",
@@ -373,9 +373,9 @@
       "dem_candidate": "Barack Obama/ Joe Biden",
       "rep_candidate": "John McCain/ Sarah Palin",
       "margin": -409,
-      "margin_pct": -11.459792659008125,
+      "margin_pct": -11.227010705462531,
       "winner": "DEM",
-      "color": "#6baed6"
+      "color": "#3f8fc9"
     },
     {
       "county": "Jackson",
@@ -386,7 +386,7 @@
       "dem_candidate": "Barack Obama/ Joe Biden",
       "rep_candidate": "John McCain/ Sarah Palin",
       "margin": 347,
-      "margin_pct": 38.51276359600444,
+      "margin_pct": 37.96498905908096,
       "winner": "REP",
       "color": "#a50f15"
     },
@@ -399,9 +399,9 @@
       "dem_candidate": "Barack Obama/ Joe Biden",
       "rep_candidate": "John McCain/ Sarah Palin",
       "margin": -26530,
-      "margin_pct": -9.155031644040774,
+      "margin_pct": -8.991147803218242,
       "winner": "DEM",
-      "color": "#9ecae1"
+      "color": "#5b9fd0"
     },
     {
       "county": "Kiowa",
@@ -412,7 +412,7 @@
       "dem_candidate": "Barack Obama/ Joe Biden",
       "rep_candidate": "John McCain/ Sarah Palin",
       "margin": 472,
-      "margin_pct": 57.00483091787439,
+      "margin_pct": 55.39906103286385,
       "winner": "REP",
       "color": "#67000d"
     },
@@ -425,7 +425,7 @@
       "dem_candidate": "Barack Obama/ Joe Biden",
       "rep_candidate": "John McCain/ Sarah Palin",
       "margin": 1543,
-      "margin_pct": 45.82714582714583,
+      "margin_pct": 44.82858803021499,
       "winner": "REP",
       "color": "#67000d"
     },
@@ -438,9 +438,9 @@
       "dem_candidate": "Barack Obama/ Joe Biden",
       "rep_candidate": "John McCain/ Sarah Palin",
       "margin": -4554,
-      "margin_pct": -16.523947750362844,
+      "margin_pct": -16.27649308409879,
       "winner": "DEM",
-      "color": "#6baed6"
+      "color": "#3f8fc9"
     },
     {
       "county": "Lake",
@@ -451,9 +451,9 @@
       "dem_candidate": "Barack Obama/ Joe Biden",
       "rep_candidate": "John McCain/ Sarah Palin",
       "margin": -781,
-      "margin_pct": -26.591760299625467,
+      "margin_pct": -26.015989340439706,
       "winner": "DEM",
-      "color": "#3182bd"
+      "color": "#2876b5"
     },
     {
       "county": "Larimer",
@@ -464,9 +464,9 @@
       "dem_candidate": "Barack Obama/ Joe Biden",
       "rep_candidate": "John McCain/ Sarah Palin",
       "margin": -16181,
-      "margin_pct": -9.898755085186432,
+      "margin_pct": -9.725619834710745,
       "winner": "DEM",
-      "color": "#9ecae1"
+      "color": "#5b9fd0"
     },
     {
       "county": "Las Animas",
@@ -477,9 +477,9 @@
       "dem_candidate": "Barack Obama/ Joe Biden",
       "rep_candidate": "John McCain/ Sarah Palin",
       "margin": -476,
-      "margin_pct": -7.160048134777377,
+      "margin_pct": -7.04037864221269,
       "winner": "DEM",
-      "color": "#9ecae1"
+      "color": "#5b9fd0"
     },
     {
       "county": "Lincoln",
@@ -490,7 +490,7 @@
       "dem_candidate": "Barack Obama/ Joe Biden",
       "rep_candidate": "John McCain/ Sarah Palin",
       "margin": 1171,
-      "margin_pct": 51.74547061422889,
+      "margin_pct": 50.82465277777778,
       "winner": "REP",
       "color": "#67000d"
     },
@@ -503,7 +503,7 @@
       "dem_candidate": "Barack Obama/ Joe Biden",
       "rep_candidate": "John McCain/ Sarah Palin",
       "margin": 3156,
-      "margin_pct": 35.66907775768535,
+      "margin_pct": 35.15651108388103,
       "winner": "REP",
       "color": "#a50f15"
     },
@@ -516,7 +516,7 @@
       "dem_candidate": "Barack Obama/ Joe Biden",
       "rep_candidate": "John McCain/ Sarah Palin",
       "margin": 20570,
-      "margin_pct": 29.991543463680635,
+      "margin_pct": 29.541439875917337,
       "winner": "REP",
       "color": "#cb181d"
     },
@@ -529,9 +529,9 @@
       "dem_candidate": "Barack Obama/ Joe Biden",
       "rep_candidate": "John McCain/ Sarah Palin",
       "margin": 64,
-      "margin_pct": 10.596026490066226,
+      "margin_pct": 10.272873194221509,
       "winner": "REP",
-      "color": "#ef3b2c"
+      "color": "#e93a2d"
     },
     {
       "county": "Moffat",
@@ -542,7 +542,7 @@
       "dem_candidate": "Barack Obama/ Joe Biden",
       "rep_candidate": "John McCain/ Sarah Palin",
       "margin": 2553,
-      "margin_pct": 44.65628826307504,
+      "margin_pct": 43.48492590700051,
       "winner": "REP",
       "color": "#67000d"
     },
@@ -555,9 +555,9 @@
       "dem_candidate": "Barack Obama/ Joe Biden",
       "rep_candidate": "John McCain/ Sarah Palin",
       "margin": 2300,
-      "margin_pct": 19.79005334710033,
+      "margin_pct": 19.45031712473573,
       "winner": "REP",
-      "color": "#ef3b2c"
+      "color": "#e93a2d"
     },
     {
       "county": "Montrose",
@@ -568,9 +568,9 @@
       "dem_candidate": "Barack Obama/ Joe Biden",
       "rep_candidate": "John McCain/ Sarah Palin",
       "margin": 5704,
-      "margin_pct": 30.51246389215791,
+      "margin_pct": 29.78123531561635,
       "winner": "REP",
-      "color": "#a50f15"
+      "color": "#cb181d"
     },
     {
       "county": "Morgan",
@@ -581,7 +581,7 @@
       "dem_candidate": "Barack Obama/ Joe Biden",
       "rep_candidate": "John McCain/ Sarah Palin",
       "margin": 2459,
-      "margin_pct": 24.38274665344571,
+      "margin_pct": 24.027750635137775,
       "winner": "REP",
       "color": "#cb181d"
     },
@@ -594,9 +594,9 @@
       "dem_candidate": "Barack Obama/ Joe Biden",
       "rep_candidate": "John McCain/ Sarah Palin",
       "margin": 846,
-      "margin_pct": 10.654911838790932,
+      "margin_pct": 10.489770613763175,
       "winner": "REP",
-      "color": "#ef3b2c"
+      "color": "#e93a2d"
     },
     {
       "county": "Ouray",
@@ -607,9 +607,9 @@
       "dem_candidate": "Barack Obama/ Joe Biden",
       "rep_candidate": "John McCain/ Sarah Palin",
       "margin": -269,
-      "margin_pct": -8.957708957708958,
+      "margin_pct": -8.790849673202615,
       "winner": "DEM",
-      "color": "#9ecae1"
+      "color": "#5b9fd0"
     },
     {
       "county": "Park",
@@ -620,9 +620,9 @@
       "dem_candidate": "Barack Obama/ Joe Biden",
       "rep_candidate": "John McCain/ Sarah Palin",
       "margin": 646,
-      "margin_pct": 7.063197026022305,
+      "margin_pct": 6.884791644463391,
       "winner": "REP",
-      "color": "#fb6a4a"
+      "color": "#f7634b"
     },
     {
       "county": "Phillips",
@@ -633,7 +633,7 @@
       "dem_candidate": "Barack Obama/ Joe Biden",
       "rep_candidate": "John McCain/ Sarah Palin",
       "margin": 991,
-      "margin_pct": 44.340044742729305,
+      "margin_pct": 43.83016364440513,
       "winner": "REP",
       "color": "#67000d"
     },
@@ -646,7 +646,7 @@
       "dem_candidate": "Barack Obama/ Joe Biden",
       "rep_candidate": "John McCain/ Sarah Palin",
       "margin": -4865,
-      "margin_pct": -49.47625343231974,
+      "margin_pct": -48.81597431266305,
       "winner": "DEM",
       "color": "#08306b"
     },
@@ -659,7 +659,7 @@
       "dem_candidate": "Barack Obama/ Joe Biden",
       "rep_candidate": "John McCain/ Sarah Palin",
       "margin": 1556,
-      "margin_pct": 34.34878587196468,
+      "margin_pct": 33.71614301191766,
       "winner": "REP",
       "color": "#a50f15"
     },
@@ -672,9 +672,9 @@
       "dem_candidate": "Barack Obama/ Joe Biden",
       "rep_candidate": "John McCain/ Sarah Palin",
       "margin": -10840,
-      "margin_pct": -15.19186030215545,
+      "margin_pct": -14.966794151352397,
       "winner": "DEM",
-      "color": "#6baed6"
+      "color": "#3f8fc9"
     },
     {
       "county": "Rio Blanco",
@@ -685,7 +685,7 @@
       "dem_candidate": "Barack Obama/ Joe Biden",
       "rep_candidate": "John McCain/ Sarah Palin",
       "margin": 1782,
-      "margin_pct": 57.63260025873221,
+      "margin_pct": 56.62535748331744,
       "winner": "REP",
       "color": "#67000d"
     },
@@ -698,9 +698,9 @@
       "dem_candidate": "Barack Obama/ Joe Biden",
       "rep_candidate": "John McCain/ Sarah Palin",
       "margin": 482,
-      "margin_pct": 8.962439568612869,
+      "margin_pct": 8.853783982365908,
       "winner": "REP",
-      "color": "#fb6a4a"
+      "color": "#f7634b"
     },
     {
       "county": "Routt",
@@ -711,9 +711,9 @@
       "dem_candidate": "Barack Obama/ Joe Biden",
       "rep_candidate": "John McCain/ Sarah Palin",
       "margin": -3545,
-      "margin_pct": -27.27972297037322,
+      "margin_pct": -26.85809531025078,
       "winner": "DEM",
-      "color": "#3182bd"
+      "color": "#2876b5"
     },
     {
       "county": "Saguache",
@@ -724,9 +724,9 @@
       "dem_candidate": "Barack Obama/ Joe Biden",
       "rep_candidate": "John McCain/ Sarah Palin",
       "margin": -774,
-      "margin_pct": -28.81608339538347,
+      "margin_pct": -28.145454545454545,
       "winner": "DEM",
-      "color": "#3182bd"
+      "color": "#2876b5"
     },
     {
       "county": "San Juan",
@@ -737,9 +737,9 @@
       "dem_candidate": "Barack Obama/ Joe Biden",
       "rep_candidate": "John McCain/ Sarah Palin",
       "margin": -46,
-      "margin_pct": -9.54356846473029,
+      "margin_pct": -9.274193548387096,
       "winner": "DEM",
-      "color": "#9ecae1"
+      "color": "#5b9fd0"
     },
     {
       "county": "San Miguel",
@@ -750,7 +750,7 @@
       "dem_candidate": "Barack Obama/ Joe Biden",
       "rep_candidate": "John McCain/ Sarah Palin",
       "margin": -2416,
-      "margin_pct": -56.42223260158804,
+      "margin_pct": -55.54022988505747,
       "winner": "DEM",
       "color": "#08306b"
     },
@@ -763,7 +763,7 @@
       "dem_candidate": "Barack Obama/ Joe Biden",
       "rep_candidate": "John McCain/ Sarah Palin",
       "margin": 389,
-      "margin_pct": 29.358490566037737,
+      "margin_pct": 28.793486306439675,
       "winner": "REP",
       "color": "#cb181d"
     },
@@ -776,7 +776,7 @@
       "dem_candidate": "Barack Obama/ Joe Biden",
       "rep_candidate": "John McCain/ Sarah Palin",
       "margin": -4919,
-      "margin_pct": -33.49676540687776,
+      "margin_pct": -33.015638633465336,
       "winner": "DEM",
       "color": "#08519c"
     },
@@ -789,7 +789,7 @@
       "dem_candidate": "Barack Obama/ Joe Biden",
       "rep_candidate": "John McCain/ Sarah Palin",
       "margin": 3633,
-      "margin_pct": 28.69894936408879,
+      "margin_pct": 28.14969781496978,
       "winner": "REP",
       "color": "#cb181d"
     },
@@ -802,7 +802,7 @@
       "dem_candidate": "Barack Obama/ Joe Biden",
       "rep_candidate": "John McCain/ Sarah Palin",
       "margin": 1420,
-      "margin_pct": 57.30427764326069,
+      "margin_pct": 56.50616792678073,
       "winner": "REP",
       "color": "#67000d"
     },
@@ -815,9 +815,9 @@
       "dem_candidate": "Barack Obama/ Joe Biden",
       "rep_candidate": "John McCain/ Sarah Palin",
       "margin": 9234,
-      "margin_pct": 8.894411373750216,
+      "margin_pct": 8.722347118054898,
       "winner": "REP",
-      "color": "#fb6a4a"
+      "color": "#f7634b"
     },
     {
       "county": "Yuma",
@@ -828,7 +828,7 @@
       "dem_candidate": "Barack Obama/ Joe Biden",
       "rep_candidate": "John McCain/ Sarah Palin",
       "margin": 2169,
-      "margin_pct": 49.26186690892573,
+      "margin_pct": 48.38277938880214,
       "winner": "REP",
       "color": "#67000d"
     }

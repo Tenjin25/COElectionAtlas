@@ -17,7 +17,7 @@
         "dem_candidate": "Tom Strickland",
         "rep_candidate": "Wayne Allard",
         "margin": -56587.54722259216,
-        "margin_pct": -38.031808640380696,
+        "margin_pct": -36.93487645117107,
         "winner": "DEM",
         "color": "#08519c"
       },
@@ -29,9 +29,9 @@
         "dem_candidate": "Tom Strickland",
         "rep_candidate": "Wayne Allard",
         "margin": -19629.740459465247,
-        "margin_pct": -8.556639838749422,
+        "margin_pct": -8.285605679987054,
         "winner": "DEM",
-        "color": "#9ecae1"
+        "color": "#5b9fd0"
       },
       "3": {
         "dem_votes": 95413.91694348247,
@@ -41,9 +41,9 @@
         "dem_candidate": "Tom Strickland",
         "rep_candidate": "Wayne Allard",
         "margin": 13817.921540031093,
-        "margin_pct": 6.752117341109674,
+        "margin_pct": 6.463091028124966,
         "winner": "REP",
-        "color": "#fb6a4a"
+        "color": "#f7634b"
       },
       "4": {
         "dem_votes": 157567.8095220362,
@@ -53,9 +53,9 @@
         "dem_candidate": "Tom Strickland",
         "rep_candidate": "Wayne Allard",
         "margin": 74923.32228616101,
-        "margin_pct": 19.20820531139398,
+        "margin_pct": 18.579935301891076,
         "winner": "REP",
-        "color": "#ef3b2c"
+        "color": "#e93a2d"
       },
       "5": {
         "dem_votes": 31802.89005101704,
@@ -65,7 +65,7 @@
         "dem_candidate": "Tom Strickland",
         "rep_candidate": "Wayne Allard",
         "margin": 37072.33087204919,
-        "margin_pct": 36.82263255971541,
+        "margin_pct": 35.50956662658791,
         "winner": "REP",
         "color": "#a50f15"
       },
@@ -77,7 +77,7 @@
         "dem_candidate": "Tom Strickland",
         "rep_candidate": "Wayne Allard",
         "margin": 1323.6616063209658,
-        "margin_pct": 3.2692964254726418,
+        "margin_pct": 3.1557747359728445,
         "winner": "REP",
         "color": "#fcae91"
       },
@@ -89,9 +89,9 @@
         "dem_candidate": "Tom Strickland",
         "rep_candidate": "Wayne Allard",
         "margin": 17038.422321812686,
-        "margin_pct": 8.129798189556263,
+        "margin_pct": 7.798298155708657,
         "winner": "REP",
-        "color": "#fb6a4a"
+        "color": "#f7634b"
       },
       "8": {
         "dem_votes": 13957.254923943943,
@@ -101,7 +101,7 @@
         "dem_candidate": "Tom Strickland",
         "rep_candidate": "Wayne Allard",
         "margin": 755.6290556824533,
-        "margin_pct": 2.635596075149652,
+        "margin_pct": 2.52683112498907,
         "winner": "REP",
         "color": "#fcae91"
       }

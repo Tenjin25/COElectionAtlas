@@ -9,9 +9,9 @@
       "dem_candidate": "John F. Kerry",
       "rep_candidate": "George W. Bush",
       "margin": -3215,
-      "margin_pct": -2.3807936966357865,
+      "margin_pct": -2.352261170496865,
       "winner": "DEM",
-      "color": "#c6dbef"
+      "color": "#9ecae1"
     },
     {
       "county": "Alamosa",
@@ -22,7 +22,7 @@
       "dem_candidate": "John F. Kerry",
       "rep_candidate": "George W. Bush",
       "margin": 152,
-      "margin_pct": 2.4492426683854336,
+      "margin_pct": 2.4207676381589422,
       "winner": "REP",
       "color": "#fcae91"
     },
@@ -35,7 +35,7 @@
       "dem_candidate": "John F. Kerry",
       "rep_candidate": "George W. Bush",
       "margin": 9019,
-      "margin_pct": 3.922481092153733,
+      "margin_pct": 3.8813934972995074,
       "winner": "REP",
       "color": "#fcae91"
     },
@@ -48,7 +48,7 @@
       "dem_candidate": "John F. Kerry",
       "rep_candidate": "George W. Bush",
       "margin": 1460,
-      "margin_pct": 25.426680599094393,
+      "margin_pct": 25.004281555060796,
       "winner": "REP",
       "color": "#cb181d"
     },
@@ -61,7 +61,7 @@
       "dem_candidate": "John F. Kerry",
       "rep_candidate": "George W. Bush",
       "margin": 1197,
-      "margin_pct": 55.33980582524271,
+      "margin_pct": 54.757548032936874,
       "winner": "REP",
       "color": "#67000d"
     },
@@ -74,7 +74,7 @@
       "dem_candidate": "John F. Kerry",
       "rep_candidate": "George W. Bush",
       "margin": 553,
-      "margin_pct": 26.048045219029675,
+      "margin_pct": 25.661252900232018,
       "winner": "REP",
       "color": "#cb181d"
     },
@@ -87,7 +87,7 @@
       "dem_candidate": "John F. Kerry",
       "rep_candidate": "George W. Bush",
       "margin": -53980,
-      "margin_pct": -34.3489106088373,
+      "margin_pct": -33.89447378170151,
       "winner": "DEM",
       "color": "#08519c"
     },
@@ -100,7 +100,7 @@
       "dem_candidate": "John F. Kerry",
       "rep_candidate": "George W. Bush",
       "margin": 1072,
-      "margin_pct": 4.672652776566995,
+      "margin_pct": 4.613729287712503,
       "winner": "REP",
       "color": "#fcae91"
     },
@@ -113,9 +113,9 @@
       "dem_candidate": "John F. Kerry",
       "rep_candidate": "George W. Bush",
       "margin": 1108,
-      "margin_pct": 12.821106225410784,
+      "margin_pct": 12.633979475484608,
       "winner": "REP",
-      "color": "#ef3b2c"
+      "color": "#e93a2d"
     },
     {
       "county": "Cheyenne",
@@ -126,7 +126,7 @@
       "dem_candidate": "John F. Kerry",
       "rep_candidate": "George W. Bush",
       "margin": 725,
-      "margin_pct": 64.67439785905441,
+      "margin_pct": 63.93298059964727,
       "winner": "REP",
       "color": "#67000d"
     },
@@ -139,9 +139,9 @@
       "dem_candidate": "John F. Kerry",
       "rep_candidate": "George W. Bush",
       "margin": -467,
-      "margin_pct": -8.473961168571947,
+      "margin_pct": -8.319971494744344,
       "winner": "DEM",
-      "color": "#9ecae1"
+      "color": "#5b9fd0"
     },
     {
       "county": "Conejos",
@@ -152,9 +152,9 @@
       "dem_candidate": "John F. Kerry",
       "rep_candidate": "George W. Bush",
       "margin": -33,
-      "margin_pct": -0.8774262164318,
+      "margin_pct": -0.8677359978963977,
       "winner": "DEM",
-      "color": "#e1f5fe"
+      "color": "#c7ddf0"
     },
     {
       "county": "Costilla",
@@ -165,7 +165,7 @@
       "dem_candidate": "John F. Kerry",
       "rep_candidate": "George W. Bush",
       "margin": -605,
-      "margin_pct": -34.830166954519285,
+      "margin_pct": -34.375,
       "winner": "DEM",
       "color": "#08519c"
     },
@@ -178,7 +178,7 @@
       "dem_candidate": "John F. Kerry",
       "rep_candidate": "George W. Bush",
       "margin": 528,
-      "margin_pct": 35.57951482479784,
+      "margin_pct": 35.36503683858004,
       "winner": "REP",
       "color": "#a50f15"
     },
@@ -191,7 +191,7 @@
       "dem_candidate": "John F. Kerry",
       "rep_candidate": "George W. Bush",
       "margin": 918,
-      "margin_pct": 38.313856427378965,
+      "margin_pct": 37.808896210873144,
       "winner": "REP",
       "color": "#a50f15"
     },
@@ -204,7 +204,7 @@
       "dem_candidate": "John F. Kerry",
       "rep_candidate": "George W. Bush",
       "margin": 5498,
-      "margin_pct": 39.423490606625556,
+      "margin_pct": 38.83042587753373,
       "winner": "REP",
       "color": "#a50f15"
     },
@@ -217,7 +217,7 @@
       "dem_candidate": "John F. Kerry",
       "rep_candidate": "George W. Bush",
       "margin": -96386,
-      "margin_pct": -40.80832543015852,
+      "margin_pct": -40.35825245157562,
       "winner": "DEM",
       "color": "#08306b"
     },
@@ -230,9 +230,9 @@
       "dem_candidate": "John F. Kerry",
       "rep_candidate": "George W. Bush",
       "margin": 452,
-      "margin_pct": 40.429338103756706,
+      "margin_pct": 39.40714908456844,
       "winner": "REP",
-      "color": "#67000d"
+      "color": "#a50f15"
     },
     {
       "county": "Douglas",
@@ -243,7 +243,7 @@
       "dem_candidate": "John F. Kerry",
       "rep_candidate": "George W. Bush",
       "margin": 40989,
-      "margin_pct": 34.0686376368306,
+      "margin_pct": 33.81902789580944,
       "winner": "REP",
       "color": "#a50f15"
     },
@@ -256,9 +256,9 @@
       "dem_candidate": "John F. Kerry",
       "rep_candidate": "George W. Bush",
       "margin": -1211,
-      "margin_pct": -6.625813864419762,
+      "margin_pct": -6.5420560747663545,
       "winner": "DEM",
-      "color": "#9ecae1"
+      "color": "#5b9fd0"
     },
     {
       "county": "El Paso",
@@ -269,7 +269,7 @@
       "dem_candidate": "John F. Kerry",
       "rep_candidate": "George W. Bush",
       "margin": 83711,
-      "margin_pct": 35.0239110333834,
+      "margin_pct": 34.621652025741554,
       "winner": "REP",
       "color": "#a50f15"
     },
@@ -282,7 +282,7 @@
       "dem_candidate": "John F. Kerry",
       "rep_candidate": "George W. Bush",
       "margin": 5552,
-      "margin_pct": 49.456618564047744,
+      "margin_pct": 48.85603660682858,
       "winner": "REP",
       "color": "#67000d"
     },
@@ -295,7 +295,7 @@
       "dem_candidate": "John F. Kerry",
       "rep_candidate": "George W. Bush",
       "margin": 6377,
-      "margin_pct": 34.94438051400077,
+      "margin_pct": 34.42189355500378,
       "winner": "REP",
       "color": "#a50f15"
     },
@@ -308,9 +308,9 @@
       "dem_candidate": "John F. Kerry",
       "rep_candidate": "George W. Bush",
       "margin": 1895,
-      "margin_pct": 9.311581740455015,
+      "margin_pct": 9.178088826463892,
       "winner": "REP",
-      "color": "#fb6a4a"
+      "color": "#f7634b"
     },
     {
       "county": "Gilpin",
@@ -321,9 +321,9 @@
       "dem_candidate": "John F. Kerry",
       "rep_candidate": "George W. Bush",
       "margin": -478,
-      "margin_pct": -15.242346938775512,
+      "margin_pct": -14.956195244055067,
       "winner": "DEM",
-      "color": "#6baed6"
+      "color": "#3f8fc9"
     },
     {
       "county": "Grand",
@@ -334,9 +334,9 @@
       "dem_candidate": "John F. Kerry",
       "rep_candidate": "George W. Bush",
       "margin": 1017,
-      "margin_pct": 13.554578168732506,
+      "margin_pct": 13.365751084242344,
       "winner": "REP",
-      "color": "#ef3b2c"
+      "color": "#e93a2d"
     },
     {
       "county": "Gunnison",
@@ -347,9 +347,9 @@
       "dem_candidate": "John F. Kerry",
       "rep_candidate": "George W. Bush",
       "margin": -1303,
-      "margin_pct": -15.772908848807651,
+      "margin_pct": -15.475059382422804,
       "winner": "DEM",
-      "color": "#6baed6"
+      "color": "#3f8fc9"
     },
     {
       "county": "Hinsdale",
@@ -360,9 +360,9 @@
       "dem_candidate": "John F. Kerry",
       "rep_candidate": "George W. Bush",
       "margin": 119,
-      "margin_pct": 20.135363790186126,
+      "margin_pct": 19.767441860465116,
       "winner": "REP",
-      "color": "#cb181d"
+      "color": "#e93a2d"
     },
     {
       "county": "Huerfano",
@@ -373,7 +373,7 @@
       "dem_candidate": "John F. Kerry",
       "rep_candidate": "George W. Bush",
       "margin": 45,
-      "margin_pct": 1.3404825737265416,
+      "margin_pct": 1.325088339222615,
       "winner": "REP",
       "color": "#fcae91"
     },
@@ -386,7 +386,7 @@
       "dem_candidate": "John F. Kerry",
       "rep_candidate": "George W. Bush",
       "margin": 500,
-      "margin_pct": 54.347826086956516,
+      "margin_pct": 53.53319057815846,
       "winner": "REP",
       "color": "#67000d"
     },
@@ -399,7 +399,7 @@
       "dem_candidate": "John F. Kerry",
       "rep_candidate": "George W. Bush",
       "margin": 13811,
-      "margin_pct": 5.163434613069535,
+      "margin_pct": 5.085650739409651,
       "winner": "REP",
       "color": "#fcae91"
     },
@@ -412,7 +412,7 @@
       "dem_candidate": "John F. Kerry",
       "rep_candidate": "George W. Bush",
       "margin": 540,
-      "margin_pct": 61.085972850678736,
+      "margin_pct": 60.53811659192825,
       "winner": "REP",
       "color": "#67000d"
     },
@@ -425,7 +425,7 @@
       "dem_candidate": "John F. Kerry",
       "rep_candidate": "George W. Bush",
       "margin": 1992,
-      "margin_pct": 57.7391304347826,
+      "margin_pct": 56.88178183894917,
       "winner": "REP",
       "color": "#67000d"
     },
@@ -438,9 +438,9 @@
       "dem_candidate": "John F. Kerry",
       "rep_candidate": "George W. Bush",
       "margin": -1728,
-      "margin_pct": -6.874602164226608,
+      "margin_pct": -6.773017677262572,
       "winner": "DEM",
-      "color": "#9ecae1"
+      "color": "#5b9fd0"
     },
     {
       "county": "Lake",
@@ -451,9 +451,9 @@
       "dem_candidate": "John F. Kerry",
       "rep_candidate": "George W. Bush",
       "margin": -362,
-      "margin_pct": -12.552011095700417,
+      "margin_pct": -12.275347575449306,
       "winner": "DEM",
-      "color": "#6baed6"
+      "color": "#3f8fc9"
     },
     {
       "county": "Larimer",
@@ -464,7 +464,7 @@
       "dem_candidate": "John F. Kerry",
       "rep_candidate": "George W. Bush",
       "margin": 7617,
-      "margin_pct": 5.284042427732031,
+      "margin_pct": 5.201589773006638,
       "winner": "REP",
       "color": "#fcae91"
     },
@@ -477,9 +477,9 @@
       "dem_candidate": "John F. Kerry",
       "rep_candidate": "George W. Bush",
       "margin": -109,
-      "margin_pct": -1.6766651284417782,
+      "margin_pct": -1.6535194174757282,
       "winner": "DEM",
-      "color": "#c6dbef"
+      "color": "#9ecae1"
     },
     {
       "county": "Lincoln",
@@ -490,7 +490,7 @@
       "dem_candidate": "John F. Kerry",
       "rep_candidate": "George W. Bush",
       "margin": 1316,
-      "margin_pct": 56.67527993109388,
+      "margin_pct": 56.311510483525886,
       "winner": "REP",
       "color": "#67000d"
     },
@@ -503,7 +503,7 @@
       "dem_candidate": "John F. Kerry",
       "rep_candidate": "George W. Bush",
       "margin": 3677,
-      "margin_pct": 42.46448781614505,
+      "margin_pct": 41.946155601186405,
       "winner": "REP",
       "color": "#67000d"
     },
@@ -516,7 +516,7 @@
       "dem_candidate": "John F. Kerry",
       "rep_candidate": "George W. Bush",
       "margin": 21975,
-      "margin_pct": 35.96386429471548,
+      "margin_pct": 35.509412620182594,
       "winner": "REP",
       "color": "#a50f15"
     },
@@ -529,7 +529,7 @@
       "dem_candidate": "John F. Kerry",
       "rep_candidate": "George W. Bush",
       "margin": 156,
-      "margin_pct": 25.573770491803277,
+      "margin_pct": 25.20193861066236,
       "winner": "REP",
       "color": "#cb181d"
     },
@@ -542,7 +542,7 @@
       "dem_candidate": "John F. Kerry",
       "rep_candidate": "George W. Bush",
       "margin": 2892,
-      "margin_pct": 51.62441985005355,
+      "margin_pct": 50.51528384279476,
       "winner": "REP",
       "color": "#67000d"
     },
@@ -555,7 +555,7 @@
       "dem_candidate": "John F. Kerry",
       "rep_candidate": "George W. Bush",
       "margin": 3121,
-      "margin_pct": 28.751727314601567,
+      "margin_pct": 28.334089877439855,
       "winner": "REP",
       "color": "#cb181d"
     },
@@ -568,9 +568,9 @@
       "dem_candidate": "John F. Kerry",
       "rep_candidate": "George W. Bush",
       "margin": 6442,
-      "margin_pct": 40.27760410153808,
+      "margin_pct": 39.71884826438128,
       "winner": "REP",
-      "color": "#67000d"
+      "color": "#a50f15"
     },
     {
       "county": "Morgan",
@@ -581,7 +581,7 @@
       "dem_candidate": "John F. Kerry",
       "rep_candidate": "George W. Bush",
       "margin": 3748,
-      "margin_pct": 38.14370038672909,
+      "margin_pct": 37.72141706924316,
       "winner": "REP",
       "color": "#a50f15"
     },
@@ -594,7 +594,7 @@
       "dem_candidate": "John F. Kerry",
       "rep_candidate": "George W. Bush",
       "margin": 1783,
-      "margin_pct": 21.982492910861794,
+      "margin_pct": 21.797066014669927,
       "winner": "REP",
       "color": "#cb181d"
     },
@@ -607,7 +607,7 @@
       "dem_candidate": "John F. Kerry",
       "rep_candidate": "George W. Bush",
       "margin": 122,
-      "margin_pct": 4.548844146159582,
+      "margin_pct": 4.4836457184858505,
       "winner": "REP",
       "color": "#fcae91"
     },
@@ -620,9 +620,9 @@
       "dem_candidate": "John F. Kerry",
       "rep_candidate": "George W. Bush",
       "margin": 1334,
-      "margin_pct": 16.212931453573166,
+      "margin_pct": 15.96266602847912,
       "winner": "REP",
-      "color": "#ef3b2c"
+      "color": "#e93a2d"
     },
     {
       "county": "Phillips",
@@ -633,7 +633,7 @@
       "dem_candidate": "John F. Kerry",
       "rep_candidate": "George W. Bush",
       "margin": 1135,
-      "margin_pct": 49.369290996085255,
+      "margin_pct": 48.817204301075265,
       "winner": "REP",
       "color": "#67000d"
     },
@@ -646,7 +646,7 @@
       "dem_candidate": "John F. Kerry",
       "rep_candidate": "George W. Bush",
       "margin": -3552,
-      "margin_pct": -38.94736842105263,
+      "margin_pct": -38.37510803802939,
       "winner": "DEM",
       "color": "#08519c"
     },
@@ -659,7 +659,7 @@
       "dem_candidate": "John F. Kerry",
       "rep_candidate": "George W. Bush",
       "margin": 2084,
-      "margin_pct": 44.340425531914896,
+      "margin_pct": 43.91991570073762,
       "winner": "REP",
       "color": "#67000d"
     },
@@ -672,9 +672,9 @@
       "dem_candidate": "John F. Kerry",
       "rep_candidate": "George W. Bush",
       "margin": -4257,
-      "margin_pct": -6.402370245597148,
+      "margin_pct": -6.336047151978804,
       "winner": "DEM",
-      "color": "#9ecae1"
+      "color": "#5b9fd0"
     },
     {
       "county": "Rio Blanco",
@@ -685,7 +685,7 @@
       "dem_candidate": "John F. Kerry",
       "rep_candidate": "George W. Bush",
       "margin": 1837,
-      "margin_pct": 61.87268440552375,
+      "margin_pct": 61.172161172161175,
       "winner": "REP",
       "color": "#67000d"
     },
@@ -698,7 +698,7 @@
       "dem_candidate": "John F. Kerry",
       "rep_candidate": "George W. Bush",
       "margin": 1439,
-      "margin_pct": 26.36980025655122,
+      "margin_pct": 26.04053564965617,
       "winner": "REP",
       "color": "#cb181d"
     },
@@ -711,9 +711,9 @@
       "dem_candidate": "John F. Kerry",
       "rep_candidate": "George W. Bush",
       "margin": -1194,
-      "margin_pct": -10.300207039337474,
+      "margin_pct": -10.151334807005611,
       "winner": "DEM",
-      "color": "#6baed6"
+      "color": "#3f8fc9"
     },
     {
       "county": "Saguache",
@@ -724,9 +724,9 @@
       "dem_candidate": "John F. Kerry",
       "rep_candidate": "George W. Bush",
       "margin": -431,
-      "margin_pct": -15.632934348929997,
+      "margin_pct": -15.376382447377809,
       "winner": "DEM",
-      "color": "#6baed6"
+      "color": "#3f8fc9"
     },
     {
       "county": "San Juan",
@@ -737,9 +737,9 @@
       "dem_candidate": "John F. Kerry",
       "rep_candidate": "George W. Bush",
       "margin": -37,
-      "margin_pct": -7.889125799573561,
+      "margin_pct": -7.613168724279835,
       "winner": "DEM",
-      "color": "#9ecae1"
+      "color": "#5b9fd0"
     },
     {
       "county": "San Miguel",
@@ -750,7 +750,7 @@
       "dem_candidate": "John F. Kerry",
       "rep_candidate": "George W. Bush",
       "margin": -1797,
-      "margin_pct": -45.43615676359039,
+      "margin_pct": -44.7126150783777,
       "winner": "DEM",
       "color": "#08306b"
     },
@@ -763,7 +763,7 @@
       "dem_candidate": "John F. Kerry",
       "rep_candidate": "George W. Bush",
       "margin": 597,
-      "margin_pct": 44.386617100371744,
+      "margin_pct": 43.89705882352941,
       "winner": "REP",
       "color": "#67000d"
     },
@@ -776,9 +776,9 @@
       "dem_candidate": "John F. Kerry",
       "rep_candidate": "George W. Bush",
       "margin": -2774,
-      "margin_pct": -20.52686103300281,
+      "margin_pct": -20.196578085183837,
       "winner": "DEM",
-      "color": "#3182bd"
+      "color": "#2876b5"
     },
     {
       "county": "Teller",
@@ -789,7 +789,7 @@
       "dem_candidate": "John F. Kerry",
       "rep_candidate": "George W. Bush",
       "margin": 4536,
-      "margin_pct": 38.92893923789907,
+      "margin_pct": 38.304340483026515,
       "winner": "REP",
       "color": "#a50f15"
     },
@@ -802,7 +802,7 @@
       "dem_candidate": "John F. Kerry",
       "rep_candidate": "George W. Bush",
       "margin": 1595,
-      "margin_pct": 63.67265469061876,
+      "margin_pct": 63.04347826086957,
       "winner": "REP",
       "color": "#67000d"
     },
@@ -815,7 +815,7 @@
       "dem_candidate": "John F. Kerry",
       "rep_candidate": "George W. Bush",
       "margin": 23722,
-      "margin_pct": 27.12325634575806,
+      "margin_pct": 26.758259731763168,
       "winner": "REP",
       "color": "#cb181d"
     },
@@ -828,7 +828,7 @@
       "dem_candidate": "John F. Kerry",
       "rep_candidate": "George W. Bush",
       "margin": 2392,
-      "margin_pct": 52.92035398230088,
+      "margin_pct": 52.467646413687206,
       "winner": "REP",
       "color": "#67000d"
     }

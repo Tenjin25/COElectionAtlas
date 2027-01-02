@@ -9,9 +9,9 @@
       "dem_candidate": "Phil Weiser",
       "rep_candidate": "John Kellner",
       "margin": -23085,
-      "margin_pct": -14.446273130620341,
+      "margin_pct": -14.069870911905605,
       "winner": "DEM",
-      "color": "#6baed6"
+      "color": "#3f8fc9"
     },
     {
       "county": "Alamosa",
@@ -22,9 +22,9 @@
       "dem_candidate": "Phil Weiser",
       "rep_candidate": "John Kellner",
       "margin": -139,
-      "margin_pct": -2.4169709615719004,
+      "margin_pct": -2.36153584777438,
       "winner": "DEM",
-      "color": "#c6dbef"
+      "color": "#9ecae1"
     },
     {
       "county": "Arapahoe",
@@ -35,9 +35,9 @@
       "dem_candidate": "Phil Weiser",
       "rep_candidate": "John Kellner",
       "margin": -50391,
-      "margin_pct": -20.36090492910796,
+      "margin_pct": -19.921407082060018,
       "winner": "DEM",
-      "color": "#3182bd"
+      "color": "#3f8fc9"
     },
     {
       "county": "Archuleta",
@@ -48,9 +48,9 @@
       "dem_candidate": "Phil Weiser",
       "rep_candidate": "John Kellner",
       "margin": 1004,
-      "margin_pct": 13.404539385847796,
+      "margin_pct": 13.03896103896104,
       "winner": "REP",
-      "color": "#ef3b2c"
+      "color": "#e93a2d"
     },
     {
       "county": "Baca",
@@ -61,7 +61,7 @@
       "dem_candidate": "Phil Weiser",
       "rep_candidate": "John Kellner",
       "margin": 1084,
-      "margin_pct": 66.25916870415648,
+      "margin_pct": 63.689776733255,
       "winner": "REP",
       "color": "#67000d"
     },
@@ -74,7 +74,7 @@
       "dem_candidate": "Phil Weiser",
       "rep_candidate": "John Kellner",
       "margin": 599,
-      "margin_pct": 34.131054131054135,
+      "margin_pct": 33.259300388672955,
       "winner": "REP",
       "color": "#a50f15"
     },
@@ -87,7 +87,7 @@
       "dem_candidate": "Phil Weiser",
       "rep_candidate": "John Kellner",
       "margin": -90944,
-      "margin_pct": -57.15937802471308,
+      "margin_pct": -56.1019092563462,
       "winner": "DEM",
       "color": "#08306b"
     },
@@ -100,9 +100,9 @@
       "dem_candidate": "Phil Weiser",
       "rep_candidate": "John Kellner",
       "margin": -9785,
-      "margin_pct": -27.068521950814684,
+      "margin_pct": -26.528399078216076,
       "winner": "DEM",
-      "color": "#3182bd"
+      "color": "#2876b5"
     },
     {
       "county": "Chaffee",
@@ -113,9 +113,9 @@
       "dem_candidate": "Phil Weiser",
       "rep_candidate": "John Kellner",
       "margin": -1388,
-      "margin_pct": -12.239858906525573,
+      "margin_pct": -11.954181379726121,
       "winner": "DEM",
-      "color": "#6baed6"
+      "color": "#3f8fc9"
     },
     {
       "county": "Cheyenne",
@@ -126,7 +126,7 @@
       "dem_candidate": "Phil Weiser",
       "rep_candidate": "John Kellner",
       "margin": 665,
-      "margin_pct": 75.8266818700114,
+      "margin_pct": 74.21875,
       "winner": "REP",
       "color": "#67000d"
     },
@@ -139,9 +139,9 @@
       "dem_candidate": "Phil Weiser",
       "rep_candidate": "John Kellner",
       "margin": -825,
-      "margin_pct": -16.744469251065556,
+      "margin_pct": -16.18599175985874,
       "winner": "DEM",
-      "color": "#6baed6"
+      "color": "#3f8fc9"
     },
     {
       "county": "Conejos",
@@ -152,7 +152,7 @@
       "dem_candidate": "Phil Weiser",
       "rep_candidate": "John Kellner",
       "margin": 141,
-      "margin_pct": 4.235506158005407,
+      "margin_pct": 4.182735093444082,
       "winner": "REP",
       "color": "#fcae91"
     },
@@ -165,7 +165,7 @@
       "dem_candidate": "Phil Weiser",
       "rep_candidate": "John Kellner",
       "margin": -574,
-      "margin_pct": -36.01003764115433,
+      "margin_pct": -35.17156862745098,
       "winner": "DEM",
       "color": "#08519c"
     },
@@ -178,7 +178,7 @@
       "dem_candidate": "Phil Weiser",
       "rep_candidate": "John Kellner",
       "margin": 550,
-      "margin_pct": 43.44391785150079,
+      "margin_pct": 41.920731707317074,
       "winner": "REP",
       "color": "#67000d"
     },
@@ -191,7 +191,7 @@
       "dem_candidate": "Phil Weiser",
       "rep_candidate": "John Kellner",
       "margin": 1241,
-      "margin_pct": 38.91502038256507,
+      "margin_pct": 37.927872860635695,
       "winner": "REP",
       "color": "#a50f15"
     },
@@ -204,7 +204,7 @@
       "dem_candidate": "Phil Weiser",
       "rep_candidate": "John Kellner",
       "margin": 5043,
-      "margin_pct": 32.92850146914789,
+      "margin_pct": 32.129204892966364,
       "winner": "REP",
       "color": "#a50f15"
     },
@@ -217,7 +217,7 @@
       "dem_candidate": "Phil Weiser",
       "rep_candidate": "John Kellner",
       "margin": -168643,
-      "margin_pct": -61.26123835297964,
+      "margin_pct": -60.14651178549647,
       "winner": "DEM",
       "color": "#08306b"
     },
@@ -230,7 +230,7 @@
       "dem_candidate": "Phil Weiser",
       "rep_candidate": "John Kellner",
       "margin": 628,
-      "margin_pct": 51.391162029459906,
+      "margin_pct": 49.60505529225908,
       "winner": "REP",
       "color": "#67000d"
     },
@@ -243,9 +243,9 @@
       "dem_candidate": "Phil Weiser",
       "rep_candidate": "John Kellner",
       "margin": 21821,
-      "margin_pct": 11.888637663788172,
+      "margin_pct": 11.65770030077839,
       "winner": "REP",
-      "color": "#ef3b2c"
+      "color": "#e93a2d"
     },
     {
       "county": "Eagle",
@@ -256,9 +256,9 @@
       "dem_candidate": "Phil Weiser",
       "rep_candidate": "John Kellner",
       "margin": -5497,
-      "margin_pct": -25.930468418321617,
+      "margin_pct": -25.33646755162242,
       "winner": "DEM",
-      "color": "#3182bd"
+      "color": "#2876b5"
     },
     {
       "county": "El Paso",
@@ -269,9 +269,9 @@
       "dem_candidate": "Phil Weiser",
       "rep_candidate": "John Kellner",
       "margin": 37043,
-      "margin_pct": 13.698371786006161,
+      "margin_pct": 13.317538611981938,
       "winner": "REP",
-      "color": "#ef3b2c"
+      "color": "#e93a2d"
     },
     {
       "county": "Elbert",
@@ -282,7 +282,7 @@
       "dem_candidate": "Phil Weiser",
       "rep_candidate": "John Kellner",
       "margin": 8512,
-      "margin_pct": 54.48028673835126,
+      "margin_pct": 53.36008024072216,
       "winner": "REP",
       "color": "#67000d"
     },
@@ -295,7 +295,7 @@
       "dem_candidate": "Phil Weiser",
       "rep_candidate": "John Kellner",
       "margin": 6802,
-      "margin_pct": 35.18882565959648,
+      "margin_pct": 34.27045546150745,
       "winner": "REP",
       "color": "#a50f15"
     },
@@ -308,9 +308,9 @@
       "dem_candidate": "Phil Weiser",
       "rep_candidate": "John Kellner",
       "margin": -1062,
-      "margin_pct": -4.560288560632085,
+      "margin_pct": -4.434978702079679,
       "winner": "DEM",
-      "color": "#c6dbef"
+      "color": "#9ecae1"
     },
     {
       "county": "Gilpin",
@@ -321,9 +321,9 @@
       "dem_candidate": "Phil Weiser",
       "rep_candidate": "John Kellner",
       "margin": -441,
-      "margin_pct": -13.657479095695264,
+      "margin_pct": -13.183856502242152,
       "winner": "DEM",
-      "color": "#6baed6"
+      "color": "#3f8fc9"
     },
     {
       "county": "Grand",
@@ -334,7 +334,7 @@
       "dem_candidate": "Phil Weiser",
       "rep_candidate": "John Kellner",
       "margin": 120,
-      "margin_pct": 1.5856236786469344,
+      "margin_pct": 1.5426147319706902,
       "winner": "REP",
       "color": "#fcae91"
     },
@@ -347,7 +347,7 @@
       "dem_candidate": "Phil Weiser",
       "rep_candidate": "John Kellner",
       "margin": -2750,
-      "margin_pct": -31.66743436204514,
+      "margin_pct": -30.784730773536328,
       "winner": "DEM",
       "color": "#08519c"
     },
@@ -360,9 +360,9 @@
       "dem_candidate": "Phil Weiser",
       "rep_candidate": "John Kellner",
       "margin": 66,
-      "margin_pct": 13.924050632911392,
+      "margin_pct": 13.441955193482688,
       "winner": "REP",
-      "color": "#ef3b2c"
+      "color": "#e93a2d"
     },
     {
       "county": "Huerfano",
@@ -373,9 +373,9 @@
       "dem_candidate": "Phil Weiser",
       "rep_candidate": "John Kellner",
       "margin": -151,
-      "margin_pct": -4.099918544664676,
+      "margin_pct": -3.9989406779661016,
       "winner": "DEM",
-      "color": "#c6dbef"
+      "color": "#9ecae1"
     },
     {
       "county": "Jackson",
@@ -386,7 +386,7 @@
       "dem_candidate": "Phil Weiser",
       "rep_candidate": "John Kellner",
       "margin": 387,
-      "margin_pct": 60.56338028169014,
+      "margin_pct": 58.63636363636363,
       "winner": "REP",
       "color": "#67000d"
     },
@@ -399,9 +399,9 @@
       "dem_candidate": "Phil Weiser",
       "rep_candidate": "John Kellner",
       "margin": -52268,
-      "margin_pct": -18.00544283302904,
+      "margin_pct": -17.61917924585544,
       "winner": "DEM",
-      "color": "#6baed6"
+      "color": "#3f8fc9"
     },
     {
       "county": "Kiowa",
@@ -412,7 +412,7 @@
       "dem_candidate": "Phil Weiser",
       "rep_candidate": "John Kellner",
       "margin": 516,
-      "margin_pct": 71.27071823204419,
+      "margin_pct": 70.1086956521739,
       "winner": "REP",
       "color": "#67000d"
     },
@@ -425,7 +425,7 @@
       "dem_candidate": "Phil Weiser",
       "rep_candidate": "John Kellner",
       "margin": 1983,
-      "margin_pct": 69.21465968586388,
+      "margin_pct": 67.88770968846286,
       "winner": "REP",
       "color": "#67000d"
     },
@@ -438,9 +438,9 @@
       "dem_candidate": "Phil Weiser",
       "rep_candidate": "John Kellner",
       "margin": -5994,
-      "margin_pct": -21.013883045856122,
+      "margin_pct": -20.505627587150627,
       "winner": "DEM",
-      "color": "#3182bd"
+      "color": "#2876b5"
     },
     {
       "county": "Lake",
@@ -451,9 +451,9 @@
       "dem_candidate": "Phil Weiser",
       "rep_candidate": "John Kellner",
       "margin": -601,
-      "margin_pct": -21.564406171510587,
+      "margin_pct": -20.70985527222605,
       "winner": "DEM",
-      "color": "#3182bd"
+      "color": "#2876b5"
     },
     {
       "county": "Larimer",
@@ -464,9 +464,9 @@
       "dem_candidate": "Phil Weiser",
       "rep_candidate": "John Kellner",
       "margin": -26116,
-      "margin_pct": -15.279663000234029,
+      "margin_pct": -14.925987312110648,
       "winner": "DEM",
-      "color": "#6baed6"
+      "color": "#3f8fc9"
     },
     {
       "county": "Las Animas",
@@ -477,7 +477,7 @@
       "dem_candidate": "Phil Weiser",
       "rep_candidate": "John Kellner",
       "margin": 253,
-      "margin_pct": 3.9537427723081735,
+      "margin_pct": 3.8714613618974747,
       "winner": "REP",
       "color": "#fcae91"
     },
@@ -490,7 +490,7 @@
       "dem_candidate": "Phil Weiser",
       "rep_candidate": "John Kellner",
       "margin": 1322,
-      "margin_pct": 65.18737672583826,
+      "margin_pct": 63.4052757793765,
       "winner": "REP",
       "color": "#67000d"
     },
@@ -503,7 +503,7 @@
       "dem_candidate": "Phil Weiser",
       "rep_candidate": "John Kellner",
       "margin": 4250,
-      "margin_pct": 54.264555669050054,
+      "margin_pct": 52.85412262156448,
       "winner": "REP",
       "color": "#67000d"
     },
@@ -516,7 +516,7 @@
       "dem_candidate": "Phil Weiser",
       "rep_candidate": "John Kellner",
       "margin": 14712,
-      "margin_pct": 21.00933938822723,
+      "margin_pct": 20.411787557578112,
       "winner": "REP",
       "color": "#cb181d"
     },
@@ -529,9 +529,9 @@
       "dem_candidate": "Phil Weiser",
       "rep_candidate": "John Kellner",
       "margin": 83,
-      "margin_pct": 12.67175572519084,
+      "margin_pct": 12.259970457902511,
       "winner": "REP",
-      "color": "#ef3b2c"
+      "color": "#e93a2d"
     },
     {
       "county": "Moffat",
@@ -542,7 +542,7 @@
       "dem_candidate": "Phil Weiser",
       "rep_candidate": "John Kellner",
       "margin": 3207,
-      "margin_pct": 61.59016708277319,
+      "margin_pct": 60.033695245226504,
       "winner": "REP",
       "color": "#67000d"
     },
@@ -555,9 +555,9 @@
       "dem_candidate": "Phil Weiser",
       "rep_candidate": "John Kellner",
       "margin": 2316,
-      "margin_pct": 19.245471165032406,
+      "margin_pct": 18.751518095700753,
       "winner": "REP",
-      "color": "#ef3b2c"
+      "color": "#e93a2d"
     },
     {
       "county": "Montrose",
@@ -568,7 +568,7 @@
       "dem_candidate": "Phil Weiser",
       "rep_candidate": "John Kellner",
       "margin": 5967,
-      "margin_pct": 29.723536737235367,
+      "margin_pct": 29.097381381967136,
       "winner": "REP",
       "color": "#cb181d"
     },
@@ -581,7 +581,7 @@
       "dem_candidate": "Phil Weiser",
       "rep_candidate": "John Kellner",
       "margin": 4750,
-      "margin_pct": 48.56850715746421,
+      "margin_pct": 47.45728844040364,
       "winner": "REP",
       "color": "#67000d"
     },
@@ -594,7 +594,7 @@
       "dem_candidate": "Phil Weiser",
       "rep_candidate": "John Kellner",
       "margin": 1427,
-      "margin_pct": 20.5946023957281,
+      "margin_pct": 20.04776622646811,
       "winner": "REP",
       "color": "#cb181d"
     },
@@ -607,9 +607,9 @@
       "dem_candidate": "Phil Weiser",
       "rep_candidate": "John Kellner",
       "margin": -742,
-      "margin_pct": -21.620046620046622,
+      "margin_pct": -21.19394458726078,
       "winner": "DEM",
-      "color": "#3182bd"
+      "color": "#2876b5"
     },
     {
       "county": "Park",
@@ -620,9 +620,9 @@
       "dem_candidate": "Phil Weiser",
       "rep_candidate": "John Kellner",
       "margin": 1368,
-      "margin_pct": 14.27676894176581,
+      "margin_pct": 13.81120646138314,
       "winner": "REP",
-      "color": "#ef3b2c"
+      "color": "#e93a2d"
     },
     {
       "county": "Phillips",
@@ -633,7 +633,7 @@
       "dem_candidate": "Phil Weiser",
       "rep_candidate": "John Kellner",
       "margin": 1202,
-      "margin_pct": 64.97297297297297,
+      "margin_pct": 63.13025210084034,
       "winner": "REP",
       "color": "#67000d"
     },
@@ -646,7 +646,7 @@
       "dem_candidate": "Phil Weiser",
       "rep_candidate": "John Kellner",
       "margin": -4508,
-      "margin_pct": -49.746192893401016,
+      "margin_pct": -48.65623313545602,
       "winner": "DEM",
       "color": "#08306b"
     },
@@ -659,7 +659,7 @@
       "dem_candidate": "Phil Weiser",
       "rep_candidate": "John Kellner",
       "margin": 2025,
-      "margin_pct": 49.043351901186725,
+      "margin_pct": 48.00853485064011,
       "winner": "REP",
       "color": "#67000d"
     },
@@ -672,9 +672,9 @@
       "dem_candidate": "Phil Weiser",
       "rep_candidate": "John Kellner",
       "margin": -1997,
-      "margin_pct": -3.092911239487664,
+      "margin_pct": -3.0171176479475443,
       "winner": "DEM",
-      "color": "#c6dbef"
+      "color": "#9ecae1"
     },
     {
       "county": "Rio Blanco",
@@ -685,7 +685,7 @@
       "dem_candidate": "Phil Weiser",
       "rep_candidate": "John Kellner",
       "margin": 1998,
-      "margin_pct": 68.23770491803278,
+      "margin_pct": 66.6222074024675,
       "winner": "REP",
       "color": "#67000d"
     },
@@ -698,9 +698,9 @@
       "dem_candidate": "Phil Weiser",
       "rep_candidate": "John Kellner",
       "margin": 646,
-      "margin_pct": 13.628691983122362,
+      "margin_pct": 13.30861145447054,
       "winner": "REP",
-      "color": "#ef3b2c"
+      "color": "#e93a2d"
     },
     {
       "county": "Routt",
@@ -711,9 +711,9 @@
       "dem_candidate": "Phil Weiser",
       "rep_candidate": "John Kellner",
       "margin": -3420,
-      "margin_pct": -26.138795475389788,
+      "margin_pct": -25.516675371185553,
       "winner": "DEM",
-      "color": "#3182bd"
+      "color": "#2876b5"
     },
     {
       "county": "Saguache",
@@ -724,9 +724,9 @@
       "dem_candidate": "Phil Weiser",
       "rep_candidate": "John Kellner",
       "margin": -398,
-      "margin_pct": -14.951164537941397,
+      "margin_pct": -14.536157779401023,
       "winner": "DEM",
-      "color": "#6baed6"
+      "color": "#3f8fc9"
     },
     {
       "county": "San Juan",
@@ -737,7 +737,7 @@
       "dem_candidate": "Phil Weiser",
       "rep_candidate": "John Kellner",
       "margin": -172,
-      "margin_pct": -33.46303501945525,
+      "margin_pct": -32.82442748091603,
       "winner": "DEM",
       "color": "#08519c"
     },
@@ -750,7 +750,7 @@
       "dem_candidate": "Phil Weiser",
       "rep_candidate": "John Kellner",
       "margin": -2099,
-      "margin_pct": -54.05614215812516,
+      "margin_pct": -52.566992236413725,
       "winner": "DEM",
       "color": "#08306b"
     },
@@ -763,7 +763,7 @@
       "dem_candidate": "Phil Weiser",
       "rep_candidate": "John Kellner",
       "margin": 571,
-      "margin_pct": 52.82146160962073,
+      "margin_pct": 51.39513951395139,
       "winner": "REP",
       "color": "#67000d"
     },
@@ -776,7 +776,7 @@
       "dem_candidate": "Phil Weiser",
       "rep_candidate": "John Kellner",
       "margin": -5093,
-      "margin_pct": -37.73431132844336,
+      "margin_pct": -36.7274825124396,
       "winner": "DEM",
       "color": "#08519c"
     },
@@ -789,7 +789,7 @@
       "dem_candidate": "Phil Weiser",
       "rep_candidate": "John Kellner",
       "margin": 4650,
-      "margin_pct": 35.54502369668246,
+      "margin_pct": 34.6704443781688,
       "winner": "REP",
       "color": "#a50f15"
     },
@@ -802,7 +802,7 @@
       "dem_candidate": "Phil Weiser",
       "rep_candidate": "John Kellner",
       "margin": 1685,
-      "margin_pct": 74.00087834870443,
+      "margin_pct": 72.22460351478782,
       "winner": "REP",
       "color": "#67000d"
     },
@@ -815,7 +815,7 @@
       "dem_candidate": "Phil Weiser",
       "rep_candidate": "John Kellner",
       "margin": 27594,
-      "margin_pct": 22.334277620396602,
+      "margin_pct": 21.78330373001776,
       "winner": "REP",
       "color": "#cb181d"
     },
@@ -828,7 +828,7 @@
       "dem_candidate": "Phil Weiser",
       "rep_candidate": "John Kellner",
       "margin": 2585,
-      "margin_pct": 67.97265316855115,
+      "margin_pct": 66.60654470497295,
       "winner": "REP",
       "color": "#67000d"
     }

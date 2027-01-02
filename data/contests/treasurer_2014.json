@@ -9,9 +9,9 @@
       "dem_candidate": "Betsy Markey",
       "rep_candidate": "Walker Stapleton",
       "margin": -1473,
-      "margin_pct": -1.2436781803291146,
+      "margin_pct": -1.1699390011437285,
       "winner": "DEM",
-      "color": "#c6dbef"
+      "color": "#9ecae1"
     },
     {
       "county": "Alamosa",
@@ -22,9 +22,9 @@
       "dem_candidate": "Betsy Markey",
       "rep_candidate": "Walker Stapleton",
       "margin": -286,
-      "margin_pct": -6.008403361344538,
+      "margin_pct": -5.738362760834671,
       "winner": "DEM",
-      "color": "#9ecae1"
+      "color": "#5b9fd0"
     },
     {
       "county": "Arapahoe",
@@ -35,7 +35,7 @@
       "dem_candidate": "Betsy Markey",
       "rep_candidate": "Walker Stapleton",
       "margin": 4574,
-      "margin_pct": 2.227286450268307,
+      "margin_pct": 2.1177788786976635,
       "winner": "REP",
       "color": "#fcae91"
     },
@@ -48,7 +48,7 @@
       "dem_candidate": "Betsy Markey",
       "rep_candidate": "Walker Stapleton",
       "margin": 1152,
-      "margin_pct": 23.18840579710145,
+      "margin_pct": 21.92197906755471,
       "winner": "REP",
       "color": "#cb181d"
     },
@@ -61,7 +61,7 @@
       "dem_candidate": "Betsy Markey",
       "rep_candidate": "Walker Stapleton",
       "margin": 665,
-      "margin_pct": 39.559785841760856,
+      "margin_pct": 37.784090909090914,
       "winner": "REP",
       "color": "#a50f15"
     },
@@ -74,9 +74,9 @@
       "dem_candidate": "Betsy Markey",
       "rep_candidate": "Walker Stapleton",
       "margin": 204,
-      "margin_pct": 13.783783783783784,
+      "margin_pct": 13.178294573643413,
       "winner": "REP",
-      "color": "#ef3b2c"
+      "color": "#e93a2d"
     },
     {
       "county": "Boulder",
@@ -87,9 +87,9 @@
       "dem_candidate": "Betsy Markey",
       "rep_candidate": "Walker Stapleton",
       "margin": -40397,
-      "margin_pct": -31.64693808803829,
+      "margin_pct": -29.982558355290013,
       "winner": "DEM",
-      "color": "#08519c"
+      "color": "#2876b5"
     },
     {
       "county": "Broomfield",
@@ -100,7 +100,7 @@
       "dem_candidate": "Betsy Markey",
       "rep_candidate": "Walker Stapleton",
       "margin": 1379,
-      "margin_pct": 5.444352323423743,
+      "margin_pct": 5.130399196398676,
       "winner": "REP",
       "color": "#fcae91"
     },
@@ -113,9 +113,9 @@
       "dem_candidate": "Betsy Markey",
       "rep_candidate": "Walker Stapleton",
       "margin": 520,
-      "margin_pct": 6.405518600640551,
+      "margin_pct": 6.083294337856809,
       "winner": "REP",
-      "color": "#fb6a4a"
+      "color": "#f7634b"
     },
     {
       "county": "Cheyenne",
@@ -126,7 +126,7 @@
       "dem_candidate": "Betsy Markey",
       "rep_candidate": "Walker Stapleton",
       "margin": 529,
-      "margin_pct": 54.818652849740936,
+      "margin_pct": 52.63681592039801,
       "winner": "REP",
       "color": "#67000d"
     },
@@ -139,9 +139,9 @@
       "dem_candidate": "Betsy Markey",
       "rep_candidate": "Walker Stapleton",
       "margin": -59,
-      "margin_pct": -1.4124970074215946,
+      "margin_pct": -1.3044439531284546,
       "winner": "DEM",
-      "color": "#c6dbef"
+      "color": "#9ecae1"
     },
     {
       "county": "Conejos",
@@ -152,7 +152,7 @@
       "dem_candidate": "Betsy Markey",
       "rep_candidate": "Walker Stapleton",
       "margin": -184,
-      "margin_pct": -5.599513085818624,
+      "margin_pct": -5.4648054648054645,
       "winner": "DEM",
       "color": "#9ecae1"
     },
@@ -165,7 +165,7 @@
       "dem_candidate": "Betsy Markey",
       "rep_candidate": "Walker Stapleton",
       "margin": -583,
-      "margin_pct": -44.2672741078208,
+      "margin_pct": -42.36918604651162,
       "winner": "DEM",
       "color": "#08306b"
     },
@@ -178,7 +178,7 @@
       "dem_candidate": "Betsy Markey",
       "rep_candidate": "Walker Stapleton",
       "margin": 421,
-      "margin_pct": 34.42354865085854,
+      "margin_pct": 32.813717848791896,
       "winner": "REP",
       "color": "#a50f15"
     },
@@ -191,7 +191,7 @@
       "dem_candidate": "Betsy Markey",
       "rep_candidate": "Walker Stapleton",
       "margin": 907,
-      "margin_pct": 39.24707918649935,
+      "margin_pct": 37.8231859883236,
       "winner": "REP",
       "color": "#a50f15"
     },
@@ -204,7 +204,7 @@
       "dem_candidate": "Betsy Markey",
       "rep_candidate": "Walker Stapleton",
       "margin": 4882,
-      "margin_pct": 39.58806357444048,
+      "margin_pct": 37.51921303412235,
       "winner": "REP",
       "color": "#a50f15"
     },
@@ -217,7 +217,7 @@
       "dem_candidate": "Betsy Markey",
       "rep_candidate": "Walker Stapleton",
       "margin": -89511,
-      "margin_pct": -42.17382905443289,
+      "margin_pct": -40.28488489840005,
       "winner": "DEM",
       "color": "#08306b"
     },
@@ -230,7 +230,7 @@
       "dem_candidate": "Betsy Markey",
       "rep_candidate": "Walker Stapleton",
       "margin": 324,
-      "margin_pct": 37.24137931034483,
+      "margin_pct": 35.294117647058826,
       "winner": "REP",
       "color": "#a50f15"
     },
@@ -243,7 +243,7 @@
       "dem_candidate": "Betsy Markey",
       "rep_candidate": "Walker Stapleton",
       "margin": 45625,
-      "margin_pct": 35.939063103087015,
+      "margin_pct": 34.30296377607025,
       "winner": "REP",
       "color": "#a50f15"
     },
@@ -256,9 +256,9 @@
       "dem_candidate": "Betsy Markey",
       "rep_candidate": "Walker Stapleton",
       "margin": -411,
-      "margin_pct": -2.6600220050482166,
+      "margin_pct": -2.514222793173059,
       "winner": "DEM",
-      "color": "#c6dbef"
+      "color": "#9ecae1"
     },
     {
       "county": "El Paso",
@@ -269,7 +269,7 @@
       "dem_candidate": "Betsy Markey",
       "rep_candidate": "Walker Stapleton",
       "margin": 70120,
-      "margin_pct": 33.79733168813141,
+      "margin_pct": 32.034208807123186,
       "winner": "REP",
       "color": "#a50f15"
     },
@@ -282,7 +282,7 @@
       "dem_candidate": "Betsy Markey",
       "rep_candidate": "Walker Stapleton",
       "margin": 6212,
-      "margin_pct": 54.06440382941688,
+      "margin_pct": 50.822220404156106,
       "winner": "REP",
       "color": "#67000d"
     },
@@ -295,7 +295,7 @@
       "dem_candidate": "Betsy Markey",
       "rep_candidate": "Walker Stapleton",
       "margin": 5657,
-      "margin_pct": 35.70211423161881,
+      "margin_pct": 33.518990341885406,
       "winner": "REP",
       "color": "#a50f15"
     },
@@ -308,9 +308,9 @@
       "dem_candidate": "Betsy Markey",
       "rep_candidate": "Walker Stapleton",
       "margin": 1925,
-      "margin_pct": 11.072763876905379,
+      "margin_pct": 10.469922767322963,
       "winner": "REP",
-      "color": "#ef3b2c"
+      "color": "#e93a2d"
     },
     {
       "county": "Gilpin",
@@ -321,9 +321,9 @@
       "dem_candidate": "Betsy Markey",
       "rep_candidate": "Walker Stapleton",
       "margin": -56,
-      "margin_pct": -2.1756021756021755,
+      "margin_pct": -2.0021451555237753,
       "winner": "DEM",
-      "color": "#c6dbef"
+      "color": "#9ecae1"
     },
     {
       "county": "Grand",
@@ -334,9 +334,9 @@
       "dem_candidate": "Betsy Markey",
       "rep_candidate": "Walker Stapleton",
       "margin": 1164,
-      "margin_pct": 19.007184846505552,
+      "margin_pct": 17.962962962962965,
       "winner": "REP",
-      "color": "#ef3b2c"
+      "color": "#e93a2d"
     },
     {
       "county": "Gunnison",
@@ -347,9 +347,9 @@
       "dem_candidate": "Betsy Markey",
       "rep_candidate": "Walker Stapleton",
       "margin": -737,
-      "margin_pct": -12.095847694075168,
+      "margin_pct": -11.354182714527807,
       "winner": "DEM",
-      "color": "#6baed6"
+      "color": "#3f8fc9"
     },
     {
       "county": "Hinsdale",
@@ -360,7 +360,7 @@
       "dem_candidate": "Betsy Markey",
       "rep_candidate": "Walker Stapleton",
       "margin": 123,
-      "margin_pct": 26.451612903225808,
+      "margin_pct": 24.94929006085193,
       "winner": "REP",
       "color": "#cb181d"
     },
@@ -373,9 +373,9 @@
       "dem_candidate": "Betsy Markey",
       "rep_candidate": "Walker Stapleton",
       "margin": -185,
-      "margin_pct": -6.408036023553862,
+      "margin_pct": -6.111661711265279,
       "winner": "DEM",
-      "color": "#9ecae1"
+      "color": "#5b9fd0"
     },
     {
       "county": "Jackson",
@@ -386,7 +386,7 @@
       "dem_candidate": "Betsy Markey",
       "rep_candidate": "Walker Stapleton",
       "margin": 341,
-      "margin_pct": 50.81967213114754,
+      "margin_pct": 48.506401137980085,
       "winner": "REP",
       "color": "#67000d"
     },
@@ -399,7 +399,7 @@
       "dem_candidate": "Betsy Markey",
       "rep_candidate": "Walker Stapleton",
       "margin": 11448,
-      "margin_pct": 4.936610608020699,
+      "margin_pct": 4.642072226232087,
       "winner": "REP",
       "color": "#fcae91"
     },
@@ -412,7 +412,7 @@
       "dem_candidate": "Betsy Markey",
       "rep_candidate": "Walker Stapleton",
       "margin": 369,
-      "margin_pct": 52.34042553191489,
+      "margin_pct": 51.608391608391614,
       "winner": "REP",
       "color": "#67000d"
     },
@@ -425,7 +425,7 @@
       "dem_candidate": "Betsy Markey",
       "rep_candidate": "Walker Stapleton",
       "margin": 1575,
-      "margin_pct": 54.441755962668516,
+      "margin_pct": 52.5,
       "winner": "REP",
       "color": "#67000d"
     },
@@ -438,7 +438,7 @@
       "dem_candidate": "Betsy Markey",
       "rep_candidate": "Walker Stapleton",
       "margin": 83,
-      "margin_pct": 0.41034261136105205,
+      "margin_pct": 0.3900742550991635,
       "winner": "REP",
       "color": "#f7f7f7"
     },
@@ -451,9 +451,9 @@
       "dem_candidate": "Betsy Markey",
       "rep_candidate": "Walker Stapleton",
       "margin": -337,
-      "margin_pct": -15.522800552740673,
+      "margin_pct": -14.451114922813035,
       "winner": "DEM",
-      "color": "#6baed6"
+      "color": "#3f8fc9"
     },
     {
       "county": "Larimer",
@@ -464,7 +464,7 @@
       "dem_candidate": "Betsy Markey",
       "rep_candidate": "Walker Stapleton",
       "margin": 3727,
-      "margin_pct": 2.8079348456652933,
+      "margin_pct": 2.6559961232576037,
       "winner": "REP",
       "color": "#fcae91"
     },
@@ -477,9 +477,9 @@
       "dem_candidate": "Betsy Markey",
       "rep_candidate": "Walker Stapleton",
       "margin": -250,
-      "margin_pct": -4.8619214313496695,
+      "margin_pct": -4.649432769202157,
       "winner": "DEM",
-      "color": "#c6dbef"
+      "color": "#9ecae1"
     },
     {
       "county": "Lincoln",
@@ -490,7 +490,7 @@
       "dem_candidate": "Betsy Markey",
       "rep_candidate": "Walker Stapleton",
       "margin": 1005,
-      "margin_pct": 53.25914149443561,
+      "margin_pct": 51.17107942973524,
       "winner": "REP",
       "color": "#67000d"
     },
@@ -503,7 +503,7 @@
       "dem_candidate": "Betsy Markey",
       "rep_candidate": "Walker Stapleton",
       "margin": 2826,
-      "margin_pct": 39.23910024993057,
+      "margin_pct": 37.664934026389446,
       "winner": "REP",
       "color": "#a50f15"
     },
@@ -516,7 +516,7 @@
       "dem_candidate": "Betsy Markey",
       "rep_candidate": "Walker Stapleton",
       "margin": 20206,
-      "margin_pct": 38.48468688099954,
+      "margin_pct": 36.365926965786585,
       "winner": "REP",
       "color": "#a50f15"
     },
@@ -529,7 +529,7 @@
       "dem_candidate": "Betsy Markey",
       "rep_candidate": "Walker Stapleton",
       "margin": 27,
-      "margin_pct": 5.103969754253308,
+      "margin_pct": 4.847396768402154,
       "winner": "REP",
       "color": "#fcae91"
     },
@@ -542,7 +542,7 @@
       "dem_candidate": "Betsy Markey",
       "rep_candidate": "Walker Stapleton",
       "margin": 2562,
-      "margin_pct": 57.49551166965888,
+      "margin_pct": 54.34874840899448,
       "winner": "REP",
       "color": "#67000d"
     },
@@ -555,7 +555,7 @@
       "dem_candidate": "Betsy Markey",
       "rep_candidate": "Walker Stapleton",
       "margin": 2359,
-      "margin_pct": 27.32537935827638,
+      "margin_pct": 25.869064590415615,
       "winner": "REP",
       "color": "#cb181d"
     },
@@ -568,7 +568,7 @@
       "dem_candidate": "Betsy Markey",
       "rep_candidate": "Walker Stapleton",
       "margin": 6714,
-      "margin_pct": 44.4635761589404,
+      "margin_pct": 42.50981385336204,
       "winner": "REP",
       "color": "#67000d"
     },
@@ -581,7 +581,7 @@
       "dem_candidate": "Betsy Markey",
       "rep_candidate": "Walker Stapleton",
       "margin": 2729,
-      "margin_pct": 32.79653887753876,
+      "margin_pct": 31.501789218515526,
       "winner": "REP",
       "color": "#a50f15"
     },
@@ -594,9 +594,9 @@
       "dem_candidate": "Betsy Markey",
       "rep_candidate": "Walker Stapleton",
       "margin": 952,
-      "margin_pct": 15.207667731629392,
+      "margin_pct": 14.64390093831718,
       "winner": "REP",
-      "color": "#ef3b2c"
+      "color": "#e93a2d"
     },
     {
       "county": "Ouray",
@@ -607,9 +607,9 @@
       "dem_candidate": "Betsy Markey",
       "rep_candidate": "Walker Stapleton",
       "margin": -59,
-      "margin_pct": -2.4329896907216497,
+      "margin_pct": -2.3037875829754,
       "winner": "DEM",
-      "color": "#c6dbef"
+      "color": "#9ecae1"
     },
     {
       "county": "Park",
@@ -620,7 +620,7 @@
       "dem_candidate": "Betsy Markey",
       "rep_candidate": "Walker Stapleton",
       "margin": 1915,
-      "margin_pct": 26.541926541926543,
+      "margin_pct": 24.738405890711796,
       "winner": "REP",
       "color": "#cb181d"
     },
@@ -633,7 +633,7 @@
       "dem_candidate": "Betsy Markey",
       "rep_candidate": "Walker Stapleton",
       "margin": 857,
-      "margin_pct": 46.5507876154264,
+      "margin_pct": 45.24815205913411,
       "winner": "REP",
       "color": "#67000d"
     },
@@ -646,7 +646,7 @@
       "dem_candidate": "Betsy Markey",
       "rep_candidate": "Walker Stapleton",
       "margin": -2343,
-      "margin_pct": -33.524109314637286,
+      "margin_pct": -31.97325327510917,
       "winner": "DEM",
       "color": "#08519c"
     },
@@ -659,7 +659,7 @@
       "dem_candidate": "Betsy Markey",
       "rep_candidate": "Walker Stapleton",
       "margin": 1213,
-      "margin_pct": 32.6866073834546,
+      "margin_pct": 31.490134994807896,
       "winner": "REP",
       "color": "#a50f15"
     },
@@ -672,9 +672,9 @@
       "dem_candidate": "Betsy Markey",
       "rep_candidate": "Walker Stapleton",
       "margin": -2266,
-      "margin_pct": -4.054247477277607,
+      "margin_pct": -3.8873925648899488,
       "winner": "DEM",
-      "color": "#c6dbef"
+      "color": "#9ecae1"
     },
     {
       "county": "Rio Blanco",
@@ -685,7 +685,7 @@
       "dem_candidate": "Betsy Markey",
       "rep_candidate": "Walker Stapleton",
       "margin": 1626,
-      "margin_pct": 65.72352465642683,
+      "margin_pct": 62.82843894899537,
       "winner": "REP",
       "color": "#67000d"
     },
@@ -698,9 +698,9 @@
       "dem_candidate": "Betsy Markey",
       "rep_candidate": "Walker Stapleton",
       "margin": 623,
-      "margin_pct": 14.957983193277311,
+      "margin_pct": 14.266086558277994,
       "winner": "REP",
-      "color": "#ef3b2c"
+      "color": "#e93a2d"
     },
     {
       "county": "Routt",
@@ -711,9 +711,9 @@
       "dem_candidate": "Betsy Markey",
       "rep_candidate": "Walker Stapleton",
       "margin": -578,
-      "margin_pct": -6.212381771281169,
+      "margin_pct": -5.910624808262604,
       "winner": "DEM",
-      "color": "#9ecae1"
+      "color": "#5b9fd0"
     },
     {
       "county": "Saguache",
@@ -724,9 +724,9 @@
       "dem_candidate": "Betsy Markey",
       "rep_candidate": "Walker Stapleton",
       "margin": -460,
-      "margin_pct": -21.043000914913083,
+      "margin_pct": -19.66652415562206,
       "winner": "DEM",
-      "color": "#3182bd"
+      "color": "#3f8fc9"
     },
     {
       "county": "San Juan",
@@ -737,9 +737,9 @@
       "dem_candidate": "Betsy Markey",
       "rep_candidate": "Walker Stapleton",
       "margin": -27,
-      "margin_pct": -6.940874035989718,
+      "margin_pct": -6.352941176470588,
       "winner": "DEM",
-      "color": "#9ecae1"
+      "color": "#5b9fd0"
     },
     {
       "county": "San Miguel",
@@ -750,7 +750,7 @@
       "dem_candidate": "Betsy Markey",
       "rep_candidate": "Walker Stapleton",
       "margin": -1051,
-      "margin_pct": -37.02007749207468,
+      "margin_pct": -34.36886854153041,
       "winner": "DEM",
       "color": "#08519c"
     },
@@ -763,7 +763,7 @@
       "dem_candidate": "Betsy Markey",
       "rep_candidate": "Walker Stapleton",
       "margin": 359,
-      "margin_pct": 32.60672116257947,
+      "margin_pct": 31.24456048738033,
       "winner": "REP",
       "color": "#a50f15"
     },
@@ -776,9 +776,9 @@
       "dem_candidate": "Betsy Markey",
       "rep_candidate": "Walker Stapleton",
       "margin": -1401,
-      "margin_pct": -13.817930762402602,
+      "margin_pct": -12.945851044169284,
       "winner": "DEM",
-      "color": "#6baed6"
+      "color": "#3f8fc9"
     },
     {
       "county": "Teller",
@@ -789,9 +789,9 @@
       "dem_candidate": "Betsy Markey",
       "rep_candidate": "Walker Stapleton",
       "margin": 4163,
-      "margin_pct": 40.74581579720075,
+      "margin_pct": 38.29806807727691,
       "winner": "REP",
-      "color": "#67000d"
+      "color": "#a50f15"
     },
     {
       "county": "Washington",
@@ -802,7 +802,7 @@
       "dem_candidate": "Betsy Markey",
       "rep_candidate": "Walker Stapleton",
       "margin": 1389,
-      "margin_pct": 62.48313090418354,
+      "margin_pct": 60.65502183406114,
       "winner": "REP",
       "color": "#67000d"
     },
@@ -815,7 +815,7 @@
       "dem_candidate": "Betsy Markey",
       "rep_candidate": "Walker Stapleton",
       "margin": 21865,
-      "margin_pct": 26.017063100153496,
+      "margin_pct": 24.661350537440363,
       "winner": "REP",
       "color": "#cb181d"
     },
@@ -828,7 +828,7 @@
       "dem_candidate": "Betsy Markey",
       "rep_candidate": "Walker Stapleton",
       "margin": 2182,
-      "margin_pct": 54.71414242728184,
+      "margin_pct": 52.97402282107308,
       "winner": "REP",
       "color": "#67000d"
     }

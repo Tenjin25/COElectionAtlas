@@ -23,7 +23,12 @@
         "other_candidate": "Shimon Blau",
         "other_candidate_party": "UAF",
         "other_candidate_votes": 16650,
-        "color": "#08306b"
+        "color": "#08306b",
+        "winner_margin_votes": 196012,
+        "winner_margin_pct": 64.24305988004326,
+        "winner_candidate": "Melat Kiros",
+        "winner_votes": 239082,
+        "winner_party": "DEM"
       },
       "2": {
         "dem_votes": 278547,
@@ -38,7 +43,12 @@
         "other_candidate": "Gaylon Kent",
         "other_candidate_party": "LBR",
         "other_candidate_votes": 7078,
-        "color": "#08306b"
+        "color": "#08306b",
+        "winner_margin_votes": 191175,
+        "winner_margin_pct": 51.253763435094655,
+        "winner_candidate": "Joe Neguse",
+        "winner_votes": 278547,
+        "winner_party": "DEM"
       },
       "3": {
         "dem_votes": 159516,
@@ -53,7 +63,12 @@
         "other_candidate": "Cory Robertson",
         "other_candidate_party": "LBR",
         "other_candidate_votes": 5648,
-        "color": "#fcae91"
+        "color": "#fcae91",
+        "winner_margin_votes": 5986,
+        "winner_margin_pct": 1.7811924407930562,
+        "winner_candidate": "Jeff Hurd",
+        "winner_votes": 165502,
+        "winner_party": "REP"
       },
       "4": {
         "dem_votes": 187752,
@@ -68,7 +83,12 @@
         "other_candidate": "Douglas Mangeris",
         "other_candidate_party": "LBR",
         "other_candidate_votes": 12742,
-        "color": "#e1f5fe"
+        "color": "#c7ddf0",
+        "winner_margin_votes": 3526,
+        "winner_margin_pct": 0.9165107090871283,
+        "winner_candidate": "Eileen Laubacher",
+        "winner_votes": 187752,
+        "winner_party": "DEM"
       },
       "5": {
         "dem_votes": 157803,
@@ -83,7 +103,12 @@
         "other_candidate": "Mark \"Marky Jr\" Elworth",
         "other_candidate_party": "LBR",
         "other_candidate_votes": 6088,
-        "color": "#c6dbef"
+        "color": "#9ecae1",
+        "winner_margin_votes": 15817,
+        "winner_margin_pct": 5.0813752513862385,
+        "winner_candidate": "Jessica Killin",
+        "winner_votes": 157803,
+        "winner_party": "DEM"
       },
       "6": {
         "dem_votes": 195047,
@@ -98,7 +123,12 @@
         "other_candidate": "Patty McMahon",
         "other_candidate_party": "LBR",
         "other_candidate_votes": 4687,
-        "color": "#08519c"
+        "color": "#08519c",
+        "winner_margin_votes": 102733,
+        "winner_margin_pct": 34.62229336928132,
+        "winner_candidate": "Jason Crow",
+        "winner_votes": 195047,
+        "winner_party": "DEM"
       },
       "7": {
         "dem_votes": 230042,
@@ -113,7 +143,12 @@
         "other_candidate": "Joe Krzeczkowski",
         "other_candidate_party": "UAF",
         "other_candidate_votes": 4540,
-        "color": "#3182bd"
+        "color": "#2876b5",
+        "winner_margin_votes": 93052,
+        "winner_margin_pct": 24.557486507528072,
+        "winner_candidate": "Brittany Pettersen",
+        "winner_votes": 230042,
+        "winner_party": "DEM"
       },
       "8": {
         "dem_votes": 160955,
@@ -128,7 +163,12 @@
         "other_candidate": "Dave Wood",
         "other_candidate_party": "LBR",
         "other_candidate_votes": 11268,
-        "color": "#6baed6"
+        "color": "#3f8fc9",
+        "winner_margin_votes": 43246,
+        "winner_margin_pct": 14.915911317136432,
+        "winner_candidate": "Manny Rutinel",
+        "winner_votes": 160955,
+        "winner_party": "DEM"
       }
     }
   }

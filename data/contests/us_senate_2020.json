@@ -9,9 +9,9 @@
       "dem_candidate": "John W. Hickenlooper",
       "rep_candidate": "Cory Gardner",
       "margin": -32068,
-      "margin_pct": -14.018797814207652,
+      "margin_pct": -13.604622551057638,
       "winner": "DEM",
-      "color": "#6baed6"
+      "color": "#3f8fc9"
     },
     {
       "county": "Alamosa",
@@ -22,9 +22,9 @@
       "dem_candidate": "John W. Hickenlooper",
       "rep_candidate": "Cory Gardner",
       "margin": 66,
-      "margin_pct": 0.8760286700292009,
+      "margin_pct": 0.8563643441027637,
       "winner": "REP",
-      "color": "#fee8c8"
+      "color": "#f4c9c5"
     },
     {
       "county": "Arapahoe",
@@ -35,9 +35,9 @@
       "dem_candidate": "John W. Hickenlooper",
       "rep_candidate": "Cory Gardner",
       "margin": -67341,
-      "margin_pct": -19.761596633476834,
+      "margin_pct": -19.314508611664827,
       "winner": "DEM",
-      "color": "#6baed6"
+      "color": "#3f8fc9"
     },
     {
       "county": "Archuleta",
@@ -48,9 +48,9 @@
       "dem_candidate": "John W. Hickenlooper",
       "rep_candidate": "Cory Gardner",
       "margin": 1634,
-      "margin_pct": 18.53448275862069,
+      "margin_pct": 18.11529933481153,
       "winner": "REP",
-      "color": "#ef3b2c"
+      "color": "#e93a2d"
     },
     {
       "county": "Baca",
@@ -61,7 +61,7 @@
       "dem_candidate": "John W. Hickenlooper",
       "rep_candidate": "Cory Gardner",
       "margin": 1487,
-      "margin_pct": 69.32400932400932,
+      "margin_pct": 67.71402550091075,
       "winner": "REP",
       "color": "#67000d"
     },
@@ -74,7 +74,7 @@
       "dem_candidate": "John W. Hickenlooper",
       "rep_candidate": "Cory Gardner",
       "margin": 786,
-      "margin_pct": 35.89041095890411,
+      "margin_pct": 34.840425531914896,
       "winner": "REP",
       "color": "#a50f15"
     },
@@ -87,7 +87,7 @@
       "dem_candidate": "John W. Hickenlooper",
       "rep_candidate": "Cory Gardner",
       "margin": -107231,
-      "margin_pct": -53.11804946674394,
+      "margin_pct": -52.17139576521874,
       "winner": "DEM",
       "color": "#08306b"
     },
@@ -100,9 +100,9 @@
       "dem_candidate": "John W. Hickenlooper",
       "rep_candidate": "Cory Gardner",
       "margin": -9592,
-      "margin_pct": -21.173458125469075,
+      "margin_pct": -20.763702485063643,
       "winner": "DEM",
-      "color": "#3182bd"
+      "color": "#2876b5"
     },
     {
       "county": "Chaffee",
@@ -113,9 +113,9 @@
       "dem_candidate": "John W. Hickenlooper",
       "rep_candidate": "Cory Gardner",
       "margin": -604,
-      "margin_pct": -4.544086668672886,
+      "margin_pct": -4.448372367064369,
       "winner": "DEM",
-      "color": "#c6dbef"
+      "color": "#9ecae1"
     },
     {
       "county": "Cheyenne",
@@ -126,7 +126,7 @@
       "dem_candidate": "John W. Hickenlooper",
       "rep_candidate": "Cory Gardner",
       "margin": 876,
-      "margin_pct": 78.63554757630162,
+      "margin_pct": 77.86666666666666,
       "winner": "REP",
       "color": "#67000d"
     },
@@ -139,9 +139,9 @@
       "dem_candidate": "John W. Hickenlooper",
       "rep_candidate": "Cory Gardner",
       "margin": -659,
-      "margin_pct": -10.412387422973614,
+      "margin_pct": -10.174463486181875,
       "winner": "DEM",
-      "color": "#6baed6"
+      "color": "#3f8fc9"
     },
     {
       "county": "Conejos",
@@ -152,9 +152,9 @@
       "dem_candidate": "John W. Hickenlooper",
       "rep_candidate": "Cory Gardner",
       "margin": 268,
-      "margin_pct": 6.353722143195828,
+      "margin_pct": 6.27781681892715,
       "winner": "REP",
-      "color": "#fb6a4a"
+      "color": "#f7634b"
     },
     {
       "county": "Costilla",
@@ -165,9 +165,9 @@
       "dem_candidate": "John W. Hickenlooper",
       "rep_candidate": "Cory Gardner",
       "margin": -600,
-      "margin_pct": -29.615004935834154,
+      "margin_pct": -28.74940105414471,
       "winner": "DEM",
-      "color": "#3182bd"
+      "color": "#2876b5"
     },
     {
       "county": "Crowley",
@@ -178,7 +178,7 @@
       "dem_candidate": "John W. Hickenlooper",
       "rep_candidate": "Cory Gardner",
       "margin": 774,
-      "margin_pct": 45.90747330960854,
+      "margin_pct": 44.457208500861576,
       "winner": "REP",
       "color": "#67000d"
     },
@@ -191,7 +191,7 @@
       "dem_candidate": "John W. Hickenlooper",
       "rep_candidate": "Cory Gardner",
       "margin": 1397,
-      "margin_pct": 39.74395448079658,
+      "margin_pct": 38.87033945464663,
       "winner": "REP",
       "color": "#a50f15"
     },
@@ -204,7 +204,7 @@
       "dem_candidate": "John W. Hickenlooper",
       "rep_candidate": "Cory Gardner",
       "margin": 7354,
-      "margin_pct": 38.94714542950958,
+      "margin_pct": 38.0937580937581,
       "winner": "REP",
       "color": "#a50f15"
     },
@@ -217,7 +217,7 @@
       "dem_candidate": "John W. Hickenlooper",
       "rep_candidate": "Cory Gardner",
       "margin": -225439,
-      "margin_pct": -58.439464440786494,
+      "margin_pct": -57.348728828650074,
       "winner": "DEM",
       "color": "#08306b"
     },
@@ -230,7 +230,7 @@
       "dem_candidate": "John W. Hickenlooper",
       "rep_candidate": "Cory Gardner",
       "margin": 726,
-      "margin_pct": 51.78316690442225,
+      "margin_pct": 50.84033613445378,
       "winner": "REP",
       "color": "#67000d"
     },
@@ -243,9 +243,9 @@
       "dem_candidate": "John W. Hickenlooper",
       "rep_candidate": "Cory Gardner",
       "margin": 32492,
-      "margin_pct": 14.276048119930755,
+      "margin_pct": 14.031481441495908,
       "winner": "REP",
-      "color": "#ef3b2c"
+      "color": "#e93a2d"
     },
     {
       "county": "Eagle",
@@ -256,9 +256,9 @@
       "dem_candidate": "John W. Hickenlooper",
       "rep_candidate": "Cory Gardner",
       "margin": -7552,
-      "margin_pct": -26.730850913209686,
+      "margin_pct": -26.269653541115908,
       "winner": "DEM",
-      "color": "#3182bd"
+      "color": "#2876b5"
     },
     {
       "county": "El Paso",
@@ -269,9 +269,9 @@
       "dem_candidate": "John W. Hickenlooper",
       "rep_candidate": "Cory Gardner",
       "margin": 59931,
-      "margin_pct": 16.456287086437314,
+      "margin_pct": 15.900992568340227,
       "winner": "REP",
-      "color": "#ef3b2c"
+      "color": "#e93a2d"
     },
     {
       "county": "Elbert",
@@ -282,7 +282,7 @@
       "dem_candidate": "John W. Hickenlooper",
       "rep_candidate": "Cory Gardner",
       "margin": 10083,
-      "margin_pct": 54.21842232618164,
+      "margin_pct": 53.185990083342126,
       "winner": "REP",
       "color": "#67000d"
     },
@@ -295,7 +295,7 @@
       "dem_candidate": "John W. Hickenlooper",
       "rep_candidate": "Cory Gardner",
       "margin": 10249,
-      "margin_pct": 41.5764066366476,
+      "margin_pct": 40.40766440624507,
       "winner": "REP",
       "color": "#67000d"
     },
@@ -308,7 +308,7 @@
       "dem_candidate": "John W. Hickenlooper",
       "rep_candidate": "Cory Gardner",
       "margin": 28,
-      "margin_pct": 0.0932525144874442,
+      "margin_pct": 0.09094747783155228,
       "winner": "REP",
       "color": "#f7f7f7"
     },
@@ -321,9 +321,9 @@
       "dem_candidate": "John W. Hickenlooper",
       "rep_candidate": "Cory Gardner",
       "margin": -316,
-      "margin_pct": -7.802469135802468,
+      "margin_pct": -7.568862275449102,
       "winner": "DEM",
-      "color": "#9ecae1"
+      "color": "#5b9fd0"
     },
     {
       "county": "Grand",
@@ -334,7 +334,7 @@
       "dem_candidate": "John W. Hickenlooper",
       "rep_candidate": "Cory Gardner",
       "margin": 496,
-      "margin_pct": 5.137766728817071,
+      "margin_pct": 5.021259364243774,
       "winner": "REP",
       "color": "#fcae91"
     },
@@ -347,9 +347,9 @@
       "dem_candidate": "John W. Hickenlooper",
       "rep_candidate": "Cory Gardner",
       "margin": -2944,
-      "margin_pct": -27.009174311926603,
+      "margin_pct": -26.42254532399928,
       "winner": "DEM",
-      "color": "#3182bd"
+      "color": "#2876b5"
     },
     {
       "county": "Hinsdale",
@@ -360,9 +360,9 @@
       "dem_candidate": "John W. Hickenlooper",
       "rep_candidate": "Cory Gardner",
       "margin": 121,
-      "margin_pct": 19.868637110016422,
+      "margin_pct": 19.516129032258064,
       "winner": "REP",
-      "color": "#ef3b2c"
+      "color": "#e93a2d"
     },
     {
       "county": "Huerfano",
@@ -373,7 +373,7 @@
       "dem_candidate": "John W. Hickenlooper",
       "rep_candidate": "Cory Gardner",
       "margin": 83,
-      "margin_pct": 1.9589332074581072,
+      "margin_pct": 1.8988789750629147,
       "winner": "REP",
       "color": "#fcae91"
     },
@@ -386,7 +386,7 @@
       "dem_candidate": "John W. Hickenlooper",
       "rep_candidate": "Cory Gardner",
       "margin": 520,
-      "margin_pct": 61.32075471698113,
+      "margin_pct": 59.976931949250286,
       "winner": "REP",
       "color": "#67000d"
     },
@@ -399,9 +399,9 @@
       "dem_candidate": "John W. Hickenlooper",
       "rep_candidate": "Cory Gardner",
       "margin": -52343,
-      "margin_pct": -14.189132408951059,
+      "margin_pct": -13.885005636978578,
       "winner": "DEM",
-      "color": "#6baed6"
+      "color": "#3f8fc9"
     },
     {
       "county": "Kiowa",
@@ -412,7 +412,7 @@
       "dem_candidate": "John W. Hickenlooper",
       "rep_candidate": "Cory Gardner",
       "margin": 690,
-      "margin_pct": 78.76712328767124,
+      "margin_pct": 77.52808988764045,
       "winner": "REP",
       "color": "#67000d"
     },
@@ -425,7 +425,7 @@
       "dem_candidate": "John W. Hickenlooper",
       "rep_candidate": "Cory Gardner",
       "margin": 2510,
-      "margin_pct": 66.64896441848114,
+      "margin_pct": 65.79292267365662,
       "winner": "REP",
       "color": "#67000d"
     },
@@ -438,9 +438,9 @@
       "dem_candidate": "John W. Hickenlooper",
       "rep_candidate": "Cory Gardner",
       "margin": -5097,
-      "margin_pct": -14.710381251984185,
+      "margin_pct": -14.376375021154173,
       "winner": "DEM",
-      "color": "#6baed6"
+      "color": "#3f8fc9"
     },
     {
       "county": "Lake",
@@ -451,9 +451,9 @@
       "dem_candidate": "John W. Hickenlooper",
       "rep_candidate": "Cory Gardner",
       "margin": -786,
-      "margin_pct": -20.64075630252101,
+      "margin_pct": -19.878603945371776,
       "winner": "DEM",
-      "color": "#3182bd"
+      "color": "#3f8fc9"
     },
     {
       "county": "Larimer",
@@ -464,9 +464,9 @@
       "dem_candidate": "John W. Hickenlooper",
       "rep_candidate": "Cory Gardner",
       "margin": -21834,
-      "margin_pct": -10.347671134196508,
+      "margin_pct": -10.111469761453783,
       "winner": "DEM",
-      "color": "#6baed6"
+      "color": "#3f8fc9"
     },
     {
       "county": "Las Animas",
@@ -477,9 +477,9 @@
       "dem_candidate": "John W. Hickenlooper",
       "rep_candidate": "Cory Gardner",
       "margin": 708,
-      "margin_pct": 9.163862283199586,
+      "margin_pct": 8.932626797880394,
       "winner": "REP",
-      "color": "#fb6a4a"
+      "color": "#f7634b"
     },
     {
       "county": "Lincoln",
@@ -490,7 +490,7 @@
       "dem_candidate": "John W. Hickenlooper",
       "rep_candidate": "Cory Gardner",
       "margin": 1707,
-      "margin_pct": 66.29126213592234,
+      "margin_pct": 64.75720789074356,
       "winner": "REP",
       "color": "#67000d"
     },
@@ -503,7 +503,7 @@
       "dem_candidate": "John W. Hickenlooper",
       "rep_candidate": "Cory Gardner",
       "margin": 6050,
-      "margin_pct": 58.829249319331,
+      "margin_pct": 57.723499666062395,
       "winner": "REP",
       "color": "#67000d"
     },
@@ -516,7 +516,7 @@
       "dem_candidate": "John W. Hickenlooper",
       "rep_candidate": "Cory Gardner",
       "margin": 27758,
-      "margin_pct": 32.010978619369425,
+      "margin_pct": 31.118136364655502,
       "winner": "REP",
       "color": "#a50f15"
     },
@@ -529,9 +529,9 @@
       "dem_candidate": "John W. Hickenlooper",
       "rep_candidate": "Cory Gardner",
       "margin": 135,
-      "margin_pct": 18.26792963464141,
+      "margin_pct": 17.8335535006605,
       "winner": "REP",
-      "color": "#ef3b2c"
+      "color": "#e93a2d"
     },
     {
       "county": "Moffat",
@@ -542,7 +542,7 @@
       "dem_candidate": "John W. Hickenlooper",
       "rep_candidate": "Cory Gardner",
       "margin": 4424,
-      "margin_pct": 66.38655462184873,
+      "margin_pct": 64.9632892804699,
       "winner": "REP",
       "color": "#67000d"
     },
@@ -555,7 +555,7 @@
       "dem_candidate": "John W. Hickenlooper",
       "rep_candidate": "Cory Gardner",
       "margin": 3735,
-      "margin_pct": 25.21774356896901,
+      "margin_pct": 24.57721918799763,
       "winner": "REP",
       "color": "#cb181d"
     },
@@ -568,7 +568,7 @@
       "dem_candidate": "John W. Hickenlooper",
       "rep_candidate": "Cory Gardner",
       "margin": 9657,
-      "margin_pct": 39.742376229474466,
+      "margin_pct": 38.85178628902478,
       "winner": "REP",
       "color": "#a50f15"
     },
@@ -581,7 +581,7 @@
       "dem_candidate": "John W. Hickenlooper",
       "rep_candidate": "Cory Gardner",
       "margin": 5757,
-      "margin_pct": 43.18505738504238,
+      "margin_pct": 42.4213396212512,
       "winner": "REP",
       "color": "#67000d"
     },
@@ -594,7 +594,7 @@
       "dem_candidate": "John W. Hickenlooper",
       "rep_candidate": "Cory Gardner",
       "margin": 2303,
-      "margin_pct": 25.144666448302218,
+      "margin_pct": 24.58631365431835,
       "winner": "REP",
       "color": "#cb181d"
     },
@@ -607,9 +607,9 @@
       "dem_candidate": "John W. Hickenlooper",
       "rep_candidate": "Cory Gardner",
       "margin": -669,
-      "margin_pct": -17.096856631740355,
+      "margin_pct": -16.7711205815994,
       "winner": "DEM",
-      "color": "#6baed6"
+      "color": "#3f8fc9"
     },
     {
       "county": "Park",
@@ -620,9 +620,9 @@
       "dem_candidate": "John W. Hickenlooper",
       "rep_candidate": "Cory Gardner",
       "margin": 2300,
-      "margin_pct": 19.327731092436977,
+      "margin_pct": 18.781642985464643,
       "winner": "REP",
-      "color": "#ef3b2c"
+      "color": "#e93a2d"
     },
     {
       "county": "Phillips",
@@ -633,7 +633,7 @@
       "dem_candidate": "John W. Hickenlooper",
       "rep_candidate": "Cory Gardner",
       "margin": 1517,
-      "margin_pct": 62.095783872288166,
+      "margin_pct": 61.392148927559695,
       "winner": "REP",
       "color": "#67000d"
     },
@@ -646,7 +646,7 @@
       "dem_candidate": "John W. Hickenlooper",
       "rep_candidate": "Cory Gardner",
       "margin": -5826,
-      "margin_pct": -49.81190150478796,
+      "margin_pct": -49.12310286677909,
       "winner": "DEM",
       "color": "#08306b"
     },
@@ -659,7 +659,7 @@
       "dem_candidate": "John W. Hickenlooper",
       "rep_candidate": "Cory Gardner",
       "margin": 2531,
-      "margin_pct": 46.86169227920756,
+      "margin_pct": 46.018181818181816,
       "winner": "REP",
       "color": "#67000d"
     },
@@ -672,9 +672,9 @@
       "dem_candidate": "John W. Hickenlooper",
       "rep_candidate": "Cory Gardner",
       "margin": -693,
-      "margin_pct": -0.8163601880102251,
+      "margin_pct": -0.7924347070392902,
       "winner": "DEM",
-      "color": "#e1f5fe"
+      "color": "#c7ddf0"
     },
     {
       "county": "Rio Blanco",
@@ -685,7 +685,7 @@
       "dem_candidate": "John W. Hickenlooper",
       "rep_candidate": "Cory Gardner",
       "margin": 2536,
-      "margin_pct": 70.56204785754035,
+      "margin_pct": 69.3844049247606,
       "winner": "REP",
       "color": "#67000d"
     },
@@ -698,9 +698,9 @@
       "dem_candidate": "John W. Hickenlooper",
       "rep_candidate": "Cory Gardner",
       "margin": 1133,
-      "margin_pct": 18.461789147792082,
+      "margin_pct": 18.044274566013698,
       "winner": "REP",
-      "color": "#ef3b2c"
+      "color": "#e93a2d"
     },
     {
       "county": "Routt",
@@ -711,9 +711,9 @@
       "dem_candidate": "John W. Hickenlooper",
       "rep_candidate": "Cory Gardner",
       "margin": -4028,
-      "margin_pct": -24.353083434099155,
+      "margin_pct": -23.93914180435041,
       "winner": "DEM",
-      "color": "#3182bd"
+      "color": "#2876b5"
     },
     {
       "county": "Saguache",
@@ -724,9 +724,9 @@
       "dem_candidate": "John W. Hickenlooper",
       "rep_candidate": "Cory Gardner",
       "margin": -482,
-      "margin_pct": -14.641555285540706,
+      "margin_pct": -14.264575318141462,
       "winner": "DEM",
-      "color": "#6baed6"
+      "color": "#3f8fc9"
     },
     {
       "county": "San Juan",
@@ -737,9 +737,9 @@
       "dem_candidate": "John W. Hickenlooper",
       "rep_candidate": "Cory Gardner",
       "margin": -121,
-      "margin_pct": -22.61682242990654,
+      "margin_pct": -22.0,
       "winner": "DEM",
-      "color": "#3182bd"
+      "color": "#2876b5"
     },
     {
       "county": "San Miguel",
@@ -750,7 +750,7 @@
       "dem_candidate": "John W. Hickenlooper",
       "rep_candidate": "Cory Gardner",
       "margin": -2581,
-      "margin_pct": -51.26117179741807,
+      "margin_pct": -50.400312438976755,
       "winner": "DEM",
       "color": "#08306b"
     },
@@ -763,7 +763,7 @@
       "dem_candidate": "John W. Hickenlooper",
       "rep_candidate": "Cory Gardner",
       "margin": 783,
-      "margin_pct": 55.024595924104005,
+      "margin_pct": 54.11195577055978,
       "winner": "REP",
       "color": "#67000d"
     },
@@ -776,7 +776,7 @@
       "dem_candidate": "John W. Hickenlooper",
       "rep_candidate": "Cory Gardner",
       "margin": -6358,
-      "margin_pct": -35.33792796798577,
+      "margin_pct": -34.54120714945401,
       "winner": "DEM",
       "color": "#08519c"
     },
@@ -789,7 +789,7 @@
       "dem_candidate": "John W. Hickenlooper",
       "rep_candidate": "Cory Gardner",
       "margin": 6268,
-      "margin_pct": 38.34577266609568,
+      "margin_pct": 37.38741425589025,
       "winner": "REP",
       "color": "#a50f15"
     },
@@ -802,7 +802,7 @@
       "dem_candidate": "John W. Hickenlooper",
       "rep_candidate": "Cory Gardner",
       "margin": 2271,
-      "margin_pct": 76.64529193385083,
+      "margin_pct": 75.80106809078771,
       "winner": "REP",
       "color": "#67000d"
     },
@@ -815,7 +815,7 @@
       "dem_candidate": "John W. Hickenlooper",
       "rep_candidate": "Cory Gardner",
       "margin": 35777,
-      "margin_pct": 21.939523275137823,
+      "margin_pct": 21.463967747354275,
       "winner": "REP",
       "color": "#cb181d"
     },
@@ -828,7 +828,7 @@
       "dem_candidate": "John W. Hickenlooper",
       "rep_candidate": "Cory Gardner",
       "margin": 3621,
-      "margin_pct": 73.5228426395939,
+      "margin_pct": 72.7546714888487,
       "winner": "REP",
       "color": "#67000d"
     }

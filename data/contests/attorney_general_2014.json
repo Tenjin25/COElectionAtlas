@@ -9,7 +9,7 @@
       "dem_candidate": "Don Quick",
       "rep_candidate": "Cynthia Coffman",
       "margin": 4110,
-      "margin_pct": 3.5241459733845524,
+      "margin_pct": 3.2751613674396363,
       "winner": "REP",
       "color": "#fcae91"
     },
@@ -22,9 +22,9 @@
       "dem_candidate": "Don Quick",
       "rep_candidate": "Cynthia Coffman",
       "margin": 421,
-      "margin_pct": 9.036273878514702,
+      "margin_pct": 8.505050505050505,
       "winner": "REP",
-      "color": "#fb6a4a"
+      "color": "#f7634b"
     },
     {
       "county": "Arapahoe",
@@ -35,9 +35,9 @@
       "dem_candidate": "Don Quick",
       "rep_candidate": "Cynthia Coffman",
       "margin": 13679,
-      "margin_pct": 6.754027778463543,
+      "margin_pct": 6.3442077045089835,
       "winner": "REP",
-      "color": "#fb6a4a"
+      "color": "#f7634b"
     },
     {
       "county": "Archuleta",
@@ -48,7 +48,7 @@
       "dem_candidate": "Don Quick",
       "rep_candidate": "Cynthia Coffman",
       "margin": 1604,
-      "margin_pct": 33.34719334719335,
+      "margin_pct": 31.175898931000972,
       "winner": "REP",
       "color": "#a50f15"
     },
@@ -61,7 +61,7 @@
       "dem_candidate": "Don Quick",
       "rep_candidate": "Cynthia Coffman",
       "margin": 859,
-      "margin_pct": 53.1230674087817,
+      "margin_pct": 49.82598607888631,
       "winner": "REP",
       "color": "#67000d"
     },
@@ -74,7 +74,7 @@
       "dem_candidate": "Don Quick",
       "rep_candidate": "Cynthia Coffman",
       "margin": 347,
-      "margin_pct": 23.947550034506556,
+      "margin_pct": 22.694571615434924,
       "winner": "REP",
       "color": "#cb181d"
     },
@@ -87,7 +87,7 @@
       "dem_candidate": "Don Quick",
       "rep_candidate": "Cynthia Coffman",
       "margin": -43870,
-      "margin_pct": -35.036018336607725,
+      "margin_pct": -32.895180822267044,
       "winner": "DEM",
       "color": "#08519c"
     },
@@ -100,7 +100,7 @@
       "dem_candidate": "Don Quick",
       "rep_candidate": "Cynthia Coffman",
       "margin": 1226,
-      "margin_pct": 4.938768933290364,
+      "margin_pct": 4.619268301872575,
       "winner": "REP",
       "color": "#fcae91"
     },
@@ -113,9 +113,9 @@
       "dem_candidate": "Don Quick",
       "rep_candidate": "Cynthia Coffman",
       "margin": 1354,
-      "margin_pct": 16.89543299226354,
+      "margin_pct": 15.91069330199765,
       "winner": "REP",
-      "color": "#ef3b2c"
+      "color": "#e93a2d"
     },
     {
       "county": "Cheyenne",
@@ -126,7 +126,7 @@
       "dem_candidate": "Don Quick",
       "rep_candidate": "Cynthia Coffman",
       "margin": 714,
-      "margin_pct": 75.47568710359408,
+      "margin_pct": 71.1864406779661,
       "winner": "REP",
       "color": "#67000d"
     },
@@ -139,7 +139,7 @@
       "dem_candidate": "Don Quick",
       "rep_candidate": "Cynthia Coffman",
       "margin": 196,
-      "margin_pct": 4.792176039119805,
+      "margin_pct": 4.362341419986645,
       "winner": "REP",
       "color": "#fcae91"
     },
@@ -152,9 +152,9 @@
       "dem_candidate": "Don Quick",
       "rep_candidate": "Cynthia Coffman",
       "margin": 211,
-      "margin_pct": 6.423135464231354,
+      "margin_pct": 6.2223532881156,
       "winner": "REP",
-      "color": "#fb6a4a"
+      "color": "#f7634b"
     },
     {
       "county": "Costilla",
@@ -165,7 +165,7 @@
       "dem_candidate": "Don Quick",
       "rep_candidate": "Cynthia Coffman",
       "margin": -416,
-      "margin_pct": -32.75590551181102,
+      "margin_pct": -30.34281546316557,
       "winner": "DEM",
       "color": "#08519c"
     },
@@ -178,7 +178,7 @@
       "dem_candidate": "Don Quick",
       "rep_candidate": "Cynthia Coffman",
       "margin": 564,
-      "margin_pct": 46.766169154228855,
+      "margin_pct": 44.304791830322074,
       "winner": "REP",
       "color": "#67000d"
     },
@@ -191,7 +191,7 @@
       "dem_candidate": "Don Quick",
       "rep_candidate": "Cynthia Coffman",
       "margin": 1033,
-      "margin_pct": 45.326897762176394,
+      "margin_pct": 43.31236897274633,
       "winner": "REP",
       "color": "#67000d"
     },
@@ -204,7 +204,7 @@
       "dem_candidate": "Don Quick",
       "rep_candidate": "Cynthia Coffman",
       "margin": 5882,
-      "margin_pct": 47.95369313549649,
+      "margin_pct": 45.05553427805439,
       "winner": "REP",
       "color": "#67000d"
     },
@@ -217,9 +217,9 @@
       "dem_candidate": "Don Quick",
       "rep_candidate": "Cynthia Coffman",
       "margin": -84349,
-      "margin_pct": -40.40922308934209,
+      "margin_pct": -38.158507842152645,
       "winner": "DEM",
-      "color": "#08306b"
+      "color": "#08519c"
     },
     {
       "county": "Dolores",
@@ -230,7 +230,7 @@
       "dem_candidate": "Don Quick",
       "rep_candidate": "Cynthia Coffman",
       "margin": 447,
-      "margin_pct": 52.899408284023664,
+      "margin_pct": 49.01315789473684,
       "winner": "REP",
       "color": "#67000d"
     },
@@ -243,7 +243,7 @@
       "dem_candidate": "Don Quick",
       "rep_candidate": "Cynthia Coffman",
       "margin": 48029,
-      "margin_pct": 38.30033253323339,
+      "margin_pct": 36.284449413755596,
       "winner": "REP",
       "color": "#a50f15"
     },
@@ -256,7 +256,7 @@
       "dem_candidate": "Don Quick",
       "rep_candidate": "Cynthia Coffman",
       "margin": 46,
-      "margin_pct": 0.3058510638297872,
+      "margin_pct": 0.28573203304553074,
       "winner": "REP",
       "color": "#f7f7f7"
     },
@@ -269,7 +269,7 @@
       "dem_candidate": "Don Quick",
       "rep_candidate": "Cynthia Coffman",
       "margin": 76882,
-      "margin_pct": 37.37688022013282,
+      "margin_pct": 35.19529032612477,
       "winner": "REP",
       "color": "#a50f15"
     },
@@ -282,7 +282,7 @@
       "dem_candidate": "Don Quick",
       "rep_candidate": "Cynthia Coffman",
       "margin": 7041,
-      "margin_pct": 62.492233957575216,
+      "margin_pct": 58.1708526107072,
       "winner": "REP",
       "color": "#67000d"
     },
@@ -295,7 +295,7 @@
       "dem_candidate": "Don Quick",
       "rep_candidate": "Cynthia Coffman",
       "margin": 6764,
-      "margin_pct": 43.53198609859699,
+      "margin_pct": 40.45696512949339,
       "winner": "REP",
       "color": "#67000d"
     },
@@ -308,9 +308,9 @@
       "dem_candidate": "Don Quick",
       "rep_candidate": "Cynthia Coffman",
       "margin": 3256,
-      "margin_pct": 19.009808500700608,
+      "margin_pct": 17.736136834077787,
       "winner": "REP",
-      "color": "#ef3b2c"
+      "color": "#e93a2d"
     },
     {
       "county": "Gilpin",
@@ -321,7 +321,7 @@
       "dem_candidate": "Don Quick",
       "rep_candidate": "Cynthia Coffman",
       "margin": 68,
-      "margin_pct": 2.7005559968228754,
+      "margin_pct": 2.4478041756659468,
       "winner": "REP",
       "color": "#fcae91"
     },
@@ -334,7 +334,7 @@
       "dem_candidate": "Don Quick",
       "rep_candidate": "Cynthia Coffman",
       "margin": 1621,
-      "margin_pct": 27.057252545484893,
+      "margin_pct": 25.139578163771713,
       "winner": "REP",
       "color": "#cb181d"
     },
@@ -347,9 +347,9 @@
       "dem_candidate": "Don Quick",
       "rep_candidate": "Cynthia Coffman",
       "margin": -224,
-      "margin_pct": -3.796610169491525,
+      "margin_pct": -3.5049288061336252,
       "winner": "DEM",
-      "color": "#c6dbef"
+      "color": "#9ecae1"
     },
     {
       "county": "Hinsdale",
@@ -360,9 +360,9 @@
       "dem_candidate": "Don Quick",
       "rep_candidate": "Cynthia Coffman",
       "margin": 144,
-      "margin_pct": 31.30434782608696,
+      "margin_pct": 29.690721649484537,
       "winner": "REP",
-      "color": "#a50f15"
+      "color": "#cb181d"
     },
     {
       "county": "Huerfano",
@@ -373,7 +373,7 @@
       "dem_candidate": "Don Quick",
       "rep_candidate": "Cynthia Coffman",
       "margin": 63,
-      "margin_pct": 2.2144112478031635,
+      "margin_pct": 2.0860927152317883,
       "winner": "REP",
       "color": "#fcae91"
     },
@@ -386,7 +386,7 @@
       "dem_candidate": "Don Quick",
       "rep_candidate": "Cynthia Coffman",
       "margin": 416,
-      "margin_pct": 63.80368098159509,
+      "margin_pct": 61.08663729809104,
       "winner": "REP",
       "color": "#67000d"
     },
@@ -399,9 +399,9 @@
       "dem_candidate": "Don Quick",
       "rep_candidate": "Cynthia Coffman",
       "margin": 21247,
-      "margin_pct": 9.422716165455215,
+      "margin_pct": 8.762119206390445,
       "winner": "REP",
-      "color": "#fb6a4a"
+      "color": "#f7634b"
     },
     {
       "county": "Kiowa",
@@ -412,7 +412,7 @@
       "dem_candidate": "Don Quick",
       "rep_candidate": "Cynthia Coffman",
       "margin": 490,
-      "margin_pct": 72.05882352941177,
+      "margin_pct": 70.10014306151645,
       "winner": "REP",
       "color": "#67000d"
     },
@@ -425,7 +425,7 @@
       "dem_candidate": "Don Quick",
       "rep_candidate": "Cynthia Coffman",
       "margin": 1987,
-      "margin_pct": 70.53603123890665,
+      "margin_pct": 67.26472579553149,
       "winner": "REP",
       "color": "#67000d"
     },
@@ -438,7 +438,7 @@
       "dem_candidate": "Don Quick",
       "rep_candidate": "Cynthia Coffman",
       "margin": 292,
-      "margin_pct": 1.450139054429877,
+      "margin_pct": 1.371793667199098,
       "winner": "REP",
       "color": "#fcae91"
     },
@@ -451,9 +451,9 @@
       "dem_candidate": "Don Quick",
       "rep_candidate": "Cynthia Coffman",
       "margin": -111,
-      "margin_pct": -5.288232491662696,
+      "margin_pct": -4.836601307189543,
       "winner": "DEM",
-      "color": "#c6dbef"
+      "color": "#9ecae1"
     },
     {
       "county": "Larimer",
@@ -464,9 +464,9 @@
       "dem_candidate": "Don Quick",
       "rep_candidate": "Cynthia Coffman",
       "margin": 13286,
-      "margin_pct": 10.308654428081502,
+      "margin_pct": 9.612212414990594,
       "winner": "REP",
-      "color": "#ef3b2c"
+      "color": "#f7634b"
     },
     {
       "county": "Las Animas",
@@ -477,7 +477,7 @@
       "dem_candidate": "Don Quick",
       "rep_candidate": "Cynthia Coffman",
       "margin": 276,
-      "margin_pct": 5.4892601431980905,
+      "margin_pct": 5.190897122437465,
       "winner": "REP",
       "color": "#fcae91"
     },
@@ -490,7 +490,7 @@
       "dem_candidate": "Don Quick",
       "rep_candidate": "Cynthia Coffman",
       "margin": 1201,
-      "margin_pct": 65.44959128065395,
+      "margin_pct": 61.907216494845365,
       "winner": "REP",
       "color": "#67000d"
     },
@@ -503,7 +503,7 @@
       "dem_candidate": "Don Quick",
       "rep_candidate": "Cynthia Coffman",
       "margin": 4168,
-      "margin_pct": 59.0870428125886,
+      "margin_pct": 56.16493733998114,
       "winner": "REP",
       "color": "#67000d"
     },
@@ -516,9 +516,9 @@
       "dem_candidate": "Don Quick",
       "rep_candidate": "Cynthia Coffman",
       "margin": 21290,
-      "margin_pct": 41.05441783331405,
+      "margin_pct": 38.244592943881585,
       "winner": "REP",
-      "color": "#67000d"
+      "color": "#a50f15"
     },
     {
       "county": "Mineral",
@@ -529,9 +529,9 @@
       "dem_candidate": "Don Quick",
       "rep_candidate": "Cynthia Coffman",
       "margin": 157,
-      "margin_pct": 30.485436893203882,
+      "margin_pct": 28.390596745027125,
       "winner": "REP",
-      "color": "#a50f15"
+      "color": "#cb181d"
     },
     {
       "county": "Moffat",
@@ -542,7 +542,7 @@
       "dem_candidate": "Don Quick",
       "rep_candidate": "Cynthia Coffman",
       "margin": 3024,
-      "margin_pct": 68.04680468046804,
+      "margin_pct": 63.8109305760709,
       "winner": "REP",
       "color": "#67000d"
     },
@@ -555,7 +555,7 @@
       "dem_candidate": "Don Quick",
       "rep_candidate": "Cynthia Coffman",
       "margin": 2894,
-      "margin_pct": 33.487618606803984,
+      "margin_pct": 31.37467476149176,
       "winner": "REP",
       "color": "#a50f15"
     },
@@ -568,7 +568,7 @@
       "dem_candidate": "Don Quick",
       "rep_candidate": "Cynthia Coffman",
       "margin": 7322,
-      "margin_pct": 48.86545648691938,
+      "margin_pct": 46.004021110831864,
       "winner": "REP",
       "color": "#67000d"
     },
@@ -581,7 +581,7 @@
       "dem_candidate": "Don Quick",
       "rep_candidate": "Cynthia Coffman",
       "margin": 4169,
-      "margin_pct": 51.247695144437614,
+      "margin_pct": 48.61240671641791,
       "winner": "REP",
       "color": "#67000d"
     },
@@ -594,7 +594,7 @@
       "dem_candidate": "Don Quick",
       "rep_candidate": "Cynthia Coffman",
       "margin": 1497,
-      "margin_pct": 24.219381977026373,
+      "margin_pct": 23.11969111969112,
       "winner": "REP",
       "color": "#cb181d"
     },
@@ -607,7 +607,7 @@
       "dem_candidate": "Don Quick",
       "rep_candidate": "Cynthia Coffman",
       "margin": 87,
-      "margin_pct": 3.660075725704669,
+      "margin_pct": 3.4305993690851735,
       "winner": "REP",
       "color": "#fcae91"
     },
@@ -620,7 +620,7 @@
       "dem_candidate": "Don Quick",
       "rep_candidate": "Cynthia Coffman",
       "margin": 2583,
-      "margin_pct": 36.06030992600866,
+      "margin_pct": 33.09417040358744,
       "winner": "REP",
       "color": "#a50f15"
     },
@@ -633,7 +633,7 @@
       "dem_candidate": "Don Quick",
       "rep_candidate": "Cynthia Coffman",
       "margin": 1117,
-      "margin_pct": 61.81516325401218,
+      "margin_pct": 59.225874867444325,
       "winner": "REP",
       "color": "#67000d"
     },
@@ -646,7 +646,7 @@
       "dem_candidate": "Don Quick",
       "rep_candidate": "Cynthia Coffman",
       "margin": -2376,
-      "margin_pct": -34.494773519163765,
+      "margin_pct": -32.592592592592595,
       "winner": "DEM",
       "color": "#08519c"
     },
@@ -659,7 +659,7 @@
       "dem_candidate": "Don Quick",
       "rep_candidate": "Cynthia Coffman",
       "margin": 1902,
-      "margin_pct": 51.7691888949374,
+      "margin_pct": 49.466840052015606,
       "winner": "REP",
       "color": "#67000d"
     },
@@ -672,7 +672,7 @@
       "dem_candidate": "Don Quick",
       "rep_candidate": "Cynthia Coffman",
       "margin": 1045,
-      "margin_pct": 1.8908209238786258,
+      "margin_pct": 1.7966130834694405,
       "winner": "REP",
       "color": "#fcae91"
     },
@@ -685,7 +685,7 @@
       "dem_candidate": "Don Quick",
       "rep_candidate": "Cynthia Coffman",
       "margin": 1895,
-      "margin_pct": 77.12657712657712,
+      "margin_pct": 72.8565936178393,
       "winner": "REP",
       "color": "#67000d"
     },
@@ -698,7 +698,7 @@
       "dem_candidate": "Don Quick",
       "rep_candidate": "Cynthia Coffman",
       "margin": 1363,
-      "margin_pct": 32.91475489012316,
+      "margin_pct": 31.083238312428733,
       "winner": "REP",
       "color": "#a50f15"
     },
@@ -711,9 +711,9 @@
       "dem_candidate": "Don Quick",
       "rep_candidate": "Cynthia Coffman",
       "margin": -89,
-      "margin_pct": -0.971934039532598,
+      "margin_pct": -0.9143209369221287,
       "winner": "DEM",
-      "color": "#e1f5fe"
+      "color": "#c7ddf0"
     },
     {
       "county": "Saguache",
@@ -724,9 +724,9 @@
       "dem_candidate": "Don Quick",
       "rep_candidate": "Cynthia Coffman",
       "margin": -171,
-      "margin_pct": -8.031939877876937,
+      "margin_pct": -7.3898012100259285,
       "winner": "DEM",
-      "color": "#9ecae1"
+      "color": "#5b9fd0"
     },
     {
       "county": "San Juan",
@@ -737,9 +737,9 @@
       "dem_candidate": "Don Quick",
       "rep_candidate": "Cynthia Coffman",
       "margin": -17,
-      "margin_pct": -4.415584415584416,
+      "margin_pct": -4.009433962264151,
       "winner": "DEM",
-      "color": "#c6dbef"
+      "color": "#9ecae1"
     },
     {
       "county": "San Miguel",
@@ -750,7 +750,7 @@
       "dem_candidate": "Don Quick",
       "rep_candidate": "Cynthia Coffman",
       "margin": -982,
-      "margin_pct": -35.4001441961067,
+      "margin_pct": -32.30263157894736,
       "winner": "DEM",
       "color": "#08519c"
     },
@@ -763,7 +763,7 @@
       "dem_candidate": "Don Quick",
       "rep_candidate": "Cynthia Coffman",
       "margin": 610,
-      "margin_pct": 58.206106870229014,
+      "margin_pct": 54.56171735241503,
       "winner": "REP",
       "color": "#67000d"
     },
@@ -776,9 +776,9 @@
       "dem_candidate": "Don Quick",
       "rep_candidate": "Cynthia Coffman",
       "margin": -1116,
-      "margin_pct": -11.309282529387922,
+      "margin_pct": -10.518378887841658,
       "winner": "DEM",
-      "color": "#6baed6"
+      "color": "#3f8fc9"
     },
     {
       "county": "Teller",
@@ -789,7 +789,7 @@
       "dem_candidate": "Don Quick",
       "rep_candidate": "Cynthia Coffman",
       "margin": 4746,
-      "margin_pct": 46.5202901391884,
+      "margin_pct": 43.342465753424655,
       "winner": "REP",
       "color": "#67000d"
     },
@@ -802,7 +802,7 @@
       "dem_candidate": "Don Quick",
       "rep_candidate": "Cynthia Coffman",
       "margin": 1664,
-      "margin_pct": 77.46741154562383,
+      "margin_pct": 73.98843930635837,
       "winner": "REP",
       "color": "#67000d"
     },
@@ -815,7 +815,7 @@
       "dem_candidate": "Don Quick",
       "rep_candidate": "Cynthia Coffman",
       "margin": 30131,
-      "margin_pct": 36.9447135132484,
+      "margin_pct": 34.597145514461886,
       "winner": "REP",
       "color": "#a50f15"
     },
@@ -828,7 +828,7 @@
       "dem_candidate": "Don Quick",
       "rep_candidate": "Cynthia Coffman",
       "margin": 2745,
-      "margin_pct": 70.58369760863975,
+      "margin_pct": 67.82802075611563,
       "winner": "REP",
       "color": "#67000d"
     }

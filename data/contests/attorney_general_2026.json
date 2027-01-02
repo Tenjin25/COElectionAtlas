@@ -3,6 +3,7 @@
     "year": 2026,
     "contest_type": "attorney_general",
     "geography": "county",
+    "margin_basis": "total_votes",
     "status": "certified",
     "certification_date": "2026-11-27",
     "source": "Colorado Political Data precinct export of Colorado Secretary of State county Clarity results",
@@ -23,7 +24,7 @@
       "margin": -50633,
       "margin_pct": -25.845162805179957,
       "winner": "DEM",
-      "color": "#3182bd"
+      "color": "#2876b5"
     },
     {
       "county": "Alamosa",
@@ -36,7 +37,7 @@
       "margin": -131,
       "margin_pct": -2.204273935722699,
       "winner": "DEM",
-      "color": "#c6dbef"
+      "color": "#9ecae1"
     },
     {
       "county": "Arapahoe",
@@ -49,7 +50,7 @@
       "margin": -74866,
       "margin_pct": -28.34823964194567,
       "winner": "DEM",
-      "color": "#3182bd"
+      "color": "#2876b5"
     },
     {
       "county": "Archuleta",
@@ -127,7 +128,7 @@
       "margin": -2435,
       "margin_pct": -19.108530173428548,
       "winner": "DEM",
-      "color": "#6baed6"
+      "color": "#3f8fc9"
     },
     {
       "county": "Cheyenne",
@@ -153,7 +154,7 @@
       "margin": -1003,
       "margin_pct": -20.291321060084968,
       "winner": "DEM",
-      "color": "#3182bd"
+      "color": "#2876b5"
     },
     {
       "county": "Conejos",
@@ -166,7 +167,7 @@
       "margin": 347,
       "margin_pct": 10.096013965667733,
       "winner": "REP",
-      "color": "#ef3b2c"
+      "color": "#e93a2d"
     },
     {
       "county": "Costilla",
@@ -257,7 +258,7 @@
       "margin": 12461,
       "margin_pct": 6.160303343401935,
       "winner": "REP",
-      "color": "#fb6a4a"
+      "color": "#f7634b"
     },
     {
       "county": "Eagle",
@@ -270,7 +271,7 @@
       "margin": -6678,
       "margin_pct": -29.118339583151652,
       "winner": "DEM",
-      "color": "#3182bd"
+      "color": "#2876b5"
     },
     {
       "county": "El Paso",
@@ -322,7 +323,7 @@
       "margin": -2847,
       "margin_pct": -11.302552701576085,
       "winner": "DEM",
-      "color": "#6baed6"
+      "color": "#3f8fc9"
     },
     {
       "county": "Gilpin",
@@ -335,7 +336,7 @@
       "margin": -454,
       "margin_pct": -13.38443396226415,
       "winner": "DEM",
-      "color": "#6baed6"
+      "color": "#3f8fc9"
     },
     {
       "county": "Grand",
@@ -374,7 +375,7 @@
       "margin": 55,
       "margin_pct": 11.201629327902241,
       "winner": "REP",
-      "color": "#ef3b2c"
+      "color": "#e93a2d"
     },
     {
       "county": "Huerfano",
@@ -413,7 +414,7 @@
       "margin": -71191,
       "margin_pct": -23.270888426172597,
       "winner": "DEM",
-      "color": "#3182bd"
+      "color": "#2876b5"
     },
     {
       "county": "Kiowa",
@@ -452,7 +453,7 @@
       "margin": -8040,
       "margin_pct": -26.992546834083125,
       "winner": "DEM",
-      "color": "#3182bd"
+      "color": "#2876b5"
     },
     {
       "county": "Lake",
@@ -465,7 +466,7 @@
       "margin": -913,
       "margin_pct": -27.541478129713425,
       "winner": "DEM",
-      "color": "#3182bd"
+      "color": "#2876b5"
     },
     {
       "county": "Larimer",
@@ -478,7 +479,7 @@
       "margin": -45443,
       "margin_pct": -24.130863056834414,
       "winner": "DEM",
-      "color": "#3182bd"
+      "color": "#2876b5"
     },
     {
       "county": "Las Animas",
@@ -530,7 +531,7 @@
       "margin": 11814,
       "margin_pct": 15.705511685411183,
       "winner": "REP",
-      "color": "#ef3b2c"
+      "color": "#e93a2d"
     },
     {
       "county": "Mineral",
@@ -543,7 +544,7 @@
       "margin": 89,
       "margin_pct": 14.149443561208267,
       "winner": "REP",
-      "color": "#ef3b2c"
+      "color": "#e93a2d"
     },
     {
       "county": "Moffat",
@@ -569,7 +570,7 @@
       "margin": 1583,
       "margin_pct": 12.648821414302835,
       "winner": "REP",
-      "color": "#ef3b2c"
+      "color": "#e93a2d"
     },
     {
       "county": "Montrose",
@@ -621,7 +622,7 @@
       "margin": -830,
       "margin_pct": -23.619806488332383,
       "winner": "DEM",
-      "color": "#3182bd"
+      "color": "#2876b5"
     },
     {
       "county": "Park",
@@ -634,7 +635,7 @@
       "margin": 1298,
       "margin_pct": 13.384202928438855,
       "winner": "REP",
-      "color": "#ef3b2c"
+      "color": "#e93a2d"
     },
     {
       "county": "Phillips",
@@ -686,7 +687,7 @@
       "margin": -4570,
       "margin_pct": -6.700486774969209,
       "winner": "DEM",
-      "color": "#9ecae1"
+      "color": "#5b9fd0"
     },
     {
       "county": "Rio Blanco",
@@ -712,7 +713,7 @@
       "margin": 694,
       "margin_pct": 14.410299003322258,
       "winner": "REP",
-      "color": "#ef3b2c"
+      "color": "#e93a2d"
     },
     {
       "county": "Routt",
@@ -725,7 +726,7 @@
       "margin": -4021,
       "margin_pct": -29.90258050122704,
       "winner": "DEM",
-      "color": "#3182bd"
+      "color": "#2876b5"
     },
     {
       "county": "Saguache",
@@ -738,7 +739,7 @@
       "margin": -485,
       "margin_pct": -17.720131530873218,
       "winner": "DEM",
-      "color": "#6baed6"
+      "color": "#3f8fc9"
     },
     {
       "county": "San Juan",
@@ -829,7 +830,7 @@
       "margin": 14542,
       "margin_pct": 9.865939374202828,
       "winner": "REP",
-      "color": "#fb6a4a"
+      "color": "#f7634b"
     },
     {
       "county": "Yuma",
