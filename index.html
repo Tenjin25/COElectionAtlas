@@ -4422,6 +4422,10 @@ body.focus-active #hover-tooltip[data-context="preview"] {
     color: #dc2626;
   }
 
+  .focus-pill-value.other {
+    color: #7c3aed;
+  }
+
   .focus-pill-value.tie {
     color: #475569;
   }
@@ -6736,12 +6740,13 @@ body.focus-active #hover-tooltip[data-context="preview"] {
     padding: 11px 12px;
     border-radius: 14px;
     border: 1px solid rgba(148, 163, 184, 0.16);
+    min-width: 0;
     background: rgba(255, 255, 255, 0.86);
   }
 
   .statewide-breakdown-head {
     display: flex;
-    align-items: center;
+    align-items: flex-start;
     gap: 8px;
     min-width: 0;
   }
@@ -6765,9 +6770,8 @@ body.focus-active #hover-tooltip[data-context="preview"] {
     letter-spacing: 0.06em;
     text-transform: uppercase;
     color: #64748b;
-    white-space: nowrap;
-    overflow: hidden;
-    text-overflow: ellipsis;
+    line-height: 1.3;
+    overflow-wrap: anywhere;
   }
 
   .statewide-breakdown-value {
@@ -10005,7 +10009,6 @@ document.addEventListener('DOMContentLoaded', function() {
                   <span class="contest-onboard-copy" id="contest-onboard-copy">Choose a contest, then hover or tap a county. Click/tap to pin details.</span>
                 </div>
                 <div class="contest-loading-indicator" id="contest-loading-indicator" aria-live="polite" aria-atomic="true" hidden>Loading…</div>
-                <div class="model-inputs-inline" id="model-inputs-inline" role="note" hidden></div>
                 <div class="contest-search-wrap contest-search-wrap-secondary">
                   <input id="contestSearch" type="search" placeholder="Search contests (e.g., President, Senate, 2008)..." autocomplete="off" spellcheck="false" data-testid="contest-search" aria-label="Search contests" />
                 </div>
@@ -10136,39 +10139,6 @@ document.addEventListener('DOMContentLoaded', function() {
                 <button id="scenario-reset-btn" class="tool-chip-btn tool-chip-btn-muted" type="button" data-testid="scenario-reset" aria-label="Reset scenario swing">Reset Swing</button>
                 <span></span>
               </div>
-              <div class="scenario-row" id="model-preset-row" style="display:none;">
-                <label for="model-preset">Model preset</label>
-                <select id="model-preset" data-testid="model-preset" aria-label="Model tuning preset"></select>
-                <span class="scenario-value" aria-hidden="true"></span>
-                <div class="scenario-help">Preset bundles for baseline assumptions and county behavior.</div>
-              </div>
-              <div class="scenario-row" id="model-blend-row" style="display:none;">
-                <label for="model-blend" id="model-blend-label">History vs fundamentals</label>
-                <input id="model-blend" type="range" min="0" max="1" step="0.05" value="0.5" data-testid="model-blend" aria-label="Model blend weight" />
-                <span class="scenario-value" id="model-blend-value">50%</span>
-                <div class="scenario-help">Higher values lean on county historical behavior; lower values lean on statewide environment anchoring.</div>
-              </div>
-              <div class="scenario-row" id="model-turnout-row" style="display:none;">
-                <label for="model-turnout">Expected turnout</label>
-                <input id="model-turnout" type="range" min="0.35" max="0.85" step="0.025" value="0.575" data-testid="model-turnout" aria-label="Model turnout factor" />
-                <span class="scenario-value" id="model-turnout-value">57.5%</span>
-                <div class="scenario-help">Scales the turnout baseline before county redistribution.</div>
-              </div>
-              <div class="scenario-row" id="model-bonus-row" style="display:none;">
-                <label for="model-bonus">Candidate overperformance</label>
-                <input id="model-bonus" type="range" min="0" max="1.5" step="0.1" value="1" data-testid="model-bonus" aria-label="Model candidate bonus scale" />
-                <span class="scenario-value" id="model-bonus-value">1.0x</span>
-                <div class="scenario-help">Scales county-level overperformance effects (for example, Cooper crossover strength) with guardrails.</div>
-              </div>
-              <div class="scenario-row scenario-row-actions" id="model-reset-row" style="display:none;">
-                <span></span>
-                <button id="model-reset-btn" class="tool-chip-btn tool-chip-btn-muted" type="button" data-testid="model-reset" aria-label="Reset model tuning">Reset Model</button>
-                <span></span>
-              </div>
-              <div class="model-tuning-note" id="model-tuning-note" style="display:none;">
-                Model tuning only affects the synthetic 2026 modeled contests.
-              </div>
-              <div class="model-summary-card" id="model-summary-card" style="display:none;" aria-live="polite"></div>
               <div class="scenario-row">
                 <label for="overlay-opacity-preset">Overlay</label>
                 <select id="overlay-opacity-preset" data-testid="overlay-preset" aria-label="Overlay opacity preset">
@@ -10187,7 +10157,6 @@ document.addEventListener('DOMContentLoaded', function() {
               </label>
               <div class="controls-panel-note">
                 Positive swing shifts margins toward Democrats. Negative values shift toward Republicans.
-                <span id="modeled-context-badge" class="modeled-context-badge" style="display:none;">Modeled Scenario</span>
               </div>
             </details>
             <details class="control-group control-group-analytics controls-disclosure" id="analytics-disclosure">
@@ -10503,7 +10472,7 @@ document.addEventListener('DOMContentLoaded', function() {
 
     // Cache destroyer token for static data requests.
     // Bump this value when you want browsers/CDNs to fetch fresh files immediately.
-    const DATA_CACHE_BUSTER = '2026-11-06-unofficial-county-results-v2-mobile-ready-v5';
+    const DATA_CACHE_BUSTER = '2027-01-01-2026-district-races-tancredo-v2';
     const APP_BUILD_ID = '2026-10-06-mobile-contest-ready-v4';
 
     function withCacheBuster(path) {
@@ -14009,6 +13978,7 @@ document.addEventListener('DOMContentLoaded', function() {
       if (!full || full.toUpperCase() === partyCode.toUpperCase()) return fallbackText;
       return `${full} (${partyCode})`;
     }
+
 
     function shouldUseCompactVoteCounterWinnerLabel() {
       try {
@@ -18713,6 +18683,11 @@ document.addEventListener('DOMContentLoaded', function() {
               [`${contestType}_margin`]: Number(r.margin) || 0,
               [`${contestType}_margin_pct`]: Number(r.margin_pct) || 0,
               [`${contestType}_winner`]: r.winner || '',
+              [`${contestType}_winner_candidate`]: r.winner_candidate || '',
+              [`${contestType}_winner_party`]: r.winner_party || '',
+              [`${contestType}_winner_margin_pct`]: Number(r.winner_margin_pct) || 0,
+              [`${contestType}_other_candidate`]: r.other_candidate || '',
+              [`${contestType}_other_candidate_votes`]: Number(r.other_candidate_votes) || 0,
               [`${contestType}_color`]: r.color || ''
             }));
 	          contestSliceCache.set(key, rows);
@@ -19427,6 +19402,7 @@ document.addEventListener('DOMContentLoaded', function() {
 	        const year = Number(entry.year);
 	        const rows = Number(entry.rows || entry.districts || 0) || 0;
 	        if (!contestType || rows <= 0) return;
+          if (currentView === 'counties' && ['us_house', 'state_house', 'state_senate'].includes(contestType)) return;
           if (/_model$/i.test(contestType) || /^nc_/i.test(contestType)) return;
 
           // Hide older NC judicial contests until we have reliable D/R-alignment (endorsement) data.
@@ -21066,6 +21042,12 @@ document.addEventListener('DOMContentLoaded', function() {
       return roundForDisplay(pct, 2);
     }
 
+    function competitivenessMarginValue(marginPct) {
+      const pct = Math.abs(Number(marginPct) || 0);
+      // Classify the one-decimal margin shown in county-facing summaries.
+      return roundForDisplay(pct, 1);
+    }
+
     function marginPctDisplayValue(repVotes, demVotes, totalVotes) {
       const rawMarginPct = marginPctValue(repVotes, demVotes, totalVotes);
       const t = Number(totalVotes) || 0;
@@ -21699,17 +21681,19 @@ document.addEventListener('DOMContentLoaded', function() {
       const repPct = (r / total) * 100;
       const otherPct = (o / total) * 100;
       const marginPct = competitivenessMarginValue(marginPctValue(r, d, total));
-      const winnerParty = repPct > demPct ? 'rep' : (demPct > repPct ? 'dem' : 'tie');
+      const namedOtherVotes = Math.min(o, normalizeWholeVoteCount(meta?.otherCandidateVotes));
+      const otherWins = namedOtherVotes > Math.max(d, r);
+      const winnerParty = otherWins ? 'other' : (repPct > demPct ? 'rep' : (demPct > repPct ? 'dem' : 'tie'));
       const winnerLabel = winnerParty === 'rep'
         ? formatVoteCounterWinnerLabel(resolvedCandidates.repCandidate, 'R', 'Republican')
         : (winnerParty === 'dem'
           ? formatVoteCounterWinnerLabel(resolvedCandidates.demCandidate, 'D', 'Democratic')
-          : 'Tie');
+          : (otherWins ? `${shortCandidateLabel(meta.otherCandidateName, 'Other')} (${meta.otherCandidateParty || 'Other'})` : 'Tie'));
       const winnerTitle = winnerParty === 'rep'
         ? formatVoteCounterCandidateLabel(resolvedCandidates.repCandidate, 'R', 'Republican')
         : (winnerParty === 'dem'
           ? formatVoteCounterCandidateLabel(resolvedCandidates.demCandidate, 'D', 'Democratic')
-          : 'Tie');
+          : (otherWins ? `${fullCandidateLabel(meta.otherCandidateName, 'Other')} (${meta.otherCandidateParty || 'Other'})` : 'Tie'));
       const leadLabel = isCountyContext
         ? leadCountyMarginPctLabel(r, d, total)
         : focusLeadMarginLabel(r, d, total);
@@ -21722,7 +21706,9 @@ document.addEventListener('DOMContentLoaded', function() {
         NaN,
         { precision: isCountyContext ? 'county' : 'default' }
       );
-      const leadDisplayLabel = winnerCallMeta?.uncontested ? winnerCallMeta.shortLabel : leadLabel;
+      const otherLeadVotes = namedOtherVotes - Math.max(d, r);
+      const leadDisplayLabel = otherWins ? `${shortCandidateLabel(meta.otherCandidateName, 'Other')} +${(otherLeadVotes / total * 100).toFixed(2)}%`
+        : (winnerCallMeta?.uncontested ? winnerCallMeta.shortLabel : leadLabel);
 
       winnerEl.textContent = winnerLabel;
       winnerEl.className = `focus-pill-value ${winnerParty}`;
@@ -21737,13 +21723,14 @@ document.addEventListener('DOMContentLoaded', function() {
       barDemLabelEl.textContent = isCountyContext
         ? `${shortCandidateLabel(resolvedCandidates.demCandidate, 'Dem')} ${formatPctForCountyCloseRace(demPct, marginPct)}%`
         : formatFocusBarLabel(resolvedCandidates.demCandidate, demPct, 'Dem', marginPct);
-      barMidLabelEl.textContent = '50%';
+      barMidLabelEl.textContent = namedOtherVotes > 0
+        ? `${shortCandidateLabel(meta.otherCandidateName, 'Other')} ${(namedOtherVotes / total * 100).toFixed(2)}%` : '50%';
       barRepLabelEl.textContent = isCountyContext
         ? `${shortCandidateLabel(resolvedCandidates.repCandidate, 'Rep')} ${formatPctForCountyCloseRace(repPct, marginPct)}%`
         : formatFocusBarLabel(resolvedCandidates.repCandidate, repPct, 'Rep', marginPct);
       if (totalMetaEl) totalMetaEl.textContent = `${total.toLocaleString()} total votes`;
       if (leadMetaEl) {
-        leadMetaEl.textContent = winnerParty === 'tie'
+        leadMetaEl.textContent = otherWins ? leadDisplayLabel : winnerParty === 'tie'
           ? 'Even race'
           : (winnerCallMeta?.text || (isCountyContext
             ? compactCountyWinnerMarginLabel(r, d, total, resolvedCandidates.repCandidate, resolvedCandidates.demCandidate)
@@ -26152,12 +26139,19 @@ document.addEventListener('DOMContentLoaded', function() {
         repVotes,
         otherVotes,
         { demCandidate, repCandidate },
-        { kind: 'county', county: countyDisplay.toUpperCase(), contestType, year: Number(year) }
+        { kind: 'county', county: countyDisplay.toUpperCase(), contestType, year: Number(year),
+          otherCandidateName: row[`${contestType}_other_candidate`] || '',
+          otherCandidateVotes: Number(row[`${contestType}_other_candidate_votes`] || 0),
+          otherCandidateParty: 'American Constitution' }
       );
 
       const signedMarginPct = signedMarginPctFromVotes(demVotes, repVotes, totalVotes);
       const tierMeta = competitivenessTierMetaFromSignedMarginPct(signedMarginPct);
-      const winner = signedMarginPct > 0 ? 'R' : (signedMarginPct < 0 ? 'D' : 'T');
+      const otherCandidateVotes = contestType === 'governor' && Number(year) === 2010
+        ? Number(row[`${contestType}_other_candidate_votes`] || 0) : 0;
+      const otherCandidateName = (row[`${contestType}_other_candidate`] || '').toString();
+      const otherWins = otherCandidateVotes > Math.max(demVotes, repVotes);
+      const winner = otherWins ? 'O' : (signedMarginPct > 0 ? 'R' : (signedMarginPct < 0 ? 'D' : 'T'));
       const subtitle = `${formatContestLabel(contestType, year)}`;
 
       let demoLine = '';
@@ -26261,24 +26255,29 @@ document.addEventListener('DOMContentLoaded', function() {
           return '';
         }
       })();
-      const winnerName = winner === 'R'
+      const winnerName = winner === 'O' ? shortCandidateLabel(otherCandidateName, 'Other') : winner === 'R'
         ? shortCandidateLabel(repCandidate, 'Republican')
         : (winner === 'D' ? shortCandidateLabel(demCandidate, 'Democratic') : 'Tie');
-      const winnerParty = winner === 'R' ? 'rep' : (winner === 'D' ? 'dem' : 'tie');
+      const winnerParty = winner === 'O' ? 'other' : (winner === 'R' ? 'rep' : (winner === 'D' ? 'dem' : 'tie'));
+      const otherLeadVotes = otherCandidateVotes - Math.max(demVotes, repVotes);
       const votehubCore = buildVotehubResultsTooltip({
         title: `${countyDisplay} County`,
         subtitle: currentVizMode === 'demographics' && demoLine ? 'Demographics' : 'County',
         demName: demCandidate,
         repName: repCandidate,
         otherName: 'Other',
+        otherCandidateName,
+        otherCandidateVotes,
+        otherCandidateParty: 'American Constitution',
         demVotes,
         repVotes,
         otherVotes,
         totalVotes,
         winnerName,
         winnerParty,
-        marginPct: Math.abs(signedMarginPct),
-        winnerLineText: marginCall?.text || '',
+        marginPct: otherWins ? otherLeadVotes / totalVotes * 100 : Math.abs(signedMarginPct),
+        winnerLineText: otherWins ? `${winnerName} +${(otherLeadVotes / totalVotes * 100).toFixed(2)}%` : (marginCall?.text || ''),
+        winnerMarginVotes: otherWins ? otherLeadVotes : undefined,
         prevSignedMarginPct: prevSignedForFlip,
         currentSignedMarginPct: signedMarginPct,
         flipYearLabel: vizPrevCache?.prevYear || null,
@@ -26738,7 +26737,10 @@ document.addEventListener('DOMContentLoaded', function() {
         repVotes,
         otherVotes,
         { demCandidate, repCandidate },
-        { kind: 'district', scope, districtNum: Number(districtNum), contestType, year: Number(year) }
+        { kind: 'district', scope, districtNum: Number(districtNum), contestType, year: Number(year),
+          otherCandidateName: row.other_candidate || '',
+          otherCandidateVotes: Number(row.other_candidate_votes || 0),
+          otherCandidateParty: row.other_candidate_party === 'ACN' ? 'American Constitution' : (row.other_candidate_party || 'Other') }
       );
 
       const signedMarginPct = ('margin_pct' in row) ? Number(row.margin_pct || 0) : signedMarginPctFromVotes(demVotes, repVotes, totalVotes);
@@ -26763,10 +26765,14 @@ document.addEventListener('DOMContentLoaded', function() {
       const districtTitle = scope === 'congressional'
         ? `CO-${String(districtNum).padStart(2, '0')}`
         : `${scope === 'state_senate' ? 'SD' : 'HD'}-${String(districtNum).padStart(2, '0')}`;
-      const winnerName = signedMarginPct > 0
+      const namedOtherVotes = contestType === 'governor' && Number(year) === 2010
+        ? Number(row.other_candidate_votes || 0) : 0;
+      const otherWins = namedOtherVotes > Math.max(demVotes, repVotes);
+      const otherLeadVotes = namedOtherVotes - Math.max(demVotes, repVotes);
+      const winnerName = otherWins ? 'Tancredo' : signedMarginPct > 0
         ? shortCandidateLabel(repCandidate, 'Republican')
         : (signedMarginPct < 0 ? shortCandidateLabel(demCandidate, 'Democratic') : 'Tie');
-      const winnerParty = signedMarginPct > 0 ? 'rep' : (signedMarginPct < 0 ? 'dem' : 'tie');
+      const winnerParty = otherWins ? 'other' : (signedMarginPct > 0 ? 'rep' : (signedMarginPct < 0 ? 'dem' : 'tie'));
       const marginCall = winnerMarginCall(repVotes, demVotes, totalVotes, repCandidate, demCandidate, signedMarginPct);
       let shiftDelta = NaN;
       let shiftClass = 'tie';
@@ -26780,14 +26786,18 @@ document.addEventListener('DOMContentLoaded', function() {
         demName: demCandidate,
         repName: repCandidate,
         otherName: 'Other',
+        otherCandidateName: namedOtherVotes > 0 ? 'Tom Tancredo' : '',
+        otherCandidateVotes: namedOtherVotes,
+        otherCandidateParty: 'American Constitution',
         demVotes,
         repVotes,
         otherVotes,
         totalVotes,
         winnerName,
         winnerParty,
-        marginPct: Math.abs(signedMarginPct),
-        winnerLineText: marginCall?.text || '',
+        marginPct: otherWins ? otherLeadVotes / totalVotes * 100 : Math.abs(signedMarginPct),
+        winnerLineText: otherWins ? `Tancredo +${(otherLeadVotes / totalVotes * 100).toFixed(2)}%` : (marginCall?.text || ''),
+        winnerMarginVotes: otherWins ? otherLeadVotes : undefined,
         prevSignedMarginPct: prevSignedForFlip,
         currentSignedMarginPct: signedMarginPct,
         flipYearLabel: prevYearForFlip,
@@ -28659,6 +28669,9 @@ document.addEventListener('DOMContentLoaded', function() {
       demName,
       repName,
       otherName,
+      otherCandidateName,
+      otherCandidateVotes,
+      otherCandidateParty,
       demVotes,
       repVotes,
       otherVotes,
@@ -28667,6 +28680,7 @@ document.addEventListener('DOMContentLoaded', function() {
       winnerParty,
       marginPct,
       winnerLineText,
+      winnerMarginVotes,
       prevSignedMarginPct,
       currentSignedMarginPct,
       flipYearLabel,
@@ -28703,29 +28717,33 @@ document.addEventListener('DOMContentLoaded', function() {
       const demLabel = normalizeCandidateLabel(demName, 'Democratic');
       const repLabel = normalizeCandidateLabel(repName, 'Republican');
       const otherLabel = normalizeCandidateLabel(otherName, 'Other');
+      const namedOtherVotes = Math.min(oVotes, Math.max(0, normalizeWholeVoteCount(otherCandidateVotes)));
+      const namedOtherLabel = namedOtherVotes > 0
+        ? `${normalizeCandidateLabel(otherCandidateName, 'Other')} (${String(otherCandidateParty || 'Other')})` : '';
 
       const candidateRows = [
         { partyClass: 'rep', label: repLabel, votes: rVotes, pct: repPct },
         { partyClass: 'dem', label: demLabel, votes: dVotes, pct: demPct }
       ];
-      if (oVotes > 0) candidateRows.push({ partyClass: 'other', label: otherLabel, votes: oVotes, pct: otherPct });
+      if (namedOtherVotes > 0) candidateRows.push({ partyClass: 'other', label: namedOtherLabel, votes: namedOtherVotes, pct: safeTotal > 0 ? namedOtherVotes / safeTotal * 100 : 0 });
+      if (oVotes > namedOtherVotes) candidateRows.push({ partyClass: 'other', label: otherLabel, votes: oVotes - namedOtherVotes, pct: safeTotal > 0 ? (oVotes - namedOtherVotes) / safeTotal * 100 : 0 });
       candidateRows.sort((a, b) => (Number(b.votes || 0) - Number(a.votes || 0)));
       candidateRows.forEach(row => {
         rows.push(`<div class="vhr-row ${row.partyClass}"><span class="vhr-dot"></span><span class="vhr-name">${escapeHtml(row.label)}</span><span class="vhr-votes">${escapeHtml(formatVotehubVotes(row.votes))}</span><span class="vhr-pct">${escapeHtml(pctFormatter(row.pct))}%</span></div>`);
       });
 
       const winnerPartyKey = String(winnerParty || '').toLowerCase();
-      const winnerShort = winnerPartyKey === 'rep' ? 'Trump' : (winnerPartyKey === 'dem' ? 'Harris' : 'Tie');
+      const winnerShort = winnerPartyKey === 'rep' ? repLabel : (winnerPartyKey === 'dem' ? demLabel : (winnerPartyKey === 'other' ? namedOtherLabel : 'Tie'));
       const winnerText = normalizeCandidateLabel(winnerName || winnerShort, winnerShort || 'Tie');
-      const winnerToneClass = winnerPartyKey === 'rep' ? 'rep' : (winnerPartyKey === 'dem' ? 'dem' : 'tie');
+      const winnerToneClass = winnerPartyKey === 'rep' ? 'rep' : (winnerPartyKey === 'dem' ? 'dem' : (winnerPartyKey === 'other' ? 'other' : 'tie'));
       const winnerDisplayText = (winnerLineText || '').toString().trim() || `${winnerText} +${marginFormatter(marginAbs)}%`;
       const voteLeadStyle = winnerToneClass === 'rep'
         ? 'font-size:12px;font-weight:800;opacity:0.96;color:#fecaca;font-family:\"JetBrains Mono\",\"Consolas\",\"SFMono-Regular\",monospace;'
         : (winnerToneClass === 'dem'
           ? 'font-size:12px;font-weight:800;opacity:0.96;color:#bfdbfe;font-family:\"JetBrains Mono\",\"Consolas\",\"SFMono-Regular\",monospace;'
-          : 'font-size:12px;font-weight:800;opacity:0.92;color:#e2e8f0;font-family:\"JetBrains Mono\",\"Consolas\",\"SFMono-Regular\",monospace;');
+          : `font-size:12px;font-weight:800;opacity:0.92;color:${winnerToneClass === 'other' ? '#c4b5fd' : '#e2e8f0'};font-family:\"JetBrains Mono\",\"Consolas\",\"SFMono-Regular\",monospace;`);
       const winnerLine = showWinnerLine
-        ? `<div class="vhr-winner ${winnerToneClass}" style="display:flex;align-items:baseline;justify-content:space-between;gap:10px;"><span>${escapeHtml(winnerDisplayText)}</span><span class="vhr-raw-lead ${winnerToneClass}" style="${voteLeadStyle}">${escapeHtml(`${formatVotehubVotes(Math.abs(rVotes - dVotes))} votes`)}</span></div>`
+        ? `<div class="vhr-winner ${winnerToneClass}" style="display:flex;align-items:baseline;justify-content:space-between;gap:10px;${winnerToneClass === 'other' ? 'color:#c4b5fd;' : ''}"><span>${escapeHtml(winnerDisplayText)}</span><span class="vhr-raw-lead ${winnerToneClass}" style="${voteLeadStyle}">${escapeHtml(`${formatVotehubVotes(Math.abs(Number.isFinite(Number(winnerMarginVotes)) ? Number(winnerMarginVotes) : rVotes - dVotes))} votes`)}</span></div>`
         : '';
       const prevSigned = Number(prevSignedMarginPct);
       const curSigned = Number(currentSignedMarginPct);
@@ -31131,12 +31149,15 @@ document.addEventListener('DOMContentLoaded', function() {
       const demPct = (demVotes / totalVotes) * 100.0;
       const repPct = (repVotes / totalVotes) * 100.0;
       const othPct = (otherVotes / totalVotes) * 100.0;
+      const namedOtherVotes = contestType === 'governor' && Number(year) === 2010
+        ? Number(row.other_candidate_votes || 0) : 0;
+      const otherWins = namedOtherVotes > Math.max(demVotes, repVotes);
       const signedRaw = Number(row.margin_pct);
       const signedMarginPct = Number.isFinite(signedRaw)
         ? signedRaw
         : signedMarginPctFromVotes(demVotes, repVotes, totalVotes);
       const marginPct = Math.abs(signedMarginPct);
-      const winnerParty = signedMarginPct > 0 ? 'R' : (signedMarginPct < 0 ? 'D' : 'TIE');
+      const winnerParty = otherWins ? 'American Constitution' : (signedMarginPct > 0 ? 'R' : (signedMarginPct < 0 ? 'D' : 'TIE'));
       const winnerCall = winnerMarginCall(repVotes, demVotes, totalVotes, repCandidate, demCandidate, signedMarginPct);
 
       let compLabel = '';
@@ -31167,11 +31188,15 @@ document.addEventListener('DOMContentLoaded', function() {
         compColor = '#6b7280';
       }
 
-      const winName = winnerParty === 'R'
+      if (otherWins) { compLabel = 'American Constitution plurality'; compColor = '#7c3aed'; }
+      const winName = otherWins ? 'Tom Tancredo' : winnerParty === 'R'
         ? fullCandidateLabel(repCandidate, 'Republican')
         : (winnerParty === 'D' ? fullCandidateLabel(demCandidate, 'Democratic') : 'Tie');
-      const winColor = winnerParty === 'R' ? '#dc2626' : (winnerParty === 'D' ? '#2563eb' : '#6b7280');
-      const marginLineText = winnerCall.uncontested
+      const winColor = otherWins ? '#7c3aed' : (winnerParty === 'R' ? '#dc2626' : (winnerParty === 'D' ? '#2563eb' : '#6b7280'));
+      const otherLead = namedOtherVotes - Math.max(demVotes, repVotes);
+      const marginLineText = otherWins
+        ? `Margin: Tancredo +${toFixedForDisplay(otherLead / totalVotes * 100, 2)}% <span style="color:#64748b;font-weight:600;">(${otherLead.toLocaleString()} votes)</span>`
+        : winnerCall.uncontested
         ? `Result: ${winnerCall.shortLabel}`
         : `Margin: ${winnerCall.text} <span style="color:#64748b;font-weight:600;">(${Math.abs(repVotes - demVotes).toLocaleString()} votes)</span>`;
 
@@ -31185,7 +31210,8 @@ document.addEventListener('DOMContentLoaded', function() {
           <div style="margin-top:8px;font-size:14px;">
             <div class="tooltip-vote-line"><span style="color:#2563eb;font-weight:800;">${fullCandidateLabel(demCandidate, 'Democratic')} (D)</span>: <span class="tooltip-vote-pct">${toFixedForDisplay(demPct, 2)}%</span> (${demVotes.toLocaleString()})</div>
             <div class="tooltip-vote-line"><span style="color:#dc2626;font-weight:800;">${fullCandidateLabel(repCandidate, 'Republican')} (R)</span>: <span class="tooltip-vote-pct">${toFixedForDisplay(repPct, 2)}%</span> (${repVotes.toLocaleString()})</div>
-            ${otherVotes > 0 ? `<div class="tooltip-vote-line"><span style="color:#6b7280;font-weight:800;">Other</span>: <span class="tooltip-vote-pct">${toFixedForDisplay(othPct, 2)}%</span> (${otherVotes.toLocaleString()})</div>` : ''}
+            ${namedOtherVotes > 0 ? `<div class="tooltip-vote-line"><span style="color:#7c3aed;font-weight:800;">Tom Tancredo (American Constitution)</span>: <span class="tooltip-vote-pct">${toFixedForDisplay(namedOtherVotes / totalVotes * 100, 2)}%</span> (${namedOtherVotes.toLocaleString()})</div>` : ''}
+            ${otherVotes > namedOtherVotes ? `<div class="tooltip-vote-line"><span style="color:#6b7280;font-weight:800;">Other</span>: <span class="tooltip-vote-pct">${toFixedForDisplay((otherVotes - namedOtherVotes) / totalVotes * 100, 2)}%</span> (${(otherVotes - namedOtherVotes).toLocaleString()})</div>` : ''}
             <div style="margin-top:6px;color:#374151;font-weight:700;">Total Votes: ${totalVotes.toLocaleString()}</div>
           </div>
           <div style="margin-top:8px;font-size:14px;font-weight:800;color:${compColor};">Competitiveness: ${compLabel}</div>
@@ -32039,6 +32065,7 @@ document.addEventListener('DOMContentLoaded', function() {
     }
 
     function colorForMarginMode(marginPctAbs, winner) {
+      if (winner === 'O') return '#7c3aed';
       return isColorblindModeActive()
         ? accessibilityMarginColor(marginPctAbs, winner)
         : categoryColorForMargin(marginPctAbs, winner);
@@ -32048,6 +32075,7 @@ document.addEventListener('DOMContentLoaded', function() {
       const cb = isColorblindModeActive();
       if (winner === 'R') return cb ? '#d65300' : '#dc2626';
       if (winner === 'D') return cb ? '#0072b2' : '#2563eb';
+      if (winner === 'O') return '#7c3aed';
       return '#9ca3af';
     }
 
@@ -32915,6 +32943,12 @@ document.addEventListener('DOMContentLoaded', function() {
                 [`${contestType}_total`]: 0,
                 [`${contestType}_dem_candidate`]: demCand,
                 [`${contestType}_rep_candidate`]: repCand,
+                [`${contestType}_winner`]: (row[`${contestType}_winner`] || '').toString(),
+                [`${contestType}_winner_candidate`]: (row[`${contestType}_winner_candidate`] || '').toString(),
+                [`${contestType}_winner_party`]: (row[`${contestType}_winner_party`] || '').toString(),
+                [`${contestType}_winner_margin_pct`]: Number(row[`${contestType}_winner_margin_pct`] || 0),
+                [`${contestType}_other_candidate`]: (row[`${contestType}_other_candidate`] || '').toString(),
+                [`${contestType}_other_candidate_votes`]: Number(row[`${contestType}_other_candidate_votes`] || 0),
                 __model_baseline_margin_pct: Number.isFinite(Number(row.__model_baseline_margin_pct)) ? Number(row.__model_baseline_margin_pct) : NaN,
                 __model_with_candidates_margin_pct: Number.isFinite(Number(row.__model_with_candidates_margin_pct)) ? Number(row.__model_with_candidates_margin_pct) : NaN,
                 __model_candidate_effect_d_pts: Number.isFinite(Number(row.__model_candidate_effect_d_pts)) ? Number(row.__model_candidate_effect_d_pts) : NaN,
@@ -33244,7 +33278,10 @@ document.addEventListener('DOMContentLoaded', function() {
           if (totalVotes === 0) continue;
           const demPct = (demVotes / totalVotes) * 100;
           const repPct = (repVotes / totalVotes) * 100;
-          const winner = repPct > demPct ? 'R' : (demPct > repPct ? 'D' : 'T');
+          const otherCandidateVotes = contestType === 'governor' && Number(year) === 2010
+            ? Number(row[`${contestType}_other_candidate_votes`] || 0) : 0;
+          const winner = otherCandidateVotes > Math.max(demVotes, repVotes)
+            ? 'O' : (repPct > demPct ? 'R' : (demPct > repPct ? 'D' : 'T'));
           const signedMarginPct = signedMarginPctFromVotes(demVotes, repVotes, totalVotes);
           const marginPctAbs = Math.abs(signedMarginPct);
           let color = '#e0e0e0';
@@ -33651,7 +33688,10 @@ document.addEventListener('DOMContentLoaded', function() {
 
             const signed = ('margin_pct' in row) ? Number(row.margin_pct || 0) : signedMarginPctFromVotes(demVotes, repVotes, rowTotalVotes);
             const winnerRaw = (row.winner || '').toString().toUpperCase();
-            const winner = winnerRaw.startsWith('REP') ? 'R' : (winnerRaw.startsWith('DEM') ? 'D' : winnerFromSignedMarginPct(signed));
+            const otherCandidateVotes = contestType === 'governor' && Number(year) === 2010
+              ? Number(row.other_candidate_votes || 0) : 0;
+            const winner = otherCandidateVotes > Math.max(demVotes, repVotes)
+              ? 'O' : (winnerRaw.startsWith('REP') ? 'R' : (winnerRaw.startsWith('DEM') ? 'D' : winnerFromSignedMarginPct(signed)));
             let color = '#e0e0e0';
             const districtNum = Number(districtId);
             if (mode === 'demographics') {

@@ -30,12 +30,84 @@ Note: Use `http://localhost` (not `file://`) so JSON/CSV fetches work correctly.
 
 - `scripts/build_co_elections_aggregated.py`
 - `scripts/build_2026_unofficial_county_contests.py` - converts `data/detailtxt.zip` from Colorado Election Night Reporting into county-only unofficial 2026 contest slices
+- `scripts/build_2026_statewide_district_contests.py` - builds 2026 district slices for the five statewide partisan races from statewide precinct and district exports
 - `scripts/build_crosswalks_co.py`
 - `scripts/build_district_contests_from_dra_vtd.mjs` - builds district slices from DRA's VTD election data instead of the weak precinct-ID bridge
 - `scripts/build_district_contests_from_matched_precincts.mjs` - fills non-DRA years by matching local precinct IDs to 2020 VTDs and using the same VTD-to-district allocation; older years with partial exact matches use a clearly-labeled county/district fallback for unmatched precinct rows
 - `scripts/build_district_statewide_from_crosswalks.mjs`
 - `scripts/build_precinct_id_bridge_report.mjs`
 - `scripts/validate_contest_manifests.mjs`
+
+## 2026 precinct-to-district pilot
+
+Official county precinct files can be normalized and aggregated without treating
+partial county coverage as a complete district result. The current pilot includes
+Douglas and Jefferson counties' official results-by-precinct PDFs; Boulder,
+Adams, El Paso, and Larimer counties' official Statement of Votes workbooks;
+Weld County's official Statement of Votes Cast PDF; and Montrose County's
+official precinct CSV exports. The pilot covers U.S. Senate, governor,
+secretary of state, treasurer, and attorney general.
+
+1. Download the [Douglas PDF](https://www.douglasco.gov/documents/2026-general-election-official-results-by-precinct.pdf/), [Jefferson PDF](https://www.jeffco.us/DocumentCenter/View/59754/StatementOfVotesCastRPT_FinalRedacted-PDF), [Boulder workbook](https://assets.bouldercounty.gov/wp-content/uploads/2026/11/2026G-Boulder-County-Official-Statement-of-Votes.xlsx), [Adams workbook](https://adamscountyco.gov/wp-content/uploads/2026/11/Adams-2026-General-SOVC_redacted.xlsx), [El Paso workbook](https://docs.google.com/spreadsheets/d/121olmWH32V3_L5fwXYXX-gk5I8hiqaYR/edit), and [Larimer workbook](https://www.larimer.gov/sites/default/files/2026gestatement-votes-castfinal-official.xlsx) to local paths.
+2. Run the corresponding `scripts/extract_{douglas,jefferson,boulder,adams,el_paso,larimer}_2026_precincts.py` command with each downloaded path. Download [Weld's PDF](https://www.weld.gov/files/sharedassets/public/v/1/departments/clerk-and-recorder/documents/elections/2026-general-election-sovc-public.pdf) and run `python scripts/extract_weld_2026_precincts.py INPUT.pdf`.
+3. Run `python scripts/extract_montrose_2026_precincts.py` to retrieve Montrose's five [official contest exports](https://electionstats.montrosecounty.net/eng/contests/view/1132).
+4. Run `python scripts/build_2026_partial_district_aggregates.py`.
+
+The generated precinct files live in `data/precinct_2026/`. The district report
+and coverage audit live in `data/reports/2026_district_partial_aggregates.csv`
+and `data/reports/2026_district_partial_coverage.json`. District assignments use
+2026 county ballot contest labels or, for Jefferson, El Paso, Larimer, Montrose,
+and Weld, district numbers encoded in the counties' ten-digit precinct IDs.
+Precincts without a current district
+label remain unassigned. Adams merges three redacted precincts into other
+precincts; two of those merges cross House districts and their House assignment
+is withheld. Larimer suppresses five small precincts; their votes are excluded
+from district totals. Non-geographic and grouped precinct buckets are excluded. These
+partial results are intentionally outside the main district
+contest manifest until county coverage and reconciliation are sufficient.
+
+## 2026 statewide district results
+
+[Colorado Political Data's downloads](https://coloradopoliticaldata.com/data/) now
+include 2026 general election precinct results for all 64 counties and district
+aggregates on the current congressional, State House and State Senate plans. Its
+2026 precinct votes come from the Colorado Secretary of State's county Clarity
+results pages (ENR #127407); its data page says the source was retrieved on
+November 25, 2026. The site's district aggregates exclude votes counties
+reported outside a precinct. For the five statewide partisan races, the
+district totals exactly match the downloadable precinct rows after excluding
+those countywide buckets (about 4,000 votes per race).
+
+The filtered source exports are `data/precinct_2026/cpd_2026_general_precinct.csv.gz`
+and `data/precinct_2026/cpd_2026_general_district.csv`. Run
+`python scripts/build_2026_statewide_district_contests.py` to validate and
+rebuild the 15 district contest slices and their manifest entries. The five
+races are governor, U.S. Senate, secretary of state, treasurer and attorney
+general. The governor candidate labels show Phil Weiser and Victor Marx
+without their running mates. The earlier eight-county pilot above remains a
+separate audit, not a source for these complete district slices.
+
+`python scripts/build_2026_district_races.py` builds the 2026 U.S. House,
+State House, and State Senate district races from the same statewide precinct
+export. There are 8 congressional, 65 House, and 21 Senate races. These
+contests are available only in the corresponding district views. The six
+2022 and 2024 U.S. House and legislative county slices have been removed.
+
+For 2010 governor, `python scripts/annotate_2010_governor_tancredo.py`
+adds Tom Tancredo's American Constitution Party votes to the exact county
+results. His plurality counties use the purple Other color. The three 2010
+governor district slices also show Tancredo pluralities; those district votes
+are crosswalk estimates on current district lines, rounded to whole votes by
+`python scripts/normalize_2010_governor_districts.py`. They are not official
+2010 district totals. `python scripts/apply_nc_party_colors.py` applies the
+NC atlas margin hex palette to every county and district contest JSON.
+
+The same [downloads page](https://coloradopoliticaldata.com/data/) offers
+precinct results for general elections back to 2004 and district aggregates
+back to 2004. Its methods page documents election-specific gaps and estimated
+historical precinct boundaries; check those before replacing earlier year data.
+The 2008 and 2010 district aggregates have not been replaced with the site's
+historical estimates.
 
 The DRA-backed district build expects `data/dra_election_co_v07/election_data_CO.v07.csv`, from DRA's public Colorado VTD election archive.
 

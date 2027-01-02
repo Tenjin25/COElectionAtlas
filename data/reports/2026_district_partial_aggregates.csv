@@ -1,0 +1,381 @@
+year,scope,contest,district,dem_votes,rep_votes,other_votes,total_votes,source_counties,source_precincts,assignment_methods,coverage_status
+2026,congressional,attorney_general,1,0.0,0.0,0.0,0.0,Jefferson,2,precinct_code,PARTIAL_COUNTY_COVERAGE
+2026,congressional,attorney_general,2,223255.0,78826.0,0.0,302081.0,Boulder;Jefferson;Larimer;Weld,308,ballot_contest;precinct_code,PARTIAL_COUNTY_COVERAGE
+2026,congressional,attorney_general,3,7886.0,13094.0,0.0,20980.0,Montrose,21,precinct_code,PARTIAL_COUNTY_COVERAGE
+2026,congressional,attorney_general,4,137740.0,164022.0,0.0,301762.0,Adams;Douglas;El Paso;Larimer;Weld,317,ballot_contest;precinct_code,PARTIAL_COUNTY_COVERAGE
+2026,congressional,attorney_general,5,150397.0,158252.0,0.0,308649.0,El Paso,326,precinct_code,PARTIAL_COUNTY_COVERAGE
+2026,congressional,attorney_general,6,29457.0,20212.0,0.0,49669.0,Adams;Douglas;Jefferson,52,ballot_contest;precinct_code,PARTIAL_COUNTY_COVERAGE
+2026,congressional,attorney_general,7,171387.0,101439.0,0.0,272826.0,Adams;El Paso;Jefferson;Weld,271,ballot_contest;precinct_code,PARTIAL_COUNTY_COVERAGE
+2026,congressional,attorney_general,8,161932.0,123441.0,0.0,285373.0,Adams;Larimer;Weld,388,ballot_contest;precinct_code,PARTIAL_COUNTY_COVERAGE
+2026,congressional,governor,1,0.0,0.0,0.0,0.0,Jefferson,2,precinct_code,PARTIAL_COUNTY_COVERAGE
+2026,congressional,governor,2,235265.0,60131.0,14086.0,309482.0,Boulder;Jefferson;Larimer;Weld,308,ballot_contest;precinct_code,PARTIAL_COUNTY_COVERAGE
+2026,congressional,governor,3,8146.0,12245.0,917.0,21308.0,Montrose,21,precinct_code,PARTIAL_COUNTY_COVERAGE
+2026,congressional,governor,4,150497.0,136454.0,20266.0,307217.0,Adams;Douglas;El Paso;Larimer;Weld,317,ballot_contest;precinct_code,PARTIAL_COUNTY_COVERAGE
+2026,congressional,governor,5,155135.0,135485.0,20042.0,310662.0,El Paso,326,precinct_code,PARTIAL_COUNTY_COVERAGE
+2026,congressional,governor,6,31127.0,15804.0,3092.0,50023.0,Adams;Douglas;Jefferson,52,ballot_contest;precinct_code,PARTIAL_COUNTY_COVERAGE
+2026,congressional,governor,7,181392.0,76704.0,17072.0,275168.0,Adams;El Paso;Jefferson;Weld,271,ballot_contest;precinct_code,PARTIAL_COUNTY_COVERAGE
+2026,congressional,governor,8,166298.0,103806.0,17953.0,288057.0,Adams;Larimer;Weld,388,ballot_contest;precinct_code,PARTIAL_COUNTY_COVERAGE
+2026,congressional,secretary_of_state,1,0.0,0.0,0.0,0.0,Jefferson,2,precinct_code,PARTIAL_COUNTY_COVERAGE
+2026,congressional,secretary_of_state,2,228312.0,67639.0,9302.0,305253.0,Boulder;Jefferson;Larimer;Weld,308,ballot_contest;precinct_code,PARTIAL_COUNTY_COVERAGE
+2026,congressional,secretary_of_state,3,7828.0,12627.0,597.0,21052.0,Montrose,21,precinct_code,PARTIAL_COUNTY_COVERAGE
+2026,congressional,secretary_of_state,4,143290.0,150696.0,9147.0,303133.0,Adams;Douglas;El Paso;Larimer;Weld,317,ballot_contest;precinct_code,PARTIAL_COUNTY_COVERAGE
+2026,congressional,secretary_of_state,5,153394.0,143820.0,11482.0,308696.0,El Paso,326,precinct_code,PARTIAL_COUNTY_COVERAGE
+2026,congressional,secretary_of_state,6,30517.0,17802.0,1482.0,49801.0,Adams;Douglas;Jefferson,52,ballot_contest;precinct_code,PARTIAL_COUNTY_COVERAGE
+2026,congressional,secretary_of_state,7,177339.0,87599.0,8497.0,273435.0,Adams;El Paso;Jefferson;Weld,271,ballot_contest;precinct_code,PARTIAL_COUNTY_COVERAGE
+2026,congressional,secretary_of_state,8,163818.0,112395.0,10152.0,286365.0,Adams;Larimer;Weld,388,ballot_contest;precinct_code,PARTIAL_COUNTY_COVERAGE
+2026,congressional,treasurer,1,0.0,0.0,0.0,0.0,Jefferson,2,precinct_code,PARTIAL_COUNTY_COVERAGE
+2026,congressional,treasurer,2,223229.0,72753.0,7045.0,303027.0,Boulder;Jefferson;Larimer;Weld,308,ballot_contest;precinct_code,PARTIAL_COUNTY_COVERAGE
+2026,congressional,treasurer,3,7646.0,12782.0,502.0,20930.0,Montrose,21,precinct_code,PARTIAL_COUNTY_COVERAGE
+2026,congressional,treasurer,4,137570.0,157027.0,7190.0,301787.0,Adams;Douglas;El Paso;Larimer;Weld,317,ballot_contest;precinct_code,PARTIAL_COUNTY_COVERAGE
+2026,congressional,treasurer,5,148702.0,149043.0,9478.0,307223.0,El Paso,326,precinct_code,PARTIAL_COUNTY_COVERAGE
+2026,congressional,treasurer,6,29516.0,18663.0,1295.0,49474.0,Adams;Douglas;Jefferson,52,ballot_contest;precinct_code,PARTIAL_COUNTY_COVERAGE
+2026,congressional,treasurer,7,170478.0,93234.0,7581.0,271293.0,Adams;El Paso;Jefferson;Weld,271,ballot_contest;precinct_code,PARTIAL_COUNTY_COVERAGE
+2026,congressional,treasurer,8,159710.0,116004.0,9040.0,284754.0,Adams;Larimer;Weld,388,ballot_contest;precinct_code,PARTIAL_COUNTY_COVERAGE
+2026,congressional,us_senate,1,0.0,0.0,0.0,0.0,Jefferson,2,precinct_code,PARTIAL_COUNTY_COVERAGE
+2026,congressional,us_senate,2,232330.0,64378.0,13444.0,310152.0,Boulder;Jefferson;Larimer;Weld,308,ballot_contest;precinct_code,PARTIAL_COUNTY_COVERAGE
+2026,congressional,us_senate,3,8092.0,12592.0,680.0,21364.0,Montrose,21,precinct_code,PARTIAL_COUNTY_COVERAGE
+2026,congressional,us_senate,4,148286.0,146669.0,14873.0,309828.0,Adams;Douglas;El Paso;Larimer;Weld,317,ballot_contest;precinct_code,PARTIAL_COUNTY_COVERAGE
+2026,congressional,us_senate,5,156463.0,141311.0,14154.0,311928.0,El Paso,326,precinct_code,PARTIAL_COUNTY_COVERAGE
+2026,congressional,us_senate,6,30739.0,16962.0,2646.0,50347.0,Adams;Douglas;Jefferson,52,ballot_contest;precinct_code,PARTIAL_COUNTY_COVERAGE
+2026,congressional,us_senate,7,179141.0,83329.0,14419.0,276889.0,Adams;El Paso;Jefferson;Weld,271,ballot_contest;precinct_code,PARTIAL_COUNTY_COVERAGE
+2026,congressional,us_senate,8,166387.0,108567.0,14613.0,289567.0,Adams;Larimer;Weld,388,ballot_contest;precinct_code,PARTIAL_COUNTY_COVERAGE
+2026,state_house,attorney_general,1,0.0,0.0,0.0,0.0,Jefferson,2,precinct_code,PARTIAL_COUNTY_COVERAGE
+2026,state_house,attorney_general,10,31831.0,4402.0,0.0,36233.0,Boulder,44,ballot_contest,PARTIAL_COUNTY_COVERAGE
+2026,state_house,attorney_general,11,31050.0,10717.0,0.0,41767.0,Boulder,46,ballot_contest,PARTIAL_COUNTY_COVERAGE
+2026,state_house,attorney_general,12,38892.0,10299.0,0.0,49191.0,Boulder,49,ballot_contest,PARTIAL_COUNTY_COVERAGE
+2026,state_house,attorney_general,14,23472.0,28124.0,0.0,51596.0,El Paso,44,precinct_code,PARTIAL_COUNTY_COVERAGE
+2026,state_house,attorney_general,15,19372.0,19659.0,0.0,39031.0,El Paso,41,precinct_code,PARTIAL_COUNTY_COVERAGE
+2026,state_house,attorney_general,16,20074.0,15356.0,0.0,35430.0,El Paso,43,precinct_code,PARTIAL_COUNTY_COVERAGE
+2026,state_house,attorney_general,17,14132.0,7340.0,0.0,21472.0,El Paso,29,precinct_code,PARTIAL_COUNTY_COVERAGE
+2026,state_house,attorney_general,18,23837.0,17520.0,0.0,41357.0,El Paso,44,precinct_code,PARTIAL_COUNTY_COVERAGE
+2026,state_house,attorney_general,19,29415.0,21788.0,0.0,51203.0,Boulder;Weld,54,ballot_contest;precinct_code,PARTIAL_COUNTY_COVERAGE
+2026,state_house,attorney_general,20,17231.0,33347.0,0.0,50578.0,El Paso,47,precinct_code,PARTIAL_COUNTY_COVERAGE
+2026,state_house,attorney_general,21,12006.0,11841.0,0.0,23847.0,El Paso,31,precinct_code,PARTIAL_COUNTY_COVERAGE
+2026,state_house,attorney_general,22,18816.0,20746.0,0.0,39562.0,El Paso,39,precinct_code,PARTIAL_COUNTY_COVERAGE
+2026,state_house,attorney_general,23,30510.0,14249.0,0.0,44759.0,Jefferson,45,precinct_code,PARTIAL_COUNTY_COVERAGE
+2026,state_house,attorney_general,24,29744.0,18743.0,0.0,48487.0,Adams;Jefferson,43,ballot_contest;precinct_code,PARTIAL_COUNTY_COVERAGE
+2026,state_house,attorney_general,25,29417.0,24179.0,0.0,53596.0,Jefferson,52,precinct_code,PARTIAL_COUNTY_COVERAGE
+2026,state_house,attorney_general,27,29655.0,18407.0,0.0,48062.0,Jefferson,45,precinct_code,PARTIAL_COUNTY_COVERAGE
+2026,state_house,attorney_general,28,25447.0,19147.0,0.0,44594.0,Jefferson,42,precinct_code,PARTIAL_COUNTY_COVERAGE
+2026,state_house,attorney_general,29,28469.0,15858.0,0.0,44327.0,Adams;Jefferson,48,ballot_contest;precinct_code,PARTIAL_COUNTY_COVERAGE
+2026,state_house,attorney_general,30,25728.0,11382.0,0.0,37110.0,Jefferson,42,precinct_code,PARTIAL_COUNTY_COVERAGE
+2026,state_house,attorney_general,31,18333.0,9318.0,0.0,27651.0,Adams,37,ballot_contest,PARTIAL_COUNTY_COVERAGE
+2026,state_house,attorney_general,32,20053.0,10272.0,0.0,30325.0,Adams,47,ballot_contest,PARTIAL_COUNTY_COVERAGE
+2026,state_house,attorney_general,33,5082.0,4603.0,0.0,9685.0,Adams;Weld,13,ballot_contest;precinct_code,PARTIAL_COUNTY_COVERAGE
+2026,state_house,attorney_general,34,22536.0,14885.0,0.0,37421.0,Adams,47,ballot_contest,PARTIAL_COUNTY_COVERAGE
+2026,state_house,attorney_general,35,19980.0,7611.0,0.0,27591.0,Adams;Jefferson,37,ballot_contest;precinct_code,PARTIAL_COUNTY_COVERAGE
+2026,state_house,attorney_general,36,10498.0,2714.0,0.0,13212.0,Adams,19,ballot_contest,PARTIAL_COUNTY_COVERAGE
+2026,state_house,attorney_general,38,3297.0,3391.0,0.0,6688.0,Jefferson,7,precinct_code,PARTIAL_COUNTY_COVERAGE
+2026,state_house,attorney_general,39,25104.0,30616.0,0.0,55720.0,Douglas,56,ballot_contest,PARTIAL_COUNTY_COVERAGE
+2026,state_house,attorney_general,43,25382.0,22069.0,0.0,47451.0,Douglas,50,ballot_contest,PARTIAL_COUNTY_COVERAGE
+2026,state_house,attorney_general,44,21182.0,24132.0,0.0,45314.0,Douglas,52,ballot_contest,PARTIAL_COUNTY_COVERAGE
+2026,state_house,attorney_general,45,21477.0,28860.0,0.0,50337.0,Douglas,48,ballot_contest,PARTIAL_COUNTY_COVERAGE
+2026,state_house,attorney_general,48,16920.0,20393.0,0.0,37313.0,Adams;Weld,66,ballot_contest;precinct_code,PARTIAL_COUNTY_COVERAGE
+2026,state_house,attorney_general,49,29830.0,13537.0,0.0,43367.0,Boulder;Larimer,50,ballot_contest;precinct_code,PARTIAL_COUNTY_COVERAGE
+2026,state_house,attorney_general,50,12950.0,8507.0,0.0,21457.0,Weld,36,precinct_code,PARTIAL_COUNTY_COVERAGE
+2026,state_house,attorney_general,51,25010.0,21660.0,0.0,46670.0,Larimer,39,precinct_code,PARTIAL_COUNTY_COVERAGE
+2026,state_house,attorney_general,52,32456.0,14051.0,0.0,46507.0,Larimer,38,precinct_code,PARTIAL_COUNTY_COVERAGE
+2026,state_house,attorney_general,53,30843.0,7817.0,0.0,38660.0,Larimer,30,precinct_code,PARTIAL_COUNTY_COVERAGE
+2026,state_house,attorney_general,56,4659.0,12479.0,0.0,17138.0,Adams;El Paso,29,ballot_contest;precinct_code,PARTIAL_COUNTY_COVERAGE
+2026,state_house,attorney_general,58,7886.0,13094.0,0.0,20980.0,Montrose,21,precinct_code,PARTIAL_COUNTY_COVERAGE
+2026,state_house,attorney_general,61,1681.0,1645.0,0.0,3326.0,Douglas,4,ballot_contest,PARTIAL_COUNTY_COVERAGE
+2026,state_house,attorney_general,63,1778.0,6521.0,0.0,8299.0,Weld,16,precinct_code,PARTIAL_COUNTY_COVERAGE
+2026,state_house,attorney_general,64,21231.0,26955.0,0.0,48186.0,Larimer;Weld,55,precinct_code,PARTIAL_COUNTY_COVERAGE
+2026,state_house,attorney_general,65,24314.0,30815.0,0.0,55129.0,Larimer;Weld,54,precinct_code,PARTIAL_COUNTY_COVERAGE
+2026,state_house,governor,1,0.0,0.0,0.0,0.0,Jefferson,2,precinct_code,PARTIAL_COUNTY_COVERAGE
+2026,state_house,governor,10,33387.0,2637.0,1153.0,37177.0,Boulder,44,ballot_contest,PARTIAL_COUNTY_COVERAGE
+2026,state_house,governor,11,32307.0,8078.0,2139.0,42524.0,Boulder,46,ballot_contest,PARTIAL_COUNTY_COVERAGE
+2026,state_house,governor,12,41192.0,6957.0,2028.0,50177.0,Boulder,49,ballot_contest,PARTIAL_COUNTY_COVERAGE
+2026,state_house,governor,14,24921.0,23554.0,3309.0,51784.0,El Paso,44,precinct_code,PARTIAL_COUNTY_COVERAGE
+2026,state_house,governor,15,19695.0,17418.0,2265.0,39378.0,El Paso,41,precinct_code,PARTIAL_COUNTY_COVERAGE
+2026,state_house,governor,16,20677.0,12519.0,2484.0,35680.0,El Paso,43,precinct_code,PARTIAL_COUNTY_COVERAGE
+2026,state_house,governor,17,13849.0,6517.0,1351.0,21717.0,El Paso,29,precinct_code,PARTIAL_COUNTY_COVERAGE
+2026,state_house,governor,18,24965.0,14028.0,2622.0,41615.0,El Paso,44,precinct_code,PARTIAL_COUNTY_COVERAGE
+2026,state_house,governor,19,30947.0,17953.0,3007.0,51907.0,Boulder;Weld,54,ballot_contest;precinct_code,PARTIAL_COUNTY_COVERAGE
+2026,state_house,governor,20,18288.0,29112.0,3409.0,50809.0,El Paso,47,precinct_code,PARTIAL_COUNTY_COVERAGE
+2026,state_house,governor,21,11905.0,10537.0,1562.0,24004.0,El Paso,31,precinct_code,PARTIAL_COUNTY_COVERAGE
+2026,state_house,governor,22,19357.0,17855.0,2657.0,39869.0,El Paso,39,precinct_code,PARTIAL_COUNTY_COVERAGE
+2026,state_house,governor,23,31940.0,10410.0,2842.0,45192.0,Jefferson,45,precinct_code,PARTIAL_COUNTY_COVERAGE
+2026,state_house,governor,24,31713.0,14399.0,2866.0,48978.0,Adams;Jefferson,43,ballot_contest;precinct_code,PARTIAL_COUNTY_COVERAGE
+2026,state_house,governor,25,31682.0,18587.0,3672.0,53941.0,Jefferson,52,precinct_code,PARTIAL_COUNTY_COVERAGE
+2026,state_house,governor,27,31847.0,13714.0,2967.0,48528.0,Jefferson,45,precinct_code,PARTIAL_COUNTY_COVERAGE
+2026,state_house,governor,28,27175.0,14743.0,2943.0,44861.0,Jefferson,42,precinct_code,PARTIAL_COUNTY_COVERAGE
+2026,state_house,governor,29,29984.0,12310.0,2453.0,44747.0,Adams;Jefferson,48,ballot_contest;precinct_code,PARTIAL_COUNTY_COVERAGE
+2026,state_house,governor,30,26571.0,8613.0,2229.0,37413.0,Jefferson,42,precinct_code,PARTIAL_COUNTY_COVERAGE
+2026,state_house,governor,31,18480.0,7851.0,1604.0,27935.0,Adams,37,ballot_contest,PARTIAL_COUNTY_COVERAGE
+2026,state_house,governor,32,20199.0,8662.0,1766.0,30627.0,Adams,47,ballot_contest,PARTIAL_COUNTY_COVERAGE
+2026,state_house,governor,33,5432.0,3792.0,534.0,9758.0,Adams;Weld,13,ballot_contest;precinct_code,PARTIAL_COUNTY_COVERAGE
+2026,state_house,governor,34,23318.0,12272.0,2136.0,37726.0,Adams,47,ballot_contest,PARTIAL_COUNTY_COVERAGE
+2026,state_house,governor,35,20115.0,6150.0,1625.0,27890.0,Adams;Jefferson,37,ballot_contest;precinct_code,PARTIAL_COUNTY_COVERAGE
+2026,state_house,governor,36,10590.0,2126.0,659.0,13375.0,Adams,19,ballot_contest,PARTIAL_COUNTY_COVERAGE
+2026,state_house,governor,38,3605.0,2583.0,517.0,6705.0,Jefferson,7,precinct_code,PARTIAL_COUNTY_COVERAGE
+2026,state_house,governor,39,28225.0,24717.0,3713.0,56655.0,Douglas,56,ballot_contest,PARTIAL_COUNTY_COVERAGE
+2026,state_house,governor,43,28130.0,17384.0,2804.0,48318.0,Douglas,50,ballot_contest,PARTIAL_COUNTY_COVERAGE
+2026,state_house,governor,44,23149.0,19713.0,3277.0,46139.0,Douglas,52,ballot_contest,PARTIAL_COUNTY_COVERAGE
+2026,state_house,governor,45,23573.0,24167.0,3417.0,51157.0,Douglas,48,ballot_contest,PARTIAL_COUNTY_COVERAGE
+2026,state_house,governor,48,17336.0,17592.0,2606.0,37534.0,Adams;Weld,66,ballot_contest;precinct_code,PARTIAL_COUNTY_COVERAGE
+2026,state_house,governor,49,31620.0,10863.0,1980.0,44463.0,Boulder;Larimer,50,ballot_contest;precinct_code,PARTIAL_COUNTY_COVERAGE
+2026,state_house,governor,50,12919.0,7217.0,1522.0,21658.0,Weld,36,precinct_code,PARTIAL_COUNTY_COVERAGE
+2026,state_house,governor,51,26640.0,18522.0,2908.0,48070.0,Larimer,39,precinct_code,PARTIAL_COUNTY_COVERAGE
+2026,state_house,governor,52,34358.0,11087.0,2404.0,47849.0,Larimer,38,precinct_code,PARTIAL_COUNTY_COVERAGE
+2026,state_house,governor,53,32163.0,6018.0,1790.0,39971.0,Larimer,30,precinct_code,PARTIAL_COUNTY_COVERAGE
+2026,state_house,governor,56,4795.0,11068.0,1369.0,17232.0,Adams;El Paso,29,ballot_contest;precinct_code,PARTIAL_COUNTY_COVERAGE
+2026,state_house,governor,58,8146.0,12245.0,917.0,21308.0,Montrose,21,precinct_code,PARTIAL_COUNTY_COVERAGE
+2026,state_house,governor,61,1914.0,1257.0,191.0,3362.0,Douglas,4,ballot_contest,PARTIAL_COUNTY_COVERAGE
+2026,state_house,governor,63,1902.0,5748.0,683.0,8333.0,Weld,16,precinct_code,PARTIAL_COUNTY_COVERAGE
+2026,state_house,governor,64,22342.0,22976.0,3356.0,48674.0,Larimer;Weld,55,precinct_code,PARTIAL_COUNTY_COVERAGE
+2026,state_house,governor,65,25991.0,26504.0,3649.0,56144.0,Larimer;Weld,54,precinct_code,PARTIAL_COUNTY_COVERAGE
+2026,state_house,secretary_of_state,1,0.0,0.0,0.0,0.0,Jefferson,2,precinct_code,PARTIAL_COUNTY_COVERAGE
+2026,state_house,secretary_of_state,10,32207.0,3144.0,1204.0,36555.0,Boulder,44,ballot_contest,PARTIAL_COUNTY_COVERAGE
+2026,state_house,secretary_of_state,11,31693.0,9152.0,1295.0,42140.0,Boulder,46,ballot_contest,PARTIAL_COUNTY_COVERAGE
+2026,state_house,secretary_of_state,12,40002.0,8266.0,1326.0,49594.0,Boulder,49,ballot_contest,PARTIAL_COUNTY_COVERAGE
+2026,state_house,secretary_of_state,14,24393.0,25522.0,1592.0,51507.0,El Paso,44,precinct_code,PARTIAL_COUNTY_COVERAGE
+2026,state_house,secretary_of_state,15,19726.0,17854.0,1526.0,39106.0,El Paso,41,precinct_code,PARTIAL_COUNTY_COVERAGE
+2026,state_house,secretary_of_state,16,20475.0,13647.0,1389.0,35511.0,El Paso,43,precinct_code,PARTIAL_COUNTY_COVERAGE
+2026,state_house,secretary_of_state,17,14047.0,6571.0,970.0,21588.0,El Paso,29,precinct_code,PARTIAL_COUNTY_COVERAGE
+2026,state_house,secretary_of_state,18,24363.0,15607.0,1331.0,41301.0,El Paso,44,precinct_code,PARTIAL_COUNTY_COVERAGE
+2026,state_house,secretary_of_state,19,30114.0,19465.0,1804.0,51383.0,Boulder;Weld,54,ballot_contest;precinct_code,PARTIAL_COUNTY_COVERAGE
+2026,state_house,secretary_of_state,20,17865.0,30925.0,1761.0,50551.0,El Paso,47,precinct_code,PARTIAL_COUNTY_COVERAGE
+2026,state_house,secretary_of_state,21,11938.0,10806.0,1100.0,23844.0,El Paso,31,precinct_code,PARTIAL_COUNTY_COVERAGE
+2026,state_house,secretary_of_state,22,19102.0,18826.0,1591.0,39519.0,El Paso,39,precinct_code,PARTIAL_COUNTY_COVERAGE
+2026,state_house,secretary_of_state,23,31353.0,12142.0,1406.0,44901.0,Jefferson,45,precinct_code,PARTIAL_COUNTY_COVERAGE
+2026,state_house,secretary_of_state,24,30810.0,16292.0,1526.0,48628.0,Adams;Jefferson,43,ballot_contest;precinct_code,PARTIAL_COUNTY_COVERAGE
+2026,state_house,secretary_of_state,25,30753.0,21204.0,1625.0,53582.0,Jefferson,52,precinct_code,PARTIAL_COUNTY_COVERAGE
+2026,state_house,secretary_of_state,27,30961.0,15817.0,1466.0,48244.0,Jefferson,45,precinct_code,PARTIAL_COUNTY_COVERAGE
+2026,state_house,secretary_of_state,28,26576.0,16740.0,1352.0,44668.0,Jefferson,42,precinct_code,PARTIAL_COUNTY_COVERAGE
+2026,state_house,secretary_of_state,29,29229.0,13786.0,1387.0,44402.0,Adams;Jefferson,48,ballot_contest;precinct_code,PARTIAL_COUNTY_COVERAGE
+2026,state_house,secretary_of_state,30,26301.0,9736.0,1187.0,37224.0,Jefferson,42,precinct_code,PARTIAL_COUNTY_COVERAGE
+2026,state_house,secretary_of_state,31,18379.0,8401.0,953.0,27733.0,Adams,37,ballot_contest,PARTIAL_COUNTY_COVERAGE
+2026,state_house,secretary_of_state,32,20242.0,9205.0,1015.0,30462.0,Adams,47,ballot_contest,PARTIAL_COUNTY_COVERAGE
+2026,state_house,secretary_of_state,33,5246.0,4197.0,254.0,9697.0,Adams;Weld,13,ballot_contest;precinct_code,PARTIAL_COUNTY_COVERAGE
+2026,state_house,secretary_of_state,34,22846.0,13442.0,1241.0,37529.0,Adams,47,ballot_contest,PARTIAL_COUNTY_COVERAGE
+2026,state_house,secretary_of_state,35,20136.0,6631.0,987.0,27754.0,Adams;Jefferson,37,ballot_contest;precinct_code,PARTIAL_COUNTY_COVERAGE
+2026,state_house,secretary_of_state,36,10587.0,2342.0,411.0,13340.0,Adams,19,ballot_contest,PARTIAL_COUNTY_COVERAGE
+2026,state_house,secretary_of_state,38,3497.0,2975.0,222.0,6694.0,Jefferson,7,precinct_code,PARTIAL_COUNTY_COVERAGE
+2026,state_house,secretary_of_state,39,26422.0,27944.0,1423.0,55789.0,Douglas,56,ballot_contest,PARTIAL_COUNTY_COVERAGE
+2026,state_house,secretary_of_state,43,26578.0,19780.0,1173.0,47531.0,Douglas,50,ballot_contest,PARTIAL_COUNTY_COVERAGE
+2026,state_house,secretary_of_state,44,22096.0,21923.0,1346.0,45365.0,Douglas,52,ballot_contest,PARTIAL_COUNTY_COVERAGE
+2026,state_house,secretary_of_state,45,22518.0,26435.0,1497.0,50450.0,Douglas,48,ballot_contest,PARTIAL_COUNTY_COVERAGE
+2026,state_house,secretary_of_state,48,17071.0,18891.0,1396.0,37358.0,Adams;Weld,66,ballot_contest;precinct_code,PARTIAL_COUNTY_COVERAGE
+2026,state_house,secretary_of_state,49,30372.0,12044.0,1414.0,43830.0,Boulder;Larimer,50,ballot_contest;precinct_code,PARTIAL_COUNTY_COVERAGE
+2026,state_house,secretary_of_state,50,12913.0,7739.0,900.0,21552.0,Weld,36,precinct_code,PARTIAL_COUNTY_COVERAGE
+2026,state_house,secretary_of_state,51,25671.0,20163.0,1659.0,47493.0,Larimer,39,precinct_code,PARTIAL_COUNTY_COVERAGE
+2026,state_house,secretary_of_state,52,33356.0,12312.0,1419.0,47087.0,Larimer,38,precinct_code,PARTIAL_COUNTY_COVERAGE
+2026,state_house,secretary_of_state,53,31480.0,6658.0,1187.0,39325.0,Larimer,30,precinct_code,PARTIAL_COUNTY_COVERAGE
+2026,state_house,secretary_of_state,56,4707.0,11767.0,680.0,17154.0,Adams;El Paso,29,ballot_contest;precinct_code,PARTIAL_COUNTY_COVERAGE
+2026,state_house,secretary_of_state,58,7828.0,12627.0,597.0,21052.0,Montrose,21,precinct_code,PARTIAL_COUNTY_COVERAGE
+2026,state_house,secretary_of_state,61,1809.0,1461.0,52.0,3322.0,Douglas,4,ballot_contest,PARTIAL_COUNTY_COVERAGE
+2026,state_house,secretary_of_state,63,1788.0,6226.0,298.0,8312.0,Weld,16,precinct_code,PARTIAL_COUNTY_COVERAGE
+2026,state_house,secretary_of_state,64,21554.0,25027.0,1771.0,48352.0,Larimer;Weld,55,precinct_code,PARTIAL_COUNTY_COVERAGE
+2026,state_house,secretary_of_state,65,24997.0,28680.0,1902.0,55579.0,Larimer;Weld,54,precinct_code,PARTIAL_COUNTY_COVERAGE
+2026,state_house,treasurer,1,0.0,0.0,0.0,0.0,Jefferson,2,precinct_code,PARTIAL_COUNTY_COVERAGE
+2026,state_house,treasurer,10,31830.0,3720.0,695.0,36245.0,Boulder,44,ballot_contest,PARTIAL_COUNTY_COVERAGE
+2026,state_house,treasurer,11,31164.0,9711.0,1109.0,41984.0,Boulder,46,ballot_contest,PARTIAL_COUNTY_COVERAGE
+2026,state_house,treasurer,12,39094.0,9206.0,994.0,49294.0,Boulder,49,ballot_contest,PARTIAL_COUNTY_COVERAGE
+2026,state_house,treasurer,14,23339.0,26690.0,1238.0,51267.0,El Paso,44,precinct_code,PARTIAL_COUNTY_COVERAGE
+2026,state_house,treasurer,15,19140.0,18535.0,1260.0,38935.0,El Paso,41,precinct_code,PARTIAL_COUNTY_COVERAGE
+2026,state_house,treasurer,16,19978.0,14071.0,1185.0,35234.0,El Paso,43,precinct_code,PARTIAL_COUNTY_COVERAGE
+2026,state_house,treasurer,17,13768.0,6834.0,870.0,21472.0,El Paso,29,precinct_code,PARTIAL_COUNTY_COVERAGE
+2026,state_house,treasurer,18,23671.0,16275.0,1160.0,41106.0,El Paso,44,precinct_code,PARTIAL_COUNTY_COVERAGE
+2026,state_house,treasurer,19,29208.0,20424.0,1474.0,51106.0,Boulder;Weld,54,ballot_contest;precinct_code,PARTIAL_COUNTY_COVERAGE
+2026,state_house,treasurer,20,17007.0,32002.0,1330.0,50339.0,El Paso,47,precinct_code,PARTIAL_COUNTY_COVERAGE
+2026,state_house,treasurer,21,11744.0,11036.0,987.0,23767.0,El Paso,31,precinct_code,PARTIAL_COUNTY_COVERAGE
+2026,state_house,treasurer,22,18595.0,19483.0,1272.0,39350.0,El Paso,39,precinct_code,PARTIAL_COUNTY_COVERAGE
+2026,state_house,treasurer,23,30190.0,12960.0,1372.0,44522.0,Jefferson,45,precinct_code,PARTIAL_COUNTY_COVERAGE
+2026,state_house,treasurer,24,29698.0,17241.0,1323.0,48262.0,Adams;Jefferson,43,ballot_contest;precinct_code,PARTIAL_COUNTY_COVERAGE
+2026,state_house,treasurer,25,29365.0,22507.0,1379.0,53251.0,Jefferson,52,precinct_code,PARTIAL_COUNTY_COVERAGE
+2026,state_house,treasurer,27,29679.0,16880.0,1277.0,47836.0,Jefferson,45,precinct_code,PARTIAL_COUNTY_COVERAGE
+2026,state_house,treasurer,28,25456.0,17704.0,1158.0,44318.0,Jefferson,42,precinct_code,PARTIAL_COUNTY_COVERAGE
+2026,state_house,treasurer,29,28365.0,14575.0,1173.0,44113.0,Adams;Jefferson,48,ballot_contest;precinct_code,PARTIAL_COUNTY_COVERAGE
+2026,state_house,treasurer,30,25437.0,10343.0,1115.0,36895.0,Jefferson,42,precinct_code,PARTIAL_COUNTY_COVERAGE
+2026,state_house,treasurer,31,17952.0,8666.0,953.0,27571.0,Adams,37,ballot_contest,PARTIAL_COUNTY_COVERAGE
+2026,state_house,treasurer,32,19819.0,9523.0,953.0,30295.0,Adams,47,ballot_contest,PARTIAL_COUNTY_COVERAGE
+2026,state_house,treasurer,33,5083.0,4329.0,227.0,9639.0,Adams;Weld,13,ballot_contest;precinct_code,PARTIAL_COUNTY_COVERAGE
+2026,state_house,treasurer,34,22351.0,13857.0,1127.0,37335.0,Adams,47,ballot_contest,PARTIAL_COUNTY_COVERAGE
+2026,state_house,treasurer,35,19713.0,6954.0,903.0,27570.0,Adams;Jefferson,37,ballot_contest;precinct_code,PARTIAL_COUNTY_COVERAGE
+2026,state_house,treasurer,36,10415.0,2458.0,375.0,13248.0,Adams,19,ballot_contest,PARTIAL_COUNTY_COVERAGE
+2026,state_house,treasurer,38,3311.0,3151.0,190.0,6652.0,Jefferson,7,precinct_code,PARTIAL_COUNTY_COVERAGE
+2026,state_house,treasurer,39,25221.0,29233.0,1127.0,55581.0,Douglas,56,ballot_contest,PARTIAL_COUNTY_COVERAGE
+2026,state_house,treasurer,43,25518.0,20957.0,896.0,47371.0,Douglas,50,ballot_contest,PARTIAL_COUNTY_COVERAGE
+2026,state_house,treasurer,44,21112.0,23009.0,1058.0,45179.0,Douglas,52,ballot_contest,PARTIAL_COUNTY_COVERAGE
+2026,state_house,treasurer,45,21506.0,27657.0,1141.0,50304.0,Douglas,48,ballot_contest,PARTIAL_COUNTY_COVERAGE
+2026,state_house,treasurer,48,16651.0,19320.0,1208.0,37179.0,Adams;Weld,66,ballot_contest;precinct_code,PARTIAL_COUNTY_COVERAGE
+2026,state_house,treasurer,49,29775.0,12765.0,976.0,43516.0,Boulder;Larimer,50,ballot_contest;precinct_code,PARTIAL_COUNTY_COVERAGE
+2026,state_house,treasurer,50,12641.0,7990.0,796.0,21427.0,Weld,36,precinct_code,PARTIAL_COUNTY_COVERAGE
+2026,state_house,treasurer,51,24981.0,20798.0,1364.0,47143.0,Larimer,39,precinct_code,PARTIAL_COUNTY_COVERAGE
+2026,state_house,treasurer,52,32345.0,13214.0,1118.0,46677.0,Larimer,38,precinct_code,PARTIAL_COUNTY_COVERAGE
+2026,state_house,treasurer,53,30698.0,7214.0,1006.0,38918.0,Larimer,30,precinct_code,PARTIAL_COUNTY_COVERAGE
+2026,state_house,treasurer,56,4629.0,11898.0,546.0,17073.0,Adams;El Paso,29,ballot_contest;precinct_code,PARTIAL_COUNTY_COVERAGE
+2026,state_house,treasurer,58,7646.0,12782.0,502.0,20930.0,Montrose,21,precinct_code,PARTIAL_COUNTY_COVERAGE
+2026,state_house,treasurer,61,1737.0,1523.0,57.0,3317.0,Douglas,4,ballot_contest,PARTIAL_COUNTY_COVERAGE
+2026,state_house,treasurer,63,1699.0,6349.0,224.0,8272.0,Weld,16,precinct_code,PARTIAL_COUNTY_COVERAGE
+2026,state_house,treasurer,64,20791.0,25771.0,1502.0,48064.0,Larimer;Weld,55,precinct_code,PARTIAL_COUNTY_COVERAGE
+2026,state_house,treasurer,65,24046.0,29671.0,1492.0,55209.0,Larimer;Weld,54,precinct_code,PARTIAL_COUNTY_COVERAGE
+2026,state_house,us_senate,1,0.0,0.0,0.0,0.0,Jefferson,2,precinct_code,PARTIAL_COUNTY_COVERAGE
+2026,state_house,us_senate,10,32897.0,2883.0,1362.0,37142.0,Boulder,44,ballot_contest,PARTIAL_COUNTY_COVERAGE
+2026,state_house,us_senate,11,31826.0,8681.0,2079.0,42586.0,Boulder,46,ballot_contest,PARTIAL_COUNTY_COVERAGE
+2026,state_house,us_senate,12,40644.0,7611.0,2090.0,50345.0,Boulder,49,ballot_contest,PARTIAL_COUNTY_COVERAGE
+2026,state_house,us_senate,14,24971.0,25042.0,2136.0,52149.0,El Paso,44,precinct_code,PARTIAL_COUNTY_COVERAGE
+2026,state_house,us_senate,15,19888.0,17773.0,1770.0,39431.0,El Paso,41,precinct_code,PARTIAL_COUNTY_COVERAGE
+2026,state_house,us_senate,16,20903.0,13232.0,1709.0,35844.0,El Paso,43,precinct_code,PARTIAL_COUNTY_COVERAGE
+2026,state_house,us_senate,17,14054.0,6544.0,1112.0,21710.0,El Paso,29,precinct_code,PARTIAL_COUNTY_COVERAGE
+2026,state_house,us_senate,18,25112.0,15038.0,1692.0,41842.0,El Paso,44,precinct_code,PARTIAL_COUNTY_COVERAGE
+2026,state_house,us_senate,19,30731.0,18878.0,2611.0,52220.0,Boulder;Weld,54,ballot_contest;precinct_code,PARTIAL_COUNTY_COVERAGE
+2026,state_house,us_senate,20,18363.0,30592.0,2134.0,51089.0,El Paso,47,precinct_code,PARTIAL_COUNTY_COVERAGE
+2026,state_house,us_senate,21,12105.0,10599.0,1318.0,24022.0,El Paso,31,precinct_code,PARTIAL_COUNTY_COVERAGE
+2026,state_house,us_senate,22,19539.0,18452.0,2026.0,40017.0,El Paso,39,precinct_code,PARTIAL_COUNTY_COVERAGE
+2026,state_house,us_senate,23,31538.0,11392.0,2463.0,45393.0,Jefferson,45,precinct_code,PARTIAL_COUNTY_COVERAGE
+2026,state_house,us_senate,24,31203.0,15491.0,2538.0,49232.0,Adams;Jefferson,43,ballot_contest;precinct_code,PARTIAL_COUNTY_COVERAGE
+2026,state_house,us_senate,25,31456.0,20194.0,2784.0,54434.0,Jefferson,52,precinct_code,PARTIAL_COUNTY_COVERAGE
+2026,state_house,us_senate,27,31392.0,14899.0,2577.0,48868.0,Jefferson,45,precinct_code,PARTIAL_COUNTY_COVERAGE
+2026,state_house,us_senate,28,26768.0,16053.0,2455.0,45276.0,Jefferson,42,precinct_code,PARTIAL_COUNTY_COVERAGE
+2026,state_house,us_senate,29,29650.0,13172.0,2112.0,44934.0,Adams;Jefferson,48,ballot_contest;precinct_code,PARTIAL_COUNTY_COVERAGE
+2026,state_house,us_senate,30,26277.0,9308.0,1950.0,37535.0,Jefferson,42,precinct_code,PARTIAL_COUNTY_COVERAGE
+2026,state_house,us_senate,31,18477.0,8053.0,1459.0,27989.0,Adams,37,ballot_contest,PARTIAL_COUNTY_COVERAGE
+2026,state_house,us_senate,32,20325.0,8857.0,1506.0,30688.0,Adams,47,ballot_contest,PARTIAL_COUNTY_COVERAGE
+2026,state_house,us_senate,33,5385.0,3996.0,461.0,9842.0,Adams;Weld,13,ballot_contest;precinct_code,PARTIAL_COUNTY_COVERAGE
+2026,state_house,us_senate,34,23178.0,12761.0,1975.0,37914.0,Adams,47,ballot_contest,PARTIAL_COUNTY_COVERAGE
+2026,state_house,us_senate,35,20193.0,6328.0,1376.0,27897.0,Adams;Jefferson,37,ballot_contest;precinct_code,PARTIAL_COUNTY_COVERAGE
+2026,state_house,us_senate,36,10541.0,2209.0,620.0,13370.0,Adams,19,ballot_contest,PARTIAL_COUNTY_COVERAGE
+2026,state_house,us_senate,38,3545.0,2855.0,391.0,6791.0,Jefferson,7,precinct_code,PARTIAL_COUNTY_COVERAGE
+2026,state_house,us_senate,39,27661.0,27079.0,2510.0,57250.0,Douglas,56,ballot_contest,PARTIAL_COUNTY_COVERAGE
+2026,state_house,us_senate,43,27776.0,19067.0,1992.0,48835.0,Douglas,50,ballot_contest,PARTIAL_COUNTY_COVERAGE
+2026,state_house,us_senate,44,22790.0,21398.0,2319.0,46507.0,Douglas,52,ballot_contest,PARTIAL_COUNTY_COVERAGE
+2026,state_house,us_senate,45,23211.0,25771.0,2657.0,51639.0,Douglas,48,ballot_contest,PARTIAL_COUNTY_COVERAGE
+2026,state_house,us_senate,48,17495.0,18289.0,2018.0,37802.0,Adams;Weld,66,ballot_contest;precinct_code,PARTIAL_COUNTY_COVERAGE
+2026,state_house,us_senate,49,31319.0,11608.0,1727.0,44654.0,Boulder;Larimer,50,ballot_contest;precinct_code,PARTIAL_COUNTY_COVERAGE
+2026,state_house,us_senate,50,13095.0,7601.0,1102.0,21798.0,Weld,36,precinct_code,PARTIAL_COUNTY_COVERAGE
+2026,state_house,us_senate,51,26296.0,19578.0,2396.0,48270.0,Larimer,39,precinct_code,PARTIAL_COUNTY_COVERAGE
+2026,state_house,us_senate,52,33959.0,11820.0,2232.0,48011.0,Larimer,38,precinct_code,PARTIAL_COUNTY_COVERAGE
+2026,state_house,us_senate,53,31747.0,6367.0,1708.0,39822.0,Larimer,30,precinct_code,PARTIAL_COUNTY_COVERAGE
+2026,state_house,us_senate,56,4827.0,11570.0,904.0,17301.0,Adams;El Paso,29,ballot_contest;precinct_code,PARTIAL_COUNTY_COVERAGE
+2026,state_house,us_senate,58,8092.0,12592.0,680.0,21364.0,Montrose,21,precinct_code,PARTIAL_COUNTY_COVERAGE
+2026,state_house,us_senate,61,1856.0,1376.0,164.0,3396.0,Douglas,4,ballot_contest,PARTIAL_COUNTY_COVERAGE
+2026,state_house,us_senate,63,1855.0,6136.0,417.0,8408.0,Weld,16,precinct_code,PARTIAL_COUNTY_COVERAGE
+2026,state_house,us_senate,64,22216.0,24411.0,2496.0,49123.0,Larimer;Weld,55,precinct_code,PARTIAL_COUNTY_COVERAGE
+2026,state_house,us_senate,65,25769.0,28058.0,2775.0,56602.0,Larimer;Weld,54,precinct_code,PARTIAL_COUNTY_COVERAGE
+2026,state_senate,attorney_general,1,16238.0,28774.0,0.0,45012.0,Weld,64,precinct_code,PARTIAL_COUNTY_COVERAGE
+2026,state_senate,attorney_general,10,36845.0,38644.0,0.0,75489.0,El Paso,75,precinct_code,PARTIAL_COUNTY_COVERAGE
+2026,state_senate,attorney_general,11,29155.0,18759.0,0.0,47914.0,El Paso,65,precinct_code,PARTIAL_COUNTY_COVERAGE
+2026,state_senate,attorney_general,12,35788.0,27847.0,0.0,63635.0,El Paso,72,precinct_code,PARTIAL_COUNTY_COVERAGE
+2026,state_senate,attorney_general,13,18646.0,14621.0,0.0,33267.0,Weld,48,precinct_code,PARTIAL_COUNTY_COVERAGE
+2026,state_senate,attorney_general,14,57083.0,18661.0,0.0,75744.0,Larimer,60,precinct_code,PARTIAL_COUNTY_COVERAGE
+2026,state_senate,attorney_general,15,50104.0,38486.0,0.0,88590.0,Boulder;Larimer,89,ballot_contest;precinct_code,PARTIAL_COUNTY_COVERAGE
+2026,state_senate,attorney_general,16,17902.0,16332.0,0.0,34234.0,Jefferson,30,precinct_code,PARTIAL_COUNTY_COVERAGE
+2026,state_senate,attorney_general,17,63848.0,24341.0,0.0,88189.0,Boulder;Weld,91,ballot_contest;precinct_code,PARTIAL_COUNTY_COVERAGE
+2026,state_senate,attorney_general,19,53058.0,32348.0,0.0,85406.0,Jefferson,75,precinct_code,PARTIAL_COUNTY_COVERAGE
+2026,state_senate,attorney_general,20,55318.0,37835.0,0.0,93153.0,Jefferson,89,precinct_code,PARTIAL_COUNTY_COVERAGE
+2026,state_senate,attorney_general,21,36617.0,20135.0,0.0,56752.0,Adams,86,ballot_contest,PARTIAL_COUNTY_COVERAGE
+2026,state_senate,attorney_general,22,51970.0,21908.0,0.0,73878.0,Jefferson,82,precinct_code,PARTIAL_COUNTY_COVERAGE
+2026,state_senate,attorney_general,23,43510.0,49862.0,0.0,93372.0,Larimer;Weld,100,precinct_code,PARTIAL_COUNTY_COVERAGE
+2026,state_senate,attorney_general,24,39921.0,25978.0,0.0,65899.0,Adams,88,ballot_contest,PARTIAL_COUNTY_COVERAGE
+2026,state_senate,attorney_general,25,25383.0,14218.0,0.0,39601.0,Adams;Weld,52,ballot_contest;precinct_code,PARTIAL_COUNTY_COVERAGE
+2026,state_senate,attorney_general,26,0.0,0.0,0.0,0.0,Jefferson,1,precinct_code,PARTIAL_COUNTY_COVERAGE
+2026,state_senate,attorney_general,27,1512.0,1420.0,0.0,2932.0,Douglas,2,ballot_contest,PARTIAL_COUNTY_COVERAGE
+2026,state_senate,attorney_general,30,49175.0,47119.0,0.0,96294.0,Douglas,97,ballot_contest,PARTIAL_COUNTY_COVERAGE
+2026,state_senate,attorney_general,32,0.0,0.0,0.0,0.0,Jefferson,1,precinct_code,PARTIAL_COUNTY_COVERAGE
+2026,state_senate,attorney_general,35,10264.0,24859.0,0.0,35123.0,El Paso,43,precinct_code,PARTIAL_COUNTY_COVERAGE
+2026,state_senate,attorney_general,4,14100.0,18014.0,0.0,32114.0,Douglas;Jefferson,36,ballot_contest;precinct_code,PARTIAL_COUNTY_COVERAGE
+2026,state_senate,attorney_general,5,7324.0,11459.0,0.0,18783.0,Montrose,19,precinct_code,PARTIAL_COUNTY_COVERAGE
+2026,state_senate,attorney_general,6,562.0,1635.0,0.0,2197.0,Montrose,2,precinct_code,PARTIAL_COUNTY_COVERAGE
+2026,state_senate,attorney_general,9,39352.0,51495.0,0.0,90847.0,El Paso,79,precinct_code,PARTIAL_COUNTY_COVERAGE
+2026,state_senate,governor,1,17209.0,24822.0,3260.0,45291.0,Weld,64,precinct_code,PARTIAL_COUNTY_COVERAGE
+2026,state_senate,governor,10,37823.0,33291.0,4965.0,76079.0,El Paso,75,precinct_code,PARTIAL_COUNTY_COVERAGE
+2026,state_senate,governor,11,28893.0,16425.0,3051.0,48369.0,El Paso,65,precinct_code,PARTIAL_COUNTY_COVERAGE
+2026,state_senate,governor,12,36963.0,23071.0,4024.0,64058.0,El Paso,72,precinct_code,PARTIAL_COUNTY_COVERAGE
+2026,state_senate,governor,13,18698.0,12404.0,2421.0,33523.0,Weld,48,precinct_code,PARTIAL_COUNTY_COVERAGE
+2026,state_senate,governor,14,59908.0,14567.0,3734.0,78209.0,Larimer,60,precinct_code,PARTIAL_COUNTY_COVERAGE
+2026,state_senate,governor,15,53130.0,32625.0,5322.0,91077.0,Boulder;Larimer,89,ballot_contest;precinct_code,PARTIAL_COUNTY_COVERAGE
+2026,state_senate,governor,16,19304.0,12792.0,2294.0,34390.0,Jefferson,30,precinct_code,PARTIAL_COUNTY_COVERAGE
+2026,state_senate,governor,17,66994.0,18489.0,4322.0,89805.0,Boulder;Weld,91,ballot_contest;precinct_code,PARTIAL_COUNTY_COVERAGE
+2026,state_senate,governor,19,56198.0,24895.0,5044.0,86137.0,Jefferson,75,precinct_code,PARTIAL_COUNTY_COVERAGE
+2026,state_senate,governor,20,59135.0,28578.0,6186.0,93899.0,Jefferson,89,precinct_code,PARTIAL_COUNTY_COVERAGE
+2026,state_senate,governor,21,36864.0,16817.0,3611.0,57292.0,Adams,86,ballot_contest,PARTIAL_COUNTY_COVERAGE
+2026,state_senate,governor,22,54166.0,16065.0,4398.0,74629.0,Jefferson,82,precinct_code,PARTIAL_COUNTY_COVERAGE
+2026,state_senate,governor,23,46022.0,42630.0,6137.0,94789.0,Larimer;Weld,100,precinct_code,PARTIAL_COUNTY_COVERAGE
+2026,state_senate,governor,24,41211.0,21497.0,3799.0,66507.0,Adams,88,ballot_contest,PARTIAL_COUNTY_COVERAGE
+2026,state_senate,governor,25,26448.0,11382.0,2146.0,39976.0,Adams;Weld,52,ballot_contest;precinct_code,PARTIAL_COUNTY_COVERAGE
+2026,state_senate,governor,26,0.0,0.0,0.0,0.0,Jefferson,1,precinct_code,PARTIAL_COUNTY_COVERAGE
+2026,state_senate,governor,27,1733.0,1070.0,161.0,2964.0,Douglas,2,ballot_contest,PARTIAL_COUNTY_COVERAGE
+2026,state_senate,governor,30,54897.0,37259.0,5830.0,97986.0,Douglas,97,ballot_contest,PARTIAL_COUNTY_COVERAGE
+2026,state_senate,governor,32,0.0,0.0,0.0,0.0,Jefferson,1,precinct_code,PARTIAL_COUNTY_COVERAGE
+2026,state_senate,governor,35,10660.0,22399.0,2303.0,35362.0,El Paso,43,precinct_code,PARTIAL_COUNTY_COVERAGE
+2026,state_senate,governor,4,15409.0,14459.0,2547.0,32415.0,Douglas;Jefferson,36,ballot_contest;precinct_code,PARTIAL_COUNTY_COVERAGE
+2026,state_senate,governor,5,7573.0,10689.0,811.0,19073.0,Montrose,19,precinct_code,PARTIAL_COUNTY_COVERAGE
+2026,state_senate,governor,6,573.0,1556.0,106.0,2235.0,Montrose,2,precinct_code,PARTIAL_COUNTY_COVERAGE
+2026,state_senate,governor,9,41823.0,43380.0,6001.0,91204.0,El Paso,79,precinct_code,PARTIAL_COUNTY_COVERAGE
+2026,state_senate,secretary_of_state,1,16473.0,27080.0,1547.0,45100.0,Weld,64,precinct_code,PARTIAL_COUNTY_COVERAGE
+2026,state_senate,secretary_of_state,10,37468.0,35114.0,2942.0,75524.0,El Paso,75,precinct_code,PARTIAL_COUNTY_COVERAGE
+2026,state_senate,secretary_of_state,11,29215.0,16788.0,2110.0,48113.0,El Paso,65,precinct_code,PARTIAL_COUNTY_COVERAGE
+2026,state_senate,secretary_of_state,12,36358.0,24902.0,2327.0,63587.0,El Paso,72,precinct_code,PARTIAL_COUNTY_COVERAGE
+2026,state_senate,secretary_of_state,13,18619.0,13420.0,1342.0,33381.0,Weld,48,precinct_code,PARTIAL_COUNTY_COVERAGE
+2026,state_senate,secretary_of_state,14,58445.0,16136.0,2360.0,76941.0,Larimer,60,precinct_code,PARTIAL_COUNTY_COVERAGE
+2026,state_senate,secretary_of_state,15,51246.0,35620.0,3126.0,89992.0,Boulder;Larimer,89,ballot_contest;precinct_code,PARTIAL_COUNTY_COVERAGE
+2026,state_senate,secretary_of_state,16,18787.0,14408.0,1045.0,34240.0,Jefferson,30,precinct_code,PARTIAL_COUNTY_COVERAGE
+2026,state_senate,secretary_of_state,17,65424.0,20766.0,2671.0,88861.0,Boulder;Weld,91,ballot_contest;precinct_code,PARTIAL_COUNTY_COVERAGE
+2026,state_senate,secretary_of_state,19,54775.0,28035.0,2714.0,85524.0,Jefferson,75,precinct_code,PARTIAL_COUNTY_COVERAGE
+2026,state_senate,secretary_of_state,20,57622.0,32972.0,2754.0,93348.0,Jefferson,89,precinct_code,PARTIAL_COUNTY_COVERAGE
+2026,state_senate,secretary_of_state,21,36912.0,18125.0,1988.0,57025.0,Adams,86,ballot_contest,PARTIAL_COUNTY_COVERAGE
+2026,state_senate,secretary_of_state,22,53394.0,18447.0,2344.0,74185.0,Jefferson,82,precinct_code,PARTIAL_COUNTY_COVERAGE
+2026,state_senate,secretary_of_state,23,44528.0,45915.0,3402.0,93845.0,Larimer;Weld,100,precinct_code,PARTIAL_COUNTY_COVERAGE
+2026,state_senate,secretary_of_state,24,40503.0,23475.0,2100.0,66078.0,Adams,88,ballot_contest,PARTIAL_COUNTY_COVERAGE
+2026,state_senate,secretary_of_state,25,25836.0,12603.0,1316.0,39755.0,Adams;Weld,52,ballot_contest;precinct_code,PARTIAL_COUNTY_COVERAGE
+2026,state_senate,secretary_of_state,26,0.0,0.0,0.0,0.0,Jefferson,1,precinct_code,PARTIAL_COUNTY_COVERAGE
+2026,state_senate,secretary_of_state,27,1637.0,1248.0,42.0,2927.0,Douglas,2,ballot_contest,PARTIAL_COUNTY_COVERAGE
+2026,state_senate,secretary_of_state,30,51654.0,42377.0,2403.0,96434.0,Douglas,97,ballot_contest,PARTIAL_COUNTY_COVERAGE
+2026,state_senate,secretary_of_state,32,0.0,0.0,0.0,0.0,Jefferson,1,precinct_code,PARTIAL_COUNTY_COVERAGE
+2026,state_senate,secretary_of_state,35,10500.0,23281.0,1344.0,35125.0,El Paso,43,precinct_code,PARTIAL_COUNTY_COVERAGE
+2026,state_senate,secretary_of_state,4,14798.0,16307.0,1012.0,32117.0,Douglas;Jefferson,36,ballot_contest;precinct_code,PARTIAL_COUNTY_COVERAGE
+2026,state_senate,secretary_of_state,5,7275.0,11061.0,510.0,18846.0,Montrose,19,precinct_code,PARTIAL_COUNTY_COVERAGE
+2026,state_senate,secretary_of_state,6,553.0,1566.0,87.0,2206.0,Montrose,2,precinct_code,PARTIAL_COUNTY_COVERAGE
+2026,state_senate,secretary_of_state,9,40853.0,46927.0,2929.0,90709.0,El Paso,79,precinct_code,PARTIAL_COUNTY_COVERAGE
+2026,state_senate,treasurer,1,15941.0,27669.0,1277.0,44887.0,Weld,64,precinct_code,PARTIAL_COUNTY_COVERAGE
+2026,state_senate,treasurer,10,36420.0,36266.0,2476.0,75162.0,El Paso,75,precinct_code,PARTIAL_COUNTY_COVERAGE
+2026,state_senate,treasurer,11,28566.0,17434.0,1812.0,47812.0,El Paso,65,precinct_code,PARTIAL_COUNTY_COVERAGE
+2026,state_senate,treasurer,12,35494.0,25742.0,2072.0,63308.0,El Paso,72,precinct_code,PARTIAL_COUNTY_COVERAGE
+2026,state_senate,treasurer,13,18194.0,13790.0,1194.0,33178.0,Weld,48,precinct_code,PARTIAL_COUNTY_COVERAGE
+2026,state_senate,treasurer,14,56890.0,17376.0,1914.0,76180.0,Larimer,60,precinct_code,PARTIAL_COUNTY_COVERAGE
+2026,state_senate,treasurer,15,49951.0,36902.0,2492.0,89345.0,Boulder;Larimer,89,ballot_contest;precinct_code,PARTIAL_COUNTY_COVERAGE
+2026,state_senate,treasurer,16,17988.0,15133.0,890.0,34011.0,Jefferson,30,precinct_code,PARTIAL_COUNTY_COVERAGE
+2026,state_senate,treasurer,17,64024.0,22250.0,2176.0,88450.0,Boulder;Weld,91,ballot_contest;precinct_code,PARTIAL_COUNTY_COVERAGE
+2026,state_senate,treasurer,19,52882.0,29655.0,2357.0,84894.0,Jefferson,75,precinct_code,PARTIAL_COUNTY_COVERAGE
+2026,state_senate,treasurer,20,55114.0,35123.0,2377.0,92614.0,Jefferson,89,precinct_code,PARTIAL_COUNTY_COVERAGE
+2026,state_senate,treasurer,21,36167.0,18702.0,1804.0,56673.0,Adams,86,ballot_contest,PARTIAL_COUNTY_COVERAGE
+2026,state_senate,treasurer,22,51471.0,19748.0,2302.0,73521.0,Jefferson,82,precinct_code,PARTIAL_COUNTY_COVERAGE
+2026,state_senate,treasurer,23,42849.0,47593.0,2813.0,93255.0,Larimer;Weld,100,precinct_code,PARTIAL_COUNTY_COVERAGE
+2026,state_senate,treasurer,24,39538.0,24230.0,1965.0,65733.0,Adams,88,ballot_contest,PARTIAL_COUNTY_COVERAGE
+2026,state_senate,treasurer,25,25215.0,13147.0,1158.0,39520.0,Adams;Weld,52,ballot_contest;precinct_code,PARTIAL_COUNTY_COVERAGE
+2026,state_senate,treasurer,26,0.0,0.0,0.0,0.0,Jefferson,1,precinct_code,PARTIAL_COUNTY_COVERAGE
+2026,state_senate,treasurer,27,1568.0,1303.0,47.0,2918.0,Douglas,2,ballot_contest,PARTIAL_COUNTY_COVERAGE
+2026,state_senate,treasurer,30,49392.0,44794.0,1880.0,96066.0,Douglas,97,ballot_contest,PARTIAL_COUNTY_COVERAGE
+2026,state_senate,treasurer,32,0.0,0.0,0.0,0.0,Jefferson,1,precinct_code,PARTIAL_COUNTY_COVERAGE
+2026,state_senate,treasurer,35,10056.0,23913.0,1041.0,35010.0,El Paso,43,precinct_code,PARTIAL_COUNTY_COVERAGE
+2026,state_senate,treasurer,4,14133.0,17078.0,771.0,31982.0,Douglas;Jefferson,36,ballot_contest;precinct_code,PARTIAL_COUNTY_COVERAGE
+2026,state_senate,treasurer,5,7106.0,11196.0,436.0,18738.0,Montrose,19,precinct_code,PARTIAL_COUNTY_COVERAGE
+2026,state_senate,treasurer,6,540.0,1586.0,66.0,2192.0,Montrose,2,precinct_code,PARTIAL_COUNTY_COVERAGE
+2026,state_senate,treasurer,9,39134.0,48917.0,2223.0,90274.0,El Paso,79,precinct_code,PARTIAL_COUNTY_COVERAGE
+2026,state_senate,us_senate,1,17089.0,26403.0,2239.0,45731.0,Weld,64,precinct_code,PARTIAL_COUNTY_COVERAGE
+2026,state_senate,us_senate,10,38166.0,34483.0,3668.0,76317.0,El Paso,75,precinct_code,PARTIAL_COUNTY_COVERAGE
+2026,state_senate,us_senate,11,29308.0,16685.0,2438.0,48431.0,El Paso,65,precinct_code,PARTIAL_COUNTY_COVERAGE
+2026,state_senate,us_senate,12,37315.0,24062.0,2910.0,64287.0,El Paso,72,precinct_code,PARTIAL_COUNTY_COVERAGE
+2026,state_senate,us_senate,13,18930.0,13110.0,1744.0,33784.0,Weld,48,precinct_code,PARTIAL_COUNTY_COVERAGE
+2026,state_senate,us_senate,14,59124.0,15476.0,3521.0,78121.0,Larimer,60,precinct_code,PARTIAL_COUNTY_COVERAGE
+2026,state_senate,us_senate,15,52592.0,34560.0,4351.0,91503.0,Boulder;Larimer,89,ballot_contest;precinct_code,PARTIAL_COUNTY_COVERAGE
+2026,state_senate,us_senate,16,18992.0,13781.0,1915.0,34688.0,Jefferson,30,precinct_code,PARTIAL_COUNTY_COVERAGE
+2026,state_senate,us_senate,17,66072.0,19724.0,4239.0,90035.0,Boulder;Weld,91,ballot_contest;precinct_code,PARTIAL_COUNTY_COVERAGE
+2026,state_senate,us_senate,19,55378.0,26741.0,4484.0,86603.0,Jefferson,75,precinct_code,PARTIAL_COUNTY_COVERAGE
+2026,state_senate,us_senate,20,58394.0,31349.0,4923.0,94666.0,Jefferson,89,precinct_code,PARTIAL_COUNTY_COVERAGE
+2026,state_senate,us_senate,21,37074.0,17421.0,2901.0,57396.0,Adams,86,ballot_contest,PARTIAL_COUNTY_COVERAGE
+2026,state_senate,us_senate,22,53556.0,17442.0,3917.0,74915.0,Jefferson,82,precinct_code,PARTIAL_COUNTY_COVERAGE
+2026,state_senate,us_senate,23,45768.0,44944.0,4844.0,95556.0,Larimer;Weld,100,precinct_code,PARTIAL_COUNTY_COVERAGE
+2026,state_senate,us_senate,24,41044.0,22376.0,3378.0,66798.0,Adams,88,ballot_contest,PARTIAL_COUNTY_COVERAGE
+2026,state_senate,us_senate,25,26258.0,11922.0,1933.0,40113.0,Adams;Weld,52,ballot_contest;precinct_code,PARTIAL_COUNTY_COVERAGE
+2026,state_senate,us_senate,26,0.0,0.0,0.0,0.0,Jefferson,1,precinct_code,PARTIAL_COUNTY_COVERAGE
+2026,state_senate,us_senate,27,1678.0,1175.0,137.0,2990.0,Douglas,2,ballot_contest,PARTIAL_COUNTY_COVERAGE
+2026,state_senate,us_senate,30,53963.0,40894.0,4210.0,99067.0,Douglas,97,ballot_contest,PARTIAL_COUNTY_COVERAGE
+2026,state_senate,us_senate,32,0.0,0.0,0.0,0.0,Jefferson,1,precinct_code,PARTIAL_COUNTY_COVERAGE
+2026,state_senate,us_senate,35,10768.0,23204.0,1508.0,35480.0,El Paso,43,precinct_code,PARTIAL_COUNTY_COVERAGE
+2026,state_senate,us_senate,4,15329.0,15738.0,1664.0,32731.0,Douglas;Jefferson,36,ballot_contest;precinct_code,PARTIAL_COUNTY_COVERAGE
+2026,state_senate,us_senate,5,7519.0,11000.0,605.0,19124.0,Montrose,19,precinct_code,PARTIAL_COUNTY_COVERAGE
+2026,state_senate,us_senate,6,573.0,1592.0,75.0,2240.0,Montrose,2,precinct_code,PARTIAL_COUNTY_COVERAGE
+2026,state_senate,us_senate,9,41942.0,46060.0,3824.0,91826.0,El Paso,79,precinct_code,PARTIAL_COUNTY_COVERAGE

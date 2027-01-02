@@ -243,6 +243,8 @@ function makePayload(scope, contestType, year, records, inputVotes, matchedVotes
     const margin = rec.rep - rec.dem;
     const marginPct = total > 0 ? (margin / total) * 100 : 0;
     const winner = margin > 0 ? "REP" : margin < 0 ? "DEM" : "TIE";
+    const topOther = Array.from(rec.otherCandidates.entries()).sort((a, b) => b[1] - a[1])[0];
+    const otherWinner = topOther && topOther[1] > Math.max(rec.dem, rec.rep);
     results[String(Number(rec.district))] = {
       dem_votes: rec.dem,
       rep_votes: rec.rep,
@@ -252,9 +254,21 @@ function makePayload(scope, contestType, year, records, inputVotes, matchedVotes
       rep_candidate: repCandidate,
       margin,
       margin_pct: marginPct,
-      winner,
-      color: winner === "REP" ? "R" : winner === "DEM" ? "D" : "T",
+      winner: otherWinner ? "OTHER" : winner,
+      color: otherWinner ? "#7c3aed" : winner === "REP" ? "R" : winner === "DEM" ? "D" : "T",
     };
+    if (contestType === "governor" && year === 2010 && topOther) {
+      results[String(Number(rec.district))].other_candidate = topOther[0].split(" / ")[0];
+      results[String(Number(rec.district))].other_candidate_party = "ACN";
+      results[String(Number(rec.district))].other_candidate_votes = topOther[1];
+    }
+    if (otherWinner) {
+      results[String(Number(rec.district))].winner_candidate = topOther[0].split(" / ")[0];
+      results[String(Number(rec.district))].winner_party = contestType === "governor" && year === 2010 ? "ACN" : "OTHER";
+      results[String(Number(rec.district))].winner_votes = topOther[1];
+      results[String(Number(rec.district))].winner_margin_votes = topOther[1] - Math.max(rec.dem, rec.rep);
+      results[String(Number(rec.district))].winner_margin_pct = total > 0 ? (topOther[1] - Math.max(rec.dem, rec.rep)) / total * 100 : 0;
+    }
   }
   return {
     year,
@@ -275,6 +289,7 @@ function makePayload(scope, contestType, year, records, inputVotes, matchedVotes
 }
 
 function main() {
+  const onlyYearContest = String(process.env.CO_ONLY_YEAR_CONTEST || '').trim();
   if (!fs.existsSync(DISTRICT_DIR)) fs.mkdirSync(DISTRICT_DIR, { recursive: true });
   const matchVtd = makeVtdMatcher();
   const rows = loadPrecinctRows(matchVtd);
@@ -306,6 +321,7 @@ function main() {
             other: 0,
             demCandidates: new Map(),
             repCandidates: new Map(),
+            otherCandidates: new Map(),
           });
         }
         const rec = aggregates.get(key);
@@ -318,6 +334,7 @@ function main() {
           if (row.candidate) rec.repCandidates.set(row.candidate, (rec.repCandidates.get(row.candidate) || 0) + weightedVotes);
         } else {
           rec.other += weightedVotes;
+          if (row.candidate) rec.otherCandidates.set(row.candidate, (rec.otherCandidates.get(row.candidate) || 0) + weightedVotes);
         }
       }
     }
@@ -334,6 +351,7 @@ function main() {
   for (const [key, records] of grouped.entries()) {
     const [scope, contestType, yearStr] = key.split("|");
     const year = Number(yearStr);
+    if (onlyYearContest && `${year}:${contestType}` !== onlyYearContest) continue;
     const source = existingPayloadSource(scope, contestType, year);
     if (PROTECTED_SOURCES.has(source)) continue;
     const cov = coverage.get(`${year}|${contestType}`) || { input: 0, matched: 0 };

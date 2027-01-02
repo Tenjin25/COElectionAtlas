@@ -1,0 +1,114 @@
+{
+  "year": 2026,
+  "scope": "congressional",
+  "contest_type": "treasurer",
+  "meta": {
+    "source": "Colorado Political Data 2026 precinct and district exports, from Colorado Secretary of State Clarity ENR #127407",
+    "source_url": "https://coloradopoliticaldata.com/data/",
+    "district_source_url": "https://coloradopoliticaldata.com/data/district_results.csv",
+    "precinct_source_url": "https://coloradopoliticaldata.com/data/results_precinct.csv.gz",
+    "source_retrieved": "2026-11-25",
+    "coverage": "64 counties; only votes reported in precincts are assigned to districts",
+    "countywide_unassigned_votes": 3978
+  },
+  "general": {
+    "results": {
+      "1": {
+        "dem_votes": 247666,
+        "rep_votes": 49023,
+        "other_votes": 6073,
+        "total_votes": 302762,
+        "dem_candidate": "Jeff Bridges",
+        "rep_candidate": "Kevin Grantham",
+        "margin": -198643,
+        "margin_pct": -65.61028134310118,
+        "winner": "DEM",
+        "color": "#08306b"
+      },
+      "2": {
+        "dem_votes": 262543,
+        "rep_votes": 95204,
+        "other_votes": 8945,
+        "total_votes": 366692,
+        "dem_candidate": "Jeff Bridges",
+        "rep_candidate": "Kevin Grantham",
+        "margin": -167339,
+        "margin_pct": -45.63475614412095,
+        "winner": "DEM",
+        "color": "#08306b"
+      },
+      "3": {
+        "dem_votes": 160076,
+        "rep_votes": 160681,
+        "other_votes": 9010,
+        "total_votes": 329767,
+        "dem_candidate": "Jeff Bridges",
+        "rep_candidate": "Kevin Grantham",
+        "margin": 605,
+        "margin_pct": 0.1834628692379771,
+        "winner": "REP",
+        "color": "#f7f7f7"
+      },
+      "4": {
+        "dem_votes": 160723,
+        "rep_votes": 206542,
+        "other_votes": 9155,
+        "total_votes": 376420,
+        "dem_candidate": "Jeff Bridges",
+        "rep_candidate": "Kevin Grantham",
+        "margin": 45819,
+        "margin_pct": 12.172307528824186,
+        "winner": "REP",
+        "color": "#ef3b2c"
+      },
+      "5": {
+        "dem_votes": 148702,
+        "rep_votes": 149043,
+        "other_votes": 9478,
+        "total_votes": 307223,
+        "dem_candidate": "Jeff Bridges",
+        "rep_candidate": "Kevin Grantham",
+        "margin": 341,
+        "margin_pct": 0.11099429404699518,
+        "winner": "REP",
+        "color": "#f7f7f7"
+      },
+      "6": {
+        "dem_votes": 188840,
+        "rep_votes": 98791,
+        "other_votes": 7384,
+        "total_votes": 295015,
+        "dem_candidate": "Jeff Bridges",
+        "rep_candidate": "Kevin Grantham",
+        "margin": -90049,
+        "margin_pct": -30.523532701727028,
+        "winner": "DEM",
+        "color": "#08519c"
+      },
+      "7": {
+        "dem_votes": 222137,
+        "rep_votes": 140514,
+        "other_votes": 10148,
+        "total_votes": 372799,
+        "dem_candidate": "Jeff Bridges",
+        "rep_candidate": "Kevin Grantham",
+        "margin": -81623,
+        "margin_pct": -21.894640275322626,
+        "winner": "DEM",
+        "color": "#3182bd"
+      },
+      "8": {
+        "dem_votes": 159710,
+        "rep_votes": 116004,
+        "other_votes": 9040,
+        "total_votes": 284754,
+        "dem_candidate": "Jeff Bridges",
+        "rep_candidate": "Kevin Grantham",
+        "margin": -43706,
+        "margin_pct": -15.348686936794568,
+        "winner": "DEM",
+        "color": "#6baed6"
+      }
+    }
+  }
+}

@@ -1,1 +1,113 @@
-{"year":2022,"scope":"congressional","contest_type":"attorney_general","meta":{"source":"openelections_precinct_vtd_crosswalk","crosswalk_dir":"crosswalks_2020_2022","method":"OpenElections precinct rows matched to 2020 VTD GEOIDs, then allocated to target districts with local VTD-to-district weights. Existing DRA VTD outputs are preserved.","match_coverage_pct":88.85947043540033,"allocated_coverage_pct":100,"fallback_votes":0},"general":{"results":{"1":{"dem_votes":223029.05499772044,"rep_votes":53718.901870504305,"other_votes":5134.977432239665,"total_votes":281882.9343004644,"dem_candidate":"Phil Weiser","rep_candidate":"John Kellner","margin":-169310.15312721612,"margin_pct":-60.06399555453229,"winner":"DEM","color":"D"},"2":{"dem_votes":250128.6023025183,"rep_votes":117863.39303354286,"other_votes":8113.876757201489,"total_votes":376105.8720932627,"dem_candidate":"Phil Weiser","rep_candidate":"John Kellner","margin":-132265.20926897542,"margin_pct":-35.16701521644355,"winner":"DEM","color":"D"},"3":{"dem_votes":151699.71247039028,"rep_votes":166874.0213752058,"other_votes":8277.556081187327,"total_votes":326851.2899267834,"dem_candidate":"Phil Weiser","rep_candidate":"John Kellner","margin":15174.308904815523,"margin_pct":4.642572745609986,"winner":"REP","color":"R"},"4":{"dem_votes":133558.85818949118,"rep_votes":203266.00134664364,"other_votes":7433.412698591761,"total_votes":344258.2722347266,"dem_candidate":"Phil Weiser","rep_candidate":"John Kellner","margin":69707.14315715246,"margin_pct":20.248502005385028,"winner":"REP","color":"R"},"5":{"dem_votes":113254.00559476408,"rep_votes":146992.0717451955,"other_votes":7447.752386027243,"total_votes":267693.8297259868,"dem_candidate":"Phil Weiser","rep_candidate":"John Kellner","margin":33738.066150431434,"margin_pct":12.603228914527445,"winner":"REP","color":"R"},"6":{"dem_votes":162911.6995374062,"rep_votes":108148.72366007572,"other_votes":5960.912936108957,"total_votes":277021.33613359084,"dem_candidate":"Phil Weiser","rep_candidate":"John Kellner","margin":-54762.97587733049,"margin_pct":-19.768504708576522,"winner":"DEM","color":"D"},"7":{"dem_votes":200482.52490752868,"rep_votes":151762.96115181292,"other_votes":8046.811754385629,"total_votes":360292.29781372723,"dem_candidate":"Phil Weiser","rep_candidate":"John Kellner","margin":-48719.56375571576,"margin_pct":-13.522232934578025,"winner":"DEM","color":"D"},"8":{"dem_votes":114068.54200018111,"rep_votes":112239.92581701925,"other_votes":5913.699954257937,"total_votes":232222.16777145828,"dem_candidate":"Phil Weiser","rep_candidate":"John Kellner","margin":-1828.6161831618665,"margin_pct":-0.7874425601613974,"winner":"DEM","color":"D"}}}}
+{
+  "year": 2022,
+  "scope": "congressional",
+  "contest_type": "attorney_general",
+  "meta": {
+    "source": "openelections_precinct_vtd_crosswalk",
+    "crosswalk_dir": "crosswalks_2020_2022",
+    "method": "OpenElections precinct rows matched to 2020 VTD GEOIDs, then allocated to target districts with local VTD-to-district weights. Existing DRA VTD outputs are preserved.",
+    "match_coverage_pct": 88.85947043540033,
+    "allocated_coverage_pct": 100,
+    "fallback_votes": 0
+  },
+  "general": {
+    "results": {
+      "1": {
+        "dem_votes": 223029.05499772044,
+        "rep_votes": 53718.901870504305,
+        "other_votes": 5134.977432239665,
+        "total_votes": 281882.9343004644,
+        "dem_candidate": "Phil Weiser",
+        "rep_candidate": "John Kellner",
+        "margin": -169310.15312721612,
+        "margin_pct": -60.06399555453229,
+        "winner": "DEM",
+        "color": "#08306b"
+      },
+      "2": {
+        "dem_votes": 250128.6023025183,
+        "rep_votes": 117863.39303354286,
+        "other_votes": 8113.876757201489,
+        "total_votes": 376105.8720932627,
+        "dem_candidate": "Phil Weiser",
+        "rep_candidate": "John Kellner",
+        "margin": -132265.20926897542,
+        "margin_pct": -35.16701521644355,
+        "winner": "DEM",
+        "color": "#08519c"
+      },
+      "3": {
+        "dem_votes": 151699.71247039028,
+        "rep_votes": 166874.0213752058,
+        "other_votes": 8277.556081187327,
+        "total_votes": 326851.2899267834,
+        "dem_candidate": "Phil Weiser",
+        "rep_candidate": "John Kellner",
+        "margin": 15174.308904815523,
+        "margin_pct": 4.642572745609986,
+        "winner": "REP",
+        "color": "#fcae91"
+      },
+      "4": {
+        "dem_votes": 133558.85818949118,
+        "rep_votes": 203266.00134664364,
+        "other_votes": 7433.412698591761,
+        "total_votes": 344258.2722347266,
+        "dem_candidate": "Phil Weiser",
+        "rep_candidate": "John Kellner",
+        "margin": 69707.14315715246,
+        "margin_pct": 20.248502005385028,
+        "winner": "REP",
+        "color": "#cb181d"
+      },
+      "5": {
+        "dem_votes": 113254.00559476408,
+        "rep_votes": 146992.0717451955,
+        "other_votes": 7447.752386027243,
+        "total_votes": 267693.8297259868,
+        "dem_candidate": "Phil Weiser",
+        "rep_candidate": "John Kellner",
+        "margin": 33738.066150431434,
+        "margin_pct": 12.603228914527445,
+        "winner": "REP",
+        "color": "#ef3b2c"
+      },
+      "6": {
+        "dem_votes": 162911.6995374062,
+        "rep_votes": 108148.72366007572,
+        "other_votes": 5960.912936108957,
+        "total_votes": 277021.33613359084,
+        "dem_candidate": "Phil Weiser",
+        "rep_candidate": "John Kellner",
+        "margin": -54762.97587733049,
+        "margin_pct": -19.768504708576522,
+        "winner": "DEM",
+        "color": "#6baed6"
+      },
+      "7": {
+        "dem_votes": 200482.52490752868,
+        "rep_votes": 151762.96115181292,
+        "other_votes": 8046.811754385629,
+        "total_votes": 360292.29781372723,
+        "dem_candidate": "Phil Weiser",
+        "rep_candidate": "John Kellner",
+        "margin": -48719.56375571576,
+        "margin_pct": -13.522232934578025,
+        "winner": "DEM",
+        "color": "#6baed6"
+      },
+      "8": {
+        "dem_votes": 114068.54200018111,
+        "rep_votes": 112239.92581701925,
+        "other_votes": 5913.699954257937,
+        "total_votes": 232222.16777145828,
+        "dem_candidate": "Phil Weiser",
+        "rep_candidate": "John Kellner",
+        "margin": -1828.6161831618665,
+        "margin_pct": -0.7874425601613974,
+        "winner": "DEM",
+        "color": "#e1f5fe"
+      }
+    }
+  }
+}

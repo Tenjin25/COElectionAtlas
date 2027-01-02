@@ -1,1 +1,113 @@
-{"year":2006,"scope":"congressional","contest_type":"governor","meta":{"source":"openelections_precinct_vtd_hybrid_crosswalk","crosswalk_dir":"crosswalks_2020_2022","method":"OpenElections precinct rows matched to 2020 VTD GEOIDs where possible, then unmatched precinct votes allocated by county-level district area shares derived from the local VTD-to-district crosswalks. Existing DRA VTD outputs are preserved.","match_coverage_pct":50.307615398289265,"allocated_coverage_pct":100,"fallback_votes":774345},"general":{"results":{"1":{"dem_votes":122035.58582394285,"rep_votes":32617.22165763674,"other_votes":4116.839764591297,"total_votes":158769.6472461709,"dem_candidate":"Bill Ritter Jr./ Barbara O'Brien","rep_candidate":"Bob Beauprez/ Janet Rowland","margin":-89418.36416630611,"margin_pct":-56.31955837734133,"winner":"DEM","color":"D"},"2":{"dem_votes":170378.24057941823,"rep_votes":89016.56098630585,"other_votes":8135.690781697945,"total_votes":267530.492347422,"dem_candidate":"Bill Ritter Jr./ Barbara O'Brien","rep_candidate":"Bob Beauprez/ Janet Rowland","margin":-81361.67959311238,"margin_pct":-30.41211447682532,"winner":"DEM","color":"D"},"3":{"dem_votes":131337.79002324716,"rep_votes":91501.51267262762,"other_votes":6992.14607821696,"total_votes":229831.44877409172,"dem_candidate":"Bill Ritter Jr./ Barbara O'Brien","rep_candidate":"Bob Beauprez/ Janet Rowland","margin":-39836.27735061954,"margin_pct":-17.33282262419005,"winner":"DEM","color":"D"},"4":{"dem_votes":100326.81898276974,"rep_votes":109459.68842843601,"other_votes":5890.682976765221,"total_votes":215677.19038797094,"dem_candidate":"Bill Ritter Jr./ Barbara O'Brien","rep_candidate":"Bob Beauprez/ Janet Rowland","margin":9132.869445666278,"margin_pct":4.2345087253954,"winner":"REP","color":"R"},"5":{"dem_votes":56344.55800350078,"rep_votes":81225.26885645057,"other_votes":4289.893924799417,"total_votes":141859.72078475077,"dem_candidate":"Bill Ritter Jr./ Barbara O'Brien","rep_candidate":"Bob Beauprez/ Janet Rowland","margin":24880.710852949785,"margin_pct":17.538953774413706,"winner":"REP","color":"R"},"6":{"dem_votes":189190.4015114664,"rep_votes":129720.20533008849,"other_votes":8025.031298763881,"total_votes":326935.63814031874,"dem_candidate":"Bill Ritter Jr./ Barbara O'Brien","rep_candidate":"Bob Beauprez/ Janet Rowland","margin":-59470.196181377905,"margin_pct":-18.19018462461216,"winner":"DEM","color":"D"},"7":{"dem_votes":53841.7771573882,"rep_votes":43027.164674748805,"other_votes":2919.806505437704,"total_votes":99788.74833757471,"dem_candidate":"Bill Ritter Jr./ Barbara O'Brien","rep_candidate":"Bob Beauprez/ Janet Rowland","margin":-10814.612482639393,"margin_pct":-10.837506896122909,"winner":"DEM","color":"D"},"8":{"dem_votes":64530.827918266594,"rep_votes":49688.37739370581,"other_votes":3664.9086697275634,"total_votes":117884.11398169996,"dem_candidate":"Bill Ritter Jr./ Barbara O'Brien","rep_candidate":"Bob Beauprez/ Janet Rowland","margin":-14842.450524560787,"margin_pct":-12.590713051348795,"winner":"DEM","color":"D"}}}}
+{
+  "year": 2006,
+  "scope": "congressional",
+  "contest_type": "governor",
+  "meta": {
+    "source": "openelections_precinct_vtd_hybrid_crosswalk",
+    "crosswalk_dir": "crosswalks_2020_2022",
+    "method": "OpenElections precinct rows matched to 2020 VTD GEOIDs where possible, then unmatched precinct votes allocated by county-level district area shares derived from the local VTD-to-district crosswalks. Existing DRA VTD outputs are preserved.",
+    "match_coverage_pct": 50.307615398289265,
+    "allocated_coverage_pct": 100,
+    "fallback_votes": 774345
+  },
+  "general": {
+    "results": {
+      "1": {
+        "dem_votes": 122035.58582394285,
+        "rep_votes": 32617.22165763674,
+        "other_votes": 4116.839764591297,
+        "total_votes": 158769.6472461709,
+        "dem_candidate": "Bill Ritter Jr./ Barbara O'Brien",
+        "rep_candidate": "Bob Beauprez/ Janet Rowland",
+        "margin": -89418.36416630611,
+        "margin_pct": -56.31955837734133,
+        "winner": "DEM",
+        "color": "#08306b"
+      },
+      "2": {
+        "dem_votes": 170378.24057941823,
+        "rep_votes": 89016.56098630585,
+        "other_votes": 8135.690781697945,
+        "total_votes": 267530.492347422,
+        "dem_candidate": "Bill Ritter Jr./ Barbara O'Brien",
+        "rep_candidate": "Bob Beauprez/ Janet Rowland",
+        "margin": -81361.67959311238,
+        "margin_pct": -30.41211447682532,
+        "winner": "DEM",
+        "color": "#08519c"
+      },
+      "3": {
+        "dem_votes": 131337.79002324716,
+        "rep_votes": 91501.51267262762,
+        "other_votes": 6992.14607821696,
+        "total_votes": 229831.44877409172,
+        "dem_candidate": "Bill Ritter Jr./ Barbara O'Brien",
+        "rep_candidate": "Bob Beauprez/ Janet Rowland",
+        "margin": -39836.27735061954,
+        "margin_pct": -17.33282262419005,
+        "winner": "DEM",
+        "color": "#6baed6"
+      },
+      "4": {
+        "dem_votes": 100326.81898276974,
+        "rep_votes": 109459.68842843601,
+        "other_votes": 5890.682976765221,
+        "total_votes": 215677.19038797094,
+        "dem_candidate": "Bill Ritter Jr./ Barbara O'Brien",
+        "rep_candidate": "Bob Beauprez/ Janet Rowland",
+        "margin": 9132.869445666278,
+        "margin_pct": 4.2345087253954,
+        "winner": "REP",
+        "color": "#fcae91"
+      },
+      "5": {
+        "dem_votes": 56344.55800350078,
+        "rep_votes": 81225.26885645057,
+        "other_votes": 4289.893924799417,
+        "total_votes": 141859.72078475077,
+        "dem_candidate": "Bill Ritter Jr./ Barbara O'Brien",
+        "rep_candidate": "Bob Beauprez/ Janet Rowland",
+        "margin": 24880.710852949785,
+        "margin_pct": 17.538953774413706,
+        "winner": "REP",
+        "color": "#ef3b2c"
+      },
+      "6": {
+        "dem_votes": 189190.4015114664,
+        "rep_votes": 129720.20533008849,
+        "other_votes": 8025.031298763881,
+        "total_votes": 326935.63814031874,
+        "dem_candidate": "Bill Ritter Jr./ Barbara O'Brien",
+        "rep_candidate": "Bob Beauprez/ Janet Rowland",
+        "margin": -59470.196181377905,
+        "margin_pct": -18.19018462461216,
+        "winner": "DEM",
+        "color": "#6baed6"
+      },
+      "7": {
+        "dem_votes": 53841.7771573882,
+        "rep_votes": 43027.164674748805,
+        "other_votes": 2919.806505437704,
+        "total_votes": 99788.74833757471,
+        "dem_candidate": "Bill Ritter Jr./ Barbara O'Brien",
+        "rep_candidate": "Bob Beauprez/ Janet Rowland",
+        "margin": -10814.612482639393,
+        "margin_pct": -10.837506896122909,
+        "winner": "DEM",
+        "color": "#6baed6"
+      },
+      "8": {
+        "dem_votes": 64530.827918266594,
+        "rep_votes": 49688.37739370581,
+        "other_votes": 3664.9086697275634,
+        "total_votes": 117884.11398169996,
+        "dem_candidate": "Bill Ritter Jr./ Barbara O'Brien",
+        "rep_candidate": "Bob Beauprez/ Janet Rowland",
+        "margin": -14842.450524560787,
+        "margin_pct": -12.590713051348795,
+        "winner": "DEM",
+        "color": "#6baed6"
+      }
+    }
+  }
+}

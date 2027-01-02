@@ -7,6 +7,8 @@ from pathlib import Path
 
 import pandas as pd
 
+from apply_nc_party_colors import color_for_row
+
 CORE_STATEWIDE = {
     "president",
     "us_senate",
@@ -315,6 +317,9 @@ def main() -> None:
 
     manifest_files = []
     for (contest, year), g in wide.groupby(["contest", "year"], sort=True):
+        # District races belong in data/district_contests, never county slices.
+        if str(contest) in {"us_house", "state_house", "state_senate"}:
+            continue
         county_coverage = int(g["county"].astype(str).str.strip().ne("").sum())
         # Guardrail: drop clearly partial statewide slices (e.g., single-county artifacts)
         # so dropdown/results don't show misleading candidate+margin outputs.
@@ -331,23 +336,23 @@ def main() -> None:
             other_votes = max(0.0, total_votes - dem_votes - rep_votes)
             if dem_votes > 0 and rep_votes > 0:
                 major_party_contested = True
-            rows_out.append(
-                {
-                    "county": str(r["county"]),
-                    "dem_votes": dem_votes,
-                    "rep_votes": rep_votes,
-                    "other_votes": other_votes,
-                    "total_votes": total_votes,
-                    "dem_candidate": str(r["dem_candidate"]),
-                    "rep_candidate": str(r["rep_candidate"]),
-                    "margin": float(r["margin"]),
-                    "margin_pct": float(r["margin_pct"]),
-                    "winner": str(r["winner"]),
-                    "color": str(r["color"]),
-                }
-            )
+            row_out = {
+                "county": str(r["county"]),
+                "dem_votes": dem_votes,
+                "rep_votes": rep_votes,
+                "other_votes": other_votes,
+                "total_votes": total_votes,
+                "dem_candidate": str(r["dem_candidate"]),
+                "rep_candidate": str(r["rep_candidate"]),
+                "margin": float(r["margin"]),
+                "margin_pct": float(r["margin_pct"]),
+                "winner": str(r["winner"]),
+            }
+            row_out["color"] = color_for_row(row_out)
+            rows_out.append(row_out)
         with (contests_dir / file_name).open("w", encoding="utf-8") as f:
-            json.dump({"rows": rows_out}, f)
+            json.dump({"rows": rows_out}, f, indent=2)
+            f.write("\n")
         manifest_files.append(
             {
                 "year": int(year),
@@ -451,6 +456,7 @@ def main() -> None:
                     "winner": str(r["winner"]),
                     "color": str(r["color"]),
                 }
+                results[district_key]["color"] = color_for_row(results[district_key])
 
             payload = {
                 "year": int(year),
@@ -460,7 +466,8 @@ def main() -> None:
                 "general": {"results": results},
             }
             with (district_contests_dir / file_name).open("w", encoding="utf-8") as f:
-                json.dump(payload, f)
+                json.dump(payload, f, indent=2)
+                f.write("\n")
 
             district_manifest_files.append(
                 {

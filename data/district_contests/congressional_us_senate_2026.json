@@ -1,0 +1,114 @@
+{
+  "year": 2026,
+  "scope": "congressional",
+  "contest_type": "us_senate",
+  "meta": {
+    "source": "Colorado Political Data 2026 precinct and district exports, from Colorado Secretary of State Clarity ENR #127407",
+    "source_url": "https://coloradopoliticaldata.com/data/",
+    "district_source_url": "https://coloradopoliticaldata.com/data/district_results.csv",
+    "precinct_source_url": "https://coloradopoliticaldata.com/data/results_precinct.csv.gz",
+    "source_retrieved": "2026-11-25",
+    "coverage": "64 counties; only votes reported in precincts are assigned to districts",
+    "countywide_unassigned_votes": 4070
+  },
+  "general": {
+    "results": {
+      "1": {
+        "dem_votes": 256458,
+        "rep_votes": 39647,
+        "other_votes": 11978,
+        "total_votes": 308083,
+        "dem_candidate": "John Hickenlooper",
+        "rep_candidate": "Mark Baisley",
+        "margin": -216811,
+        "margin_pct": -70.37421733753565,
+        "winner": "DEM",
+        "color": "#08306b"
+      },
+      "2": {
+        "dem_votes": 275095,
+        "rep_votes": 84621,
+        "other_votes": 16325,
+        "total_votes": 376041,
+        "dem_candidate": "John Hickenlooper",
+        "rep_candidate": "Mark Baisley",
+        "margin": -190474,
+        "margin_pct": -50.65245545033653,
+        "winner": "DEM",
+        "color": "#08306b"
+      },
+      "3": {
+        "dem_votes": 168919,
+        "rep_votes": 155602,
+        "other_votes": 12579,
+        "total_votes": 337100,
+        "dem_candidate": "John Hickenlooper",
+        "rep_candidate": "Mark Baisley",
+        "margin": -13317,
+        "margin_pct": -3.9504598042124,
+        "winner": "DEM",
+        "color": "#c6dbef"
+      },
+      "4": {
+        "dem_votes": 173376,
+        "rep_votes": 194816,
+        "other_votes": 18416,
+        "total_votes": 386608,
+        "dem_candidate": "John Hickenlooper",
+        "rep_candidate": "Mark Baisley",
+        "margin": 21440,
+        "margin_pct": 5.545668998054877,
+        "winner": "REP",
+        "color": "#fb6a4a"
+      },
+      "5": {
+        "dem_votes": 156463,
+        "rep_votes": 141311,
+        "other_votes": 14151,
+        "total_votes": 311925,
+        "dem_candidate": "John Hickenlooper",
+        "rep_candidate": "Mark Baisley",
+        "margin": -15152,
+        "margin_pct": -4.857577943415885,
+        "winner": "DEM",
+        "color": "#c6dbef"
+      },
+      "6": {
+        "dem_votes": 196169,
+        "rep_votes": 88789,
+        "other_votes": 14700,
+        "total_votes": 299658,
+        "dem_candidate": "John Hickenlooper",
+        "rep_candidate": "Mark Baisley",
+        "margin": -107380,
+        "margin_pct": -35.83418430343925,
+        "winner": "DEM",
+        "color": "#08519c"
+      },
+      "7": {
+        "dem_votes": 233723,
+        "rep_votes": 127989,
+        "other_votes": 18934,
+        "total_votes": 380646,
+        "dem_candidate": "John Hickenlooper",
+        "rep_candidate": "Mark Baisley",
+        "margin": -105734,
+        "margin_pct": -27.777515066492224,
+        "winner": "DEM",
+        "color": "#3182bd"
+      },
+      "8": {
+        "dem_votes": 166387,
+        "rep_votes": 108567,
+        "other_votes": 14609,
+        "total_votes": 289563,
+        "dem_candidate": "John Hickenlooper",
+        "rep_candidate": "Mark Baisley",
+        "margin": -57820,
+        "margin_pct": -19.968020776135074,
+        "winner": "DEM",
+        "color": "#6baed6"
+      }
+    }
+  }
+}

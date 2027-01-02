@@ -1,0 +1,114 @@
+{
+  "year": 2026,
+  "scope": "congressional",
+  "contest_type": "attorney_general",
+  "meta": {
+    "source": "Colorado Political Data 2026 precinct and district exports, from Colorado Secretary of State Clarity ENR #127407",
+    "source_url": "https://coloradopoliticaldata.com/data/",
+    "district_source_url": "https://coloradopoliticaldata.com/data/district_results.csv",
+    "precinct_source_url": "https://coloradopoliticaldata.com/data/results_precinct.csv.gz",
+    "source_retrieved": "2026-11-25",
+    "coverage": "64 counties; only votes reported in precincts are assigned to districts",
+    "countywide_unassigned_votes": 3975
+  },
+  "general": {
+    "results": {
+      "1": {
+        "dem_votes": 245649,
+        "rep_votes": 57457,
+        "other_votes": 0,
+        "total_votes": 303106,
+        "dem_candidate": "Jena Griswold",
+        "rep_candidate": "Michael J. Allen",
+        "margin": -188192,
+        "margin_pct": -62.08785045495635,
+        "winner": "DEM",
+        "color": "#08306b"
+      },
+      "2": {
+        "dem_votes": 263211,
+        "rep_votes": 102933,
+        "other_votes": 0,
+        "total_votes": 366144,
+        "dem_candidate": "Jena Griswold",
+        "rep_candidate": "Michael J. Allen",
+        "margin": -160278,
+        "margin_pct": -43.77458049292082,
+        "winner": "DEM",
+        "color": "#08306b"
+      },
+      "3": {
+        "dem_votes": 164499,
+        "rep_votes": 167321,
+        "other_votes": 0,
+        "total_votes": 331820,
+        "dem_candidate": "Jena Griswold",
+        "rep_candidate": "Michael J. Allen",
+        "margin": 2822,
+        "margin_pct": 0.850461093363872,
+        "winner": "REP",
+        "color": "#fee8c8"
+      },
+      "4": {
+        "dem_votes": 161593,
+        "rep_votes": 215977,
+        "other_votes": 0,
+        "total_votes": 377570,
+        "dem_candidate": "Jena Griswold",
+        "rep_candidate": "Michael J. Allen",
+        "margin": 54384,
+        "margin_pct": 14.403686733585824,
+        "winner": "REP",
+        "color": "#ef3b2c"
+      },
+      "5": {
+        "dem_votes": 150397,
+        "rep_votes": 158252,
+        "other_votes": 0,
+        "total_votes": 308649,
+        "dem_candidate": "Jena Griswold",
+        "rep_candidate": "Michael J. Allen",
+        "margin": 7855,
+        "margin_pct": 2.5449620766631353,
+        "winner": "REP",
+        "color": "#fcae91"
+      },
+      "6": {
+        "dem_votes": 187537,
+        "rep_votes": 106742,
+        "other_votes": 0,
+        "total_votes": 294279,
+        "dem_candidate": "Jena Griswold",
+        "rep_candidate": "Michael J. Allen",
+        "margin": -80795,
+        "margin_pct": -27.45523805640226,
+        "winner": "DEM",
+        "color": "#3182bd"
+      },
+      "7": {
+        "dem_votes": 223878,
+        "rep_votes": 150728,
+        "other_votes": 0,
+        "total_votes": 374606,
+        "dem_candidate": "Jena Griswold",
+        "rep_candidate": "Michael J. Allen",
+        "margin": -73150,
+        "margin_pct": -19.527183227177357,
+        "winner": "DEM",
+        "color": "#6baed6"
+      },
+      "8": {
+        "dem_votes": 161932,
+        "rep_votes": 123441,
+        "other_votes": 0,
+        "total_votes": 285373,
+        "dem_candidate": "Jena Griswold",
+        "rep_candidate": "Michael J. Allen",
+        "margin": -38491,
+        "margin_pct": -13.487961369856293,
+        "winner": "DEM",
+        "color": "#6baed6"
+      }
+    }
+  }
+}

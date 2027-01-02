@@ -1,1 +1,113 @@
-{"year":2024,"scope":"congressional","contest_type":"president","meta":{"source":"dra_vtd_data_crosswalk","data_source":"https://github.com/dra2020/vtd_data/tree/master/2020_VTD/CO","dra_file":"data/dra_election_co_v07/election_data_CO.v07.csv","crosswalk_dir":"crosswalks_2020_2022","method":"DRA VTD election data, which DRA disaggregates to 2020 blocks using the VEST/Amos method, allocated from 2020 VTDs to target districts with local VTD-to-district weights.","match_coverage_pct":100},"general":{"results":{"1":{"dem_votes":280111.37048451876,"rep_votes":75287.18185544433,"other_votes":10189.618876192102,"total_votes":365588.17121615517,"dem_candidate":"Kamala D. Harris / Tim Walz","rep_candidate":"Donald J. Trump / JD Vance","margin":-204824.18862907443,"margin_pct":-56.02593430408652,"winner":"DEM","color":"D"},"2":{"dem_votes":295446.297421911,"rep_votes":124752.2905379448,"other_votes":12276.640724125422,"total_votes":432475.22868398123,"dem_candidate":"Kamala D. Harris / Tim Walz","rep_candidate":"Donald J. Trump / JD Vance","margin":-170694.00688396615,"margin_pct":-39.46908298155867,"winner":"DEM","color":"D"},"3":{"dem_votes":180583.02403489684,"rep_votes":219643.1174432023,"other_votes":10301.847092559585,"total_votes":410527.9885706587,"dem_candidate":"Kamala D. Harris / Tim Walz","rep_candidate":"Donald J. Trump / JD Vance","margin":39060.09340830546,"margin_pct":9.514599368559876,"winner":"REP","color":"R"},"4":{"dem_votes":182290.1463871047,"rep_votes":265728.64819716074,"other_votes":11483.884948431087,"total_votes":459502.67953269655,"dem_candidate":"Kamala D. Harris / Tim Walz","rep_candidate":"Donald J. Trump / JD Vance","margin":83438.50181005604,"margin_pct":18.158436398001214,"winner":"REP","color":"R"},"5":{"dem_votes":165698.90680147166,"rep_votes":199632.5353731486,"other_votes":10344.559064858788,"total_votes":375676.001239479,"dem_candidate":"Kamala D. Harris / Tim Walz","rep_candidate":"Donald J. Trump / JD Vance","margin":33933.628571676934,"margin_pct":9.032684669693754,"winner":"REP","color":"R"},"6":{"dem_votes":210730.42975086064,"rep_votes":139318.1891244945,"other_votes":10552.413026713635,"total_votes":360601.03190206876,"dem_candidate":"Kamala D. Harris / Tim Walz","rep_candidate":"Donald J. Trump / JD Vance","margin":-71412.24062636614,"margin_pct":-19.803670624481217,"winner":"DEM","color":"D"},"7":{"dem_votes":249859.96478130698,"rep_votes":183136.96207118934,"other_votes":12687.043086162554,"total_votes":445683.9699386589,"dem_candidate":"Kamala D. Harris / Tim Walz","rep_candidate":"Donald J. Trump / JD Vance","margin":-66723.00271011764,"margin_pct":-14.970922718916944,"winner":"DEM","color":"D"},"8":{"dem_votes":163440.8603379296,"rep_votes":169942.0753974154,"other_votes":9306.993180956832,"total_votes":342689.9289163018,"dem_candidate":"Kamala D. Harris / Tim Walz","rep_candidate":"Donald J. Trump / JD Vance","margin":6501.21505948581,"margin_pct":1.8971129615757278,"winner":"REP","color":"R"}}}}
+{
+  "year": 2024,
+  "scope": "congressional",
+  "contest_type": "president",
+  "meta": {
+    "source": "dra_vtd_data_crosswalk",
+    "data_source": "https://github.com/dra2020/vtd_data/tree/master/2020_VTD/CO",
+    "dra_file": "data/dra_election_co_v07/election_data_CO.v07.csv",
+    "crosswalk_dir": "crosswalks_2020_2022",
+    "method": "DRA VTD election data, which DRA disaggregates to 2020 blocks using the VEST/Amos method, allocated from 2020 VTDs to target districts with local VTD-to-district weights.",
+    "match_coverage_pct": 100
+  },
+  "general": {
+    "results": {
+      "1": {
+        "dem_votes": 280111.37048451876,
+        "rep_votes": 75287.18185544433,
+        "other_votes": 10189.618876192102,
+        "total_votes": 365588.17121615517,
+        "dem_candidate": "Kamala D. Harris / Tim Walz",
+        "rep_candidate": "Donald J. Trump / JD Vance",
+        "margin": -204824.18862907443,
+        "margin_pct": -56.02593430408652,
+        "winner": "DEM",
+        "color": "#08306b"
+      },
+      "2": {
+        "dem_votes": 295446.297421911,
+        "rep_votes": 124752.2905379448,
+        "other_votes": 12276.640724125422,
+        "total_votes": 432475.22868398123,
+        "dem_candidate": "Kamala D. Harris / Tim Walz",
+        "rep_candidate": "Donald J. Trump / JD Vance",
+        "margin": -170694.00688396615,
+        "margin_pct": -39.46908298155867,
+        "winner": "DEM",
+        "color": "#08519c"
+      },
+      "3": {
+        "dem_votes": 180583.02403489684,
+        "rep_votes": 219643.1174432023,
+        "other_votes": 10301.847092559585,
+        "total_votes": 410527.9885706587,
+        "dem_candidate": "Kamala D. Harris / Tim Walz",
+        "rep_candidate": "Donald J. Trump / JD Vance",
+        "margin": 39060.09340830546,
+        "margin_pct": 9.514599368559876,
+        "winner": "REP",
+        "color": "#fb6a4a"
+      },
+      "4": {
+        "dem_votes": 182290.1463871047,
+        "rep_votes": 265728.64819716074,
+        "other_votes": 11483.884948431087,
+        "total_votes": 459502.67953269655,
+        "dem_candidate": "Kamala D. Harris / Tim Walz",
+        "rep_candidate": "Donald J. Trump / JD Vance",
+        "margin": 83438.50181005604,
+        "margin_pct": 18.158436398001214,
+        "winner": "REP",
+        "color": "#ef3b2c"
+      },
+      "5": {
+        "dem_votes": 165698.90680147166,
+        "rep_votes": 199632.5353731486,
+        "other_votes": 10344.559064858788,
+        "total_votes": 375676.001239479,
+        "dem_candidate": "Kamala D. Harris / Tim Walz",
+        "rep_candidate": "Donald J. Trump / JD Vance",
+        "margin": 33933.628571676934,
+        "margin_pct": 9.032684669693754,
+        "winner": "REP",
+        "color": "#fb6a4a"
+      },
+      "6": {
+        "dem_votes": 210730.42975086064,
+        "rep_votes": 139318.1891244945,
+        "other_votes": 10552.413026713635,
+        "total_votes": 360601.03190206876,
+        "dem_candidate": "Kamala D. Harris / Tim Walz",
+        "rep_candidate": "Donald J. Trump / JD Vance",
+        "margin": -71412.24062636614,
+        "margin_pct": -19.803670624481217,
+        "winner": "DEM",
+        "color": "#6baed6"
+      },
+      "7": {
+        "dem_votes": 249859.96478130698,
+        "rep_votes": 183136.96207118934,
+        "other_votes": 12687.043086162554,
+        "total_votes": 445683.9699386589,
+        "dem_candidate": "Kamala D. Harris / Tim Walz",
+        "rep_candidate": "Donald J. Trump / JD Vance",
+        "margin": -66723.00271011764,
+        "margin_pct": -14.970922718916944,
+        "winner": "DEM",
+        "color": "#6baed6"
+      },
+      "8": {
+        "dem_votes": 163440.8603379296,
+        "rep_votes": 169942.0753974154,
+        "other_votes": 9306.993180956832,
+        "total_votes": 342689.9289163018,
+        "dem_candidate": "Kamala D. Harris / Tim Walz",
+        "rep_candidate": "Donald J. Trump / JD Vance",
+        "margin": 6501.21505948581,
+        "margin_pct": 1.8971129615757278,
+        "winner": "REP",
+        "color": "#fcae91"
+      }
+    }
+  }
+}

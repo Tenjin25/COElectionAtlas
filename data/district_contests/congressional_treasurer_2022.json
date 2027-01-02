@@ -1,1 +1,113 @@
-{"year":2022,"scope":"congressional","contest_type":"treasurer","meta":{"source":"openelections_precinct_vtd_crosswalk","crosswalk_dir":"crosswalks_2020_2022","method":"OpenElections precinct rows matched to 2020 VTD GEOIDs, then allocated to target districts with local VTD-to-district weights. Existing DRA VTD outputs are preserved.","match_coverage_pct":88.84812078769751,"allocated_coverage_pct":100,"fallback_votes":0},"general":{"results":{"1":{"dem_votes":213559.93549024887,"rep_votes":54574.33176243863,"other_votes":7597.716384047753,"total_votes":275731.98363673524,"dem_candidate":"Dave Young","rep_candidate":"Lang Sias","margin":-158985.60372781023,"margin_pct":-57.659471212185075,"winner":"DEM","color":"D"},"2":{"dem_votes":243919.4790089635,"rep_votes":118768.48373947116,"other_votes":11168.824712123327,"total_votes":373856.787460558,"dem_candidate":"Dave Young","rep_candidate":"Lang Sias","margin":-125150.99526949234,"margin_pct":-33.475651497352,"winner":"DEM","color":"D"},"3":{"dem_votes":145155.16003844244,"rep_votes":165766.18583256265,"other_votes":13254.964273394588,"total_votes":324176.3101443997,"dem_candidate":"Dave Young","rep_candidate":"Lang Sias","margin":20611.025794120214,"margin_pct":6.357967917192754,"winner":"REP","color":"R"},"4":{"dem_votes":131893.38327104077,"rep_votes":199575.2645533334,"other_votes":10274.376067057538,"total_votes":341743.0238914317,"dem_candidate":"Dave Young","rep_candidate":"Lang Sias","margin":67681.88128229263,"margin_pct":19.804905016523318,"winner":"REP","color":"R"},"5":{"dem_votes":110138.0166331235,"rep_votes":146688.9736166468,"other_votes":9409.332344915074,"total_votes":266236.32259468536,"dem_candidate":"Dave Young","rep_candidate":"Lang Sias","margin":36550.95698352331,"margin_pct":13.728764214929456,"winner":"REP","color":"R"},"6":{"dem_votes":159805.61727068076,"rep_votes":107628.43844572181,"other_votes":8274.616313974795,"total_votes":275708.6720303774,"dem_candidate":"Dave Young","rep_candidate":"Lang Sias","margin":-52177.178824958944,"margin_pct":-18.924750694533866,"winner":"DEM","color":"D"},"7":{"dem_votes":193776.54364965152,"rep_votes":150649.22948515226,"other_votes":11636.88863890283,"total_votes":356062.66177370655,"dem_candidate":"Dave Young","rep_candidate":"Lang Sias","margin":-43127.31416449926,"margin_pct":-12.112282133055714,"winner":"DEM","color":"D"},"8":{"dem_votes":114456.86463784875,"rep_votes":108686.09256467337,"other_votes":9153.281265584103,"total_votes":232296.23846810622,"dem_candidate":"Dave Young","rep_candidate":"Lang Sias","margin":-5770.77207317538,"margin_pct":-2.4842296677859013,"winner":"DEM","color":"D"}}}}
+{
+  "year": 2022,
+  "scope": "congressional",
+  "contest_type": "treasurer",
+  "meta": {
+    "source": "openelections_precinct_vtd_crosswalk",
+    "crosswalk_dir": "crosswalks_2020_2022",
+    "method": "OpenElections precinct rows matched to 2020 VTD GEOIDs, then allocated to target districts with local VTD-to-district weights. Existing DRA VTD outputs are preserved.",
+    "match_coverage_pct": 88.84812078769751,
+    "allocated_coverage_pct": 100,
+    "fallback_votes": 0
+  },
+  "general": {
+    "results": {
+      "1": {
+        "dem_votes": 213559.93549024887,
+        "rep_votes": 54574.33176243863,
+        "other_votes": 7597.716384047753,
+        "total_votes": 275731.98363673524,
+        "dem_candidate": "Dave Young",
+        "rep_candidate": "Lang Sias",
+        "margin": -158985.60372781023,
+        "margin_pct": -57.659471212185075,
+        "winner": "DEM",
+        "color": "#08306b"
+      },
+      "2": {
+        "dem_votes": 243919.4790089635,
+        "rep_votes": 118768.48373947116,
+        "other_votes": 11168.824712123327,
+        "total_votes": 373856.787460558,
+        "dem_candidate": "Dave Young",
+        "rep_candidate": "Lang Sias",
+        "margin": -125150.99526949234,
+        "margin_pct": -33.475651497352,
+        "winner": "DEM",
+        "color": "#08519c"
+      },
+      "3": {
+        "dem_votes": 145155.16003844244,
+        "rep_votes": 165766.18583256265,
+        "other_votes": 13254.964273394588,
+        "total_votes": 324176.3101443997,
+        "dem_candidate": "Dave Young",
+        "rep_candidate": "Lang Sias",
+        "margin": 20611.025794120214,
+        "margin_pct": 6.357967917192754,
+        "winner": "REP",
+        "color": "#fb6a4a"
+      },
+      "4": {
+        "dem_votes": 131893.38327104077,
+        "rep_votes": 199575.2645533334,
+        "other_votes": 10274.376067057538,
+        "total_votes": 341743.0238914317,
+        "dem_candidate": "Dave Young",
+        "rep_candidate": "Lang Sias",
+        "margin": 67681.88128229263,
+        "margin_pct": 19.804905016523318,
+        "winner": "REP",
+        "color": "#ef3b2c"
+      },
+      "5": {
+        "dem_votes": 110138.0166331235,
+        "rep_votes": 146688.9736166468,
+        "other_votes": 9409.332344915074,
+        "total_votes": 266236.32259468536,
+        "dem_candidate": "Dave Young",
+        "rep_candidate": "Lang Sias",
+        "margin": 36550.95698352331,
+        "margin_pct": 13.728764214929456,
+        "winner": "REP",
+        "color": "#ef3b2c"
+      },
+      "6": {
+        "dem_votes": 159805.61727068076,
+        "rep_votes": 107628.43844572181,
+        "other_votes": 8274.616313974795,
+        "total_votes": 275708.6720303774,
+        "dem_candidate": "Dave Young",
+        "rep_candidate": "Lang Sias",
+        "margin": -52177.178824958944,
+        "margin_pct": -18.924750694533866,
+        "winner": "DEM",
+        "color": "#6baed6"
+      },
+      "7": {
+        "dem_votes": 193776.54364965152,
+        "rep_votes": 150649.22948515226,
+        "other_votes": 11636.88863890283,
+        "total_votes": 356062.66177370655,
+        "dem_candidate": "Dave Young",
+        "rep_candidate": "Lang Sias",
+        "margin": -43127.31416449926,
+        "margin_pct": -12.112282133055714,
+        "winner": "DEM",
+        "color": "#6baed6"
+      },
+      "8": {
+        "dem_votes": 114456.86463784875,
+        "rep_votes": 108686.09256467337,
+        "other_votes": 9153.281265584103,
+        "total_votes": 232296.23846810622,
+        "dem_candidate": "Dave Young",
+        "rep_candidate": "Lang Sias",
+        "margin": -5770.77207317538,
+        "margin_pct": -2.4842296677859013,
+        "winner": "DEM",
+        "color": "#c6dbef"
+      }
+    }
+  }
+}

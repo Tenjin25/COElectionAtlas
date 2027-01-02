@@ -1,0 +1,1513 @@
+election_id,contest,party,chamber,district,votes
+2026-general,Attorney General,DEM,congressional,1,245649.0
+2026-general,Attorney General,REP,congressional,1,57457.0
+2026-general,Attorney General,DEM,congressional,2,263211.0
+2026-general,Attorney General,REP,congressional,2,102933.0
+2026-general,Attorney General,DEM,congressional,3,164499.0
+2026-general,Attorney General,REP,congressional,3,167321.0
+2026-general,Attorney General,DEM,congressional,4,161593.0
+2026-general,Attorney General,REP,congressional,4,215977.0
+2026-general,Attorney General,DEM,congressional,5,150397.0
+2026-general,Attorney General,REP,congressional,5,158252.0
+2026-general,Attorney General,DEM,congressional,6,187537.0
+2026-general,Attorney General,REP,congressional,6,106742.0
+2026-general,Attorney General,DEM,congressional,7,223878.0
+2026-general,Attorney General,REP,congressional,7,150728.0
+2026-general,Attorney General,DEM,congressional,8,161932.0
+2026-general,Attorney General,REP,congressional,8,123441.0
+2026-general,Attorney General,DEM,state_house,1,21809.0
+2026-general,Attorney General,REP,state_house,1,8383.0
+2026-general,Attorney General,DEM,state_house,2,35244.0
+2026-general,Attorney General,REP,state_house,2,11861.0
+2026-general,Attorney General,DEM,state_house,3,24130.0
+2026-general,Attorney General,REP,state_house,3,10767.0
+2026-general,Attorney General,DEM,state_house,4,30649.0
+2026-general,Attorney General,REP,state_house,4,6182.0
+2026-general,Attorney General,DEM,state_house,5,31136.0
+2026-general,Attorney General,REP,state_house,5,5049.0
+2026-general,Attorney General,DEM,state_house,6,34643.0
+2026-general,Attorney General,REP,state_house,6,5657.0
+2026-general,Attorney General,DEM,state_house,7,22413.0
+2026-general,Attorney General,REP,state_house,7,4541.0
+2026-general,Attorney General,DEM,state_house,8,37998.0
+2026-general,Attorney General,REP,state_house,8,5326.0
+2026-general,Attorney General,DEM,state_house,9,26758.0
+2026-general,Attorney General,REP,state_house,9,8018.0
+2026-general,Attorney General,DEM,state_house,10,31831.0
+2026-general,Attorney General,REP,state_house,10,4402.0
+2026-general,Attorney General,DEM,state_house,11,31145.0
+2026-general,Attorney General,REP,state_house,11,10776.0
+2026-general,Attorney General,DEM,state_house,12,38892.0
+2026-general,Attorney General,REP,state_house,12,10299.0
+2026-general,Attorney General,DEM,state_house,13,27792.0
+2026-general,Attorney General,REP,state_house,13,20455.0
+2026-general,Attorney General,DEM,state_house,14,23472.0
+2026-general,Attorney General,REP,state_house,14,28124.0
+2026-general,Attorney General,DEM,state_house,15,19372.0
+2026-general,Attorney General,REP,state_house,15,19659.0
+2026-general,Attorney General,DEM,state_house,16,20074.0
+2026-general,Attorney General,REP,state_house,16,15356.0
+2026-general,Attorney General,DEM,state_house,17,14132.0
+2026-general,Attorney General,REP,state_house,17,7340.0
+2026-general,Attorney General,DEM,state_house,18,23847.0
+2026-general,Attorney General,REP,state_house,18,17526.0
+2026-general,Attorney General,DEM,state_house,19,29612.0
+2026-general,Attorney General,REP,state_house,19,21918.0
+2026-general,Attorney General,DEM,state_house,20,17231.0
+2026-general,Attorney General,REP,state_house,20,33347.0
+2026-general,Attorney General,DEM,state_house,21,12006.0
+2026-general,Attorney General,REP,state_house,21,11841.0
+2026-general,Attorney General,DEM,state_house,22,18816.0
+2026-general,Attorney General,REP,state_house,22,20746.0
+2026-general,Attorney General,DEM,state_house,23,30510.0
+2026-general,Attorney General,REP,state_house,23,14249.0
+2026-general,Attorney General,DEM,state_house,24,29744.0
+2026-general,Attorney General,REP,state_house,24,18743.0
+2026-general,Attorney General,DEM,state_house,25,29417.0
+2026-general,Attorney General,REP,state_house,25,24179.0
+2026-general,Attorney General,DEM,state_house,26,22293.0
+2026-general,Attorney General,REP,state_house,26,18290.0
+2026-general,Attorney General,DEM,state_house,27,29655.0
+2026-general,Attorney General,REP,state_house,27,18407.0
+2026-general,Attorney General,DEM,state_house,28,25447.0
+2026-general,Attorney General,REP,state_house,28,19147.0
+2026-general,Attorney General,DEM,state_house,29,28469.0
+2026-general,Attorney General,REP,state_house,29,15858.0
+2026-general,Attorney General,DEM,state_house,30,25728.0
+2026-general,Attorney General,REP,state_house,30,11382.0
+2026-general,Attorney General,DEM,state_house,31,18334.0
+2026-general,Attorney General,REP,state_house,31,9319.0
+2026-general,Attorney General,DEM,state_house,32,20151.0
+2026-general,Attorney General,REP,state_house,32,10314.0
+2026-general,Attorney General,DEM,state_house,33,31261.0
+2026-general,Attorney General,REP,state_house,33,17920.0
+2026-general,Attorney General,DEM,state_house,34,22536.0
+2026-general,Attorney General,REP,state_house,34,14885.0
+2026-general,Attorney General,DEM,state_house,35,19980.0
+2026-general,Attorney General,REP,state_house,35,7611.0
+2026-general,Attorney General,DEM,state_house,36,21221.0
+2026-general,Attorney General,REP,state_house,36,7951.0
+2026-general,Attorney General,DEM,state_house,37,25102.0
+2026-general,Attorney General,REP,state_house,37,17577.0
+2026-general,Attorney General,DEM,state_house,38,27931.0
+2026-general,Attorney General,REP,state_house,38,20046.0
+2026-general,Attorney General,DEM,state_house,39,25104.0
+2026-general,Attorney General,REP,state_house,39,30616.0
+2026-general,Attorney General,DEM,state_house,40,23873.0
+2026-general,Attorney General,REP,state_house,40,11893.0
+2026-general,Attorney General,DEM,state_house,41,21706.0
+2026-general,Attorney General,REP,state_house,41,8833.0
+2026-general,Attorney General,DEM,state_house,42,15229.0
+2026-general,Attorney General,REP,state_house,42,4196.0
+2026-general,Attorney General,DEM,state_house,43,25382.0
+2026-general,Attorney General,REP,state_house,43,22069.0
+2026-general,Attorney General,DEM,state_house,44,21182.0
+2026-general,Attorney General,REP,state_house,44,24132.0
+2026-general,Attorney General,DEM,state_house,45,21477.0
+2026-general,Attorney General,REP,state_house,45,28860.0
+2026-general,Attorney General,DEM,state_house,46,20938.0
+2026-general,Attorney General,REP,state_house,46,17073.0
+2026-general,Attorney General,DEM,state_house,47,14327.0
+2026-general,Attorney General,REP,state_house,47,22301.0
+2026-general,Attorney General,DEM,state_house,48,16920.0
+2026-general,Attorney General,REP,state_house,48,20393.0
+2026-general,Attorney General,DEM,state_house,49,34889.0
+2026-general,Attorney General,REP,state_house,49,17019.0
+2026-general,Attorney General,DEM,state_house,50,12950.0
+2026-general,Attorney General,REP,state_house,50,8507.0
+2026-general,Attorney General,DEM,state_house,51,25010.0
+2026-general,Attorney General,REP,state_house,51,21660.0
+2026-general,Attorney General,DEM,state_house,52,32456.0
+2026-general,Attorney General,REP,state_house,52,14051.0
+2026-general,Attorney General,DEM,state_house,53,30845.0
+2026-general,Attorney General,REP,state_house,53,7821.0
+2026-general,Attorney General,DEM,state_house,54,14968.0
+2026-general,Attorney General,REP,state_house,54,28793.0
+2026-general,Attorney General,DEM,state_house,55,19816.0
+2026-general,Attorney General,REP,state_house,55,22272.0
+2026-general,Attorney General,DEM,state_house,56,13481.0
+2026-general,Attorney General,REP,state_house,56,34587.0
+2026-general,Attorney General,DEM,state_house,57,23678.0
+2026-general,Attorney General,REP,state_house,57,14452.0
+2026-general,Attorney General,DEM,state_house,58,23283.0
+2026-general,Attorney General,REP,state_house,58,24580.0
+2026-general,Attorney General,DEM,state_house,59,27308.0
+2026-general,Attorney General,REP,state_house,59,19676.0
+2026-general,Attorney General,DEM,state_house,60,15411.0
+2026-general,Attorney General,REP,state_house,60,28850.0
+2026-general,Attorney General,DEM,state_house,61,25191.0
+2026-general,Attorney General,REP,state_house,61,18493.0
+2026-general,Attorney General,DEM,state_house,62,18431.0
+2026-general,Attorney General,REP,state_house,62,13865.0
+2026-general,Attorney General,DEM,state_house,63,8510.0
+2026-general,Attorney General,REP,state_house,63,26635.0
+2026-general,Attorney General,DEM,state_house,64,21230.0
+2026-general,Attorney General,REP,state_house,64,26957.0
+2026-general,Attorney General,DEM,state_house,65,24320.0
+2026-general,Attorney General,REP,state_house,65,30816.0
+2026-general,Attorney General,DEM,state_senate,1,22970.0
+2026-general,Attorney General,REP,state_senate,1,48888.0
+2026-general,Attorney General,DEM,state_senate,2,40071.0
+2026-general,Attorney General,REP,state_senate,2,49590.0
+2026-general,Attorney General,DEM,state_senate,3,36350.0
+2026-general,Attorney General,REP,state_senate,3,31803.0
+2026-general,Attorney General,DEM,state_senate,4,40402.0
+2026-general,Attorney General,REP,state_senate,4,53980.0
+2026-general,Attorney General,DEM,state_senate,5,40839.0
+2026-general,Attorney General,REP,state_senate,5,35376.0
+2026-general,Attorney General,DEM,state_senate,6,44025.0
+2026-general,Attorney General,REP,state_senate,6,36508.0
+2026-general,Attorney General,DEM,state_senate,7,32662.0
+2026-general,Attorney General,REP,state_senate,7,45619.0
+2026-general,Attorney General,DEM,state_senate,8,42887.0
+2026-general,Attorney General,REP,state_senate,8,32658.0
+2026-general,Attorney General,DEM,state_senate,9,39352.0
+2026-general,Attorney General,REP,state_senate,9,51495.0
+2026-general,Attorney General,DEM,state_senate,10,36845.0
+2026-general,Attorney General,REP,state_senate,10,38644.0
+2026-general,Attorney General,DEM,state_senate,11,29155.0
+2026-general,Attorney General,REP,state_senate,11,18759.0
+2026-general,Attorney General,DEM,state_senate,12,35798.0
+2026-general,Attorney General,REP,state_senate,12,27853.0
+2026-general,Attorney General,DEM,state_senate,13,28221.0
+2026-general,Attorney General,REP,state_senate,13,23605.0
+2026-general,Attorney General,DEM,state_senate,14,57083.0
+2026-general,Attorney General,REP,state_senate,14,18661.0
+2026-general,Attorney General,DEM,state_senate,15,50201.0
+2026-general,Attorney General,REP,state_senate,15,38545.0
+2026-general,Attorney General,DEM,state_senate,16,51373.0
+2026-general,Attorney General,REP,state_senate,16,39435.0
+2026-general,Attorney General,DEM,state_senate,17,63848.0
+2026-general,Attorney General,REP,state_senate,17,24341.0
+2026-general,Attorney General,DEM,state_senate,18,67212.0
+2026-general,Attorney General,REP,state_senate,18,12716.0
+2026-general,Attorney General,DEM,state_senate,19,54011.0
+2026-general,Attorney General,REP,state_senate,19,32750.0
+2026-general,Attorney General,DEM,state_senate,20,55318.0
+2026-general,Attorney General,REP,state_senate,20,37835.0
+2026-general,Attorney General,DEM,state_senate,21,37346.0
+2026-general,Attorney General,REP,state_senate,21,22245.0
+2026-general,Attorney General,DEM,state_senate,22,51970.0
+2026-general,Attorney General,REP,state_senate,22,21908.0
+2026-general,Attorney General,DEM,state_senate,23,43517.0
+2026-general,Attorney General,REP,state_senate,23,49869.0
+2026-general,Attorney General,DEM,state_senate,24,39921.0
+2026-general,Attorney General,REP,state_senate,24,25978.0
+2026-general,Attorney General,DEM,state_senate,25,51562.0
+2026-general,Attorney General,REP,state_senate,25,27535.0
+2026-general,Attorney General,DEM,state_senate,26,44201.0
+2026-general,Attorney General,REP,state_senate,26,22184.0
+2026-general,Attorney General,DEM,state_senate,27,46026.0
+2026-general,Attorney General,REP,state_senate,27,30609.0
+2026-general,Attorney General,DEM,state_senate,28,35225.0
+2026-general,Attorney General,REP,state_senate,28,12783.0
+2026-general,Attorney General,DEM,state_senate,29,37820.0
+2026-general,Attorney General,REP,state_senate,29,15641.0
+2026-general,Attorney General,DEM,state_senate,30,49175.0
+2026-general,Attorney General,REP,state_senate,30,47119.0
+2026-general,Attorney General,DEM,state_senate,31,67621.0
+2026-general,Attorney General,REP,state_senate,31,15239.0
+2026-general,Attorney General,DEM,state_senate,32,48325.0
+2026-general,Attorney General,REP,state_senate,32,14393.0
+2026-general,Attorney General,DEM,state_senate,33,53970.0
+2026-general,Attorney General,REP,state_senate,33,9058.0
+2026-general,Attorney General,DEM,state_senate,34,57867.0
+2026-general,Attorney General,REP,state_senate,34,10641.0
+2026-general,Attorney General,DEM,state_senate,35,25527.0
+2026-general,Attorney General,REP,state_senate,35,58588.0
+2026-general,Governor / Lieutenant Governor,DEM,congressional,1,260102.0
+2026-general,Governor / Lieutenant Governor,OTH,congressional,1,12181.0
+2026-general,Governor / Lieutenant Governor,REP,congressional,1,36289.0
+2026-general,Governor / Lieutenant Governor,DEM,congressional,2,277675.0
+2026-general,Governor / Lieutenant Governor,OTH,congressional,2,17693.0
+2026-general,Governor / Lieutenant Governor,REP,congressional,2,79487.0
+2026-general,Governor / Lieutenant Governor,DEM,congressional,3,166656.0
+2026-general,Governor / Lieutenant Governor,OTH,congressional,3,16271.0
+2026-general,Governor / Lieutenant Governor,REP,congressional,3,152739.0
+2026-general,Governor / Lieutenant Governor,DEM,congressional,4,175564.0
+2026-general,Governor / Lieutenant Governor,OTH,congressional,4,26866.0
+2026-general,Governor / Lieutenant Governor,REP,congressional,4,181261.0
+2026-general,Governor / Lieutenant Governor,DEM,congressional,5,155135.0
+2026-general,Governor / Lieutenant Governor,OTH,congressional,5,20042.0
+2026-general,Governor / Lieutenant Governor,REP,congressional,5,135485.0
+2026-general,Governor / Lieutenant Governor,DEM,congressional,6,198583.0
+2026-general,Governor / Lieutenant Governor,OTH,congressional,6,17681.0
+2026-general,Governor / Lieutenant Governor,REP,congressional,6,81221.0
+2026-general,Governor / Lieutenant Governor,DEM,congressional,7,236218.0
+2026-general,Governor / Lieutenant Governor,OTH,congressional,7,22702.0
+2026-general,Governor / Lieutenant Governor,REP,congressional,7,119444.0
+2026-general,Governor / Lieutenant Governor,DEM,congressional,8,166298.0
+2026-general,Governor / Lieutenant Governor,OTH,congressional,8,17953.0
+2026-general,Governor / Lieutenant Governor,REP,congressional,8,103806.0
+2026-general,Governor / Lieutenant Governor,DEM,state_house,1,22542.0
+2026-general,Governor / Lieutenant Governor,OTH,state_house,1,1642.0
+2026-general,Governor / Lieutenant Governor,REP,state_house,1,6388.0
+2026-general,Governor / Lieutenant Governor,DEM,state_house,2,39406.0
+2026-general,Governor / Lieutenant Governor,OTH,state_house,2,1988.0
+2026-general,Governor / Lieutenant Governor,REP,state_house,2,6590.0
+2026-general,Governor / Lieutenant Governor,DEM,state_house,3,25829.0
+2026-general,Governor / Lieutenant Governor,OTH,state_house,3,1987.0
+2026-general,Governor / Lieutenant Governor,REP,state_house,3,7640.0
+2026-general,Governor / Lieutenant Governor,DEM,state_house,4,32254.0
+2026-general,Governor / Lieutenant Governor,OTH,state_house,4,1440.0
+2026-general,Governor / Lieutenant Governor,REP,state_house,4,3878.0
+2026-general,Governor / Lieutenant Governor,DEM,state_house,5,32180.0
+2026-general,Governor / Lieutenant Governor,OTH,state_house,5,1370.0
+2026-general,Governor / Lieutenant Governor,REP,state_house,5,3318.0
+2026-general,Governor / Lieutenant Governor,DEM,state_house,6,36477.0
+2026-general,Governor / Lieutenant Governor,OTH,state_house,6,1390.0
+2026-general,Governor / Lieutenant Governor,REP,state_house,6,3195.0
+2026-general,Governor / Lieutenant Governor,DEM,state_house,7,22913.0
+2026-general,Governor / Lieutenant Governor,OTH,state_house,7,947.0
+2026-general,Governor / Lieutenant Governor,REP,state_house,7,3421.0
+2026-general,Governor / Lieutenant Governor,DEM,state_house,8,40131.0
+2026-general,Governor / Lieutenant Governor,OTH,state_house,8,1350.0
+2026-general,Governor / Lieutenant Governor,REP,state_house,8,2759.0
+2026-general,Governor / Lieutenant Governor,DEM,state_house,9,28760.0
+2026-general,Governor / Lieutenant Governor,OTH,state_house,9,1562.0
+2026-general,Governor / Lieutenant Governor,REP,state_house,9,5118.0
+2026-general,Governor / Lieutenant Governor,DEM,state_house,10,33387.0
+2026-general,Governor / Lieutenant Governor,OTH,state_house,10,1153.0
+2026-general,Governor / Lieutenant Governor,REP,state_house,10,2637.0
+2026-general,Governor / Lieutenant Governor,DEM,state_house,11,32409.0
+2026-general,Governor / Lieutenant Governor,OTH,state_house,11,2149.0
+2026-general,Governor / Lieutenant Governor,REP,state_house,11,8121.0
+2026-general,Governor / Lieutenant Governor,DEM,state_house,12,41192.0
+2026-general,Governor / Lieutenant Governor,OTH,state_house,12,2028.0
+2026-general,Governor / Lieutenant Governor,REP,state_house,12,6957.0
+2026-general,Governor / Lieutenant Governor,DEM,state_house,13,29074.0
+2026-general,Governor / Lieutenant Governor,OTH,state_house,13,2923.0
+2026-general,Governor / Lieutenant Governor,REP,state_house,13,17001.0
+2026-general,Governor / Lieutenant Governor,DEM,state_house,14,24921.0
+2026-general,Governor / Lieutenant Governor,OTH,state_house,14,3309.0
+2026-general,Governor / Lieutenant Governor,REP,state_house,14,23554.0
+2026-general,Governor / Lieutenant Governor,DEM,state_house,15,19695.0
+2026-general,Governor / Lieutenant Governor,OTH,state_house,15,2265.0
+2026-general,Governor / Lieutenant Governor,REP,state_house,15,17418.0
+2026-general,Governor / Lieutenant Governor,DEM,state_house,16,20677.0
+2026-general,Governor / Lieutenant Governor,OTH,state_house,16,2484.0
+2026-general,Governor / Lieutenant Governor,REP,state_house,16,12519.0
+2026-general,Governor / Lieutenant Governor,DEM,state_house,17,13849.0
+2026-general,Governor / Lieutenant Governor,OTH,state_house,17,1351.0
+2026-general,Governor / Lieutenant Governor,REP,state_house,17,6517.0
+2026-general,Governor / Lieutenant Governor,DEM,state_house,18,24975.0
+2026-general,Governor / Lieutenant Governor,OTH,state_house,18,2622.0
+2026-general,Governor / Lieutenant Governor,REP,state_house,18,14035.0
+2026-general,Governor / Lieutenant Governor,DEM,state_house,19,31171.0
+2026-general,Governor / Lieutenant Governor,OTH,state_house,19,3029.0
+2026-general,Governor / Lieutenant Governor,REP,state_house,19,18047.0
+2026-general,Governor / Lieutenant Governor,DEM,state_house,20,18288.0
+2026-general,Governor / Lieutenant Governor,OTH,state_house,20,3409.0
+2026-general,Governor / Lieutenant Governor,REP,state_house,20,29112.0
+2026-general,Governor / Lieutenant Governor,DEM,state_house,21,11905.0
+2026-general,Governor / Lieutenant Governor,OTH,state_house,21,1562.0
+2026-general,Governor / Lieutenant Governor,REP,state_house,21,10537.0
+2026-general,Governor / Lieutenant Governor,DEM,state_house,22,19357.0
+2026-general,Governor / Lieutenant Governor,OTH,state_house,22,2657.0
+2026-general,Governor / Lieutenant Governor,REP,state_house,22,17855.0
+2026-general,Governor / Lieutenant Governor,DEM,state_house,23,31940.0
+2026-general,Governor / Lieutenant Governor,OTH,state_house,23,2842.0
+2026-general,Governor / Lieutenant Governor,REP,state_house,23,10410.0
+2026-general,Governor / Lieutenant Governor,DEM,state_house,24,31713.0
+2026-general,Governor / Lieutenant Governor,OTH,state_house,24,2866.0
+2026-general,Governor / Lieutenant Governor,REP,state_house,24,14399.0
+2026-general,Governor / Lieutenant Governor,DEM,state_house,25,31682.0
+2026-general,Governor / Lieutenant Governor,OTH,state_house,25,3672.0
+2026-general,Governor / Lieutenant Governor,REP,state_house,25,18587.0
+2026-general,Governor / Lieutenant Governor,DEM,state_house,26,23550.0
+2026-general,Governor / Lieutenant Governor,OTH,state_house,26,2202.0
+2026-general,Governor / Lieutenant Governor,REP,state_house,26,15470.0
+2026-general,Governor / Lieutenant Governor,DEM,state_house,27,31847.0
+2026-general,Governor / Lieutenant Governor,OTH,state_house,27,2967.0
+2026-general,Governor / Lieutenant Governor,REP,state_house,27,13714.0
+2026-general,Governor / Lieutenant Governor,DEM,state_house,28,27175.0
+2026-general,Governor / Lieutenant Governor,OTH,state_house,28,2943.0
+2026-general,Governor / Lieutenant Governor,REP,state_house,28,14743.0
+2026-general,Governor / Lieutenant Governor,DEM,state_house,29,29984.0
+2026-general,Governor / Lieutenant Governor,OTH,state_house,29,2453.0
+2026-general,Governor / Lieutenant Governor,REP,state_house,29,12310.0
+2026-general,Governor / Lieutenant Governor,DEM,state_house,30,26571.0
+2026-general,Governor / Lieutenant Governor,OTH,state_house,30,2229.0
+2026-general,Governor / Lieutenant Governor,REP,state_house,30,8613.0
+2026-general,Governor / Lieutenant Governor,DEM,state_house,31,18481.0
+2026-general,Governor / Lieutenant Governor,OTH,state_house,31,1605.0
+2026-general,Governor / Lieutenant Governor,REP,state_house,31,7851.0
+2026-general,Governor / Lieutenant Governor,DEM,state_house,32,20300.0
+2026-general,Governor / Lieutenant Governor,OTH,state_house,32,1771.0
+2026-general,Governor / Lieutenant Governor,REP,state_house,32,8695.0
+2026-general,Governor / Lieutenant Governor,DEM,state_house,33,33326.0
+2026-general,Governor / Lieutenant Governor,OTH,state_house,33,2499.0
+2026-general,Governor / Lieutenant Governor,REP,state_house,33,14088.0
+2026-general,Governor / Lieutenant Governor,DEM,state_house,34,23318.0
+2026-general,Governor / Lieutenant Governor,OTH,state_house,34,2136.0
+2026-general,Governor / Lieutenant Governor,REP,state_house,34,12272.0
+2026-general,Governor / Lieutenant Governor,DEM,state_house,35,20115.0
+2026-general,Governor / Lieutenant Governor,OTH,state_house,35,1625.0
+2026-general,Governor / Lieutenant Governor,REP,state_house,35,6150.0
+2026-general,Governor / Lieutenant Governor,DEM,state_house,36,21537.0
+2026-general,Governor / Lieutenant Governor,OTH,state_house,36,1514.0
+2026-general,Governor / Lieutenant Governor,REP,state_house,36,6491.0
+2026-general,Governor / Lieutenant Governor,DEM,state_house,37,27908.0
+2026-general,Governor / Lieutenant Governor,OTH,state_house,37,2761.0
+2026-general,Governor / Lieutenant Governor,REP,state_house,37,12383.0
+2026-general,Governor / Lieutenant Governor,DEM,state_house,38,30404.0
+2026-general,Governor / Lieutenant Governor,OTH,state_house,38,3400.0
+2026-general,Governor / Lieutenant Governor,REP,state_house,38,14687.0
+2026-general,Governor / Lieutenant Governor,DEM,state_house,39,28225.0
+2026-general,Governor / Lieutenant Governor,OTH,state_house,39,3713.0
+2026-general,Governor / Lieutenant Governor,REP,state_house,39,24717.0
+2026-general,Governor / Lieutenant Governor,DEM,state_house,40,24659.0
+2026-general,Governor / Lieutenant Governor,OTH,state_house,40,2095.0
+2026-general,Governor / Lieutenant Governor,REP,state_house,40,9496.0
+2026-general,Governor / Lieutenant Governor,DEM,state_house,41,22355.0
+2026-general,Governor / Lieutenant Governor,OTH,state_house,41,1652.0
+2026-general,Governor / Lieutenant Governor,REP,state_house,41,6850.0
+2026-general,Governor / Lieutenant Governor,DEM,state_house,42,15420.0
+2026-general,Governor / Lieutenant Governor,OTH,state_house,42,964.0
+2026-general,Governor / Lieutenant Governor,REP,state_house,42,3338.0
+2026-general,Governor / Lieutenant Governor,DEM,state_house,43,28130.0
+2026-general,Governor / Lieutenant Governor,OTH,state_house,43,2804.0
+2026-general,Governor / Lieutenant Governor,REP,state_house,43,17384.0
+2026-general,Governor / Lieutenant Governor,DEM,state_house,44,23149.0
+2026-general,Governor / Lieutenant Governor,OTH,state_house,44,3277.0
+2026-general,Governor / Lieutenant Governor,REP,state_house,44,19713.0
+2026-general,Governor / Lieutenant Governor,DEM,state_house,45,23573.0
+2026-general,Governor / Lieutenant Governor,OTH,state_house,45,3417.0
+2026-general,Governor / Lieutenant Governor,REP,state_house,45,24167.0
+2026-general,Governor / Lieutenant Governor,DEM,state_house,46,20636.0
+2026-general,Governor / Lieutenant Governor,OTH,state_house,46,1870.0
+2026-general,Governor / Lieutenant Governor,REP,state_house,46,15699.0
+2026-general,Governor / Lieutenant Governor,DEM,state_house,47,14266.0
+2026-general,Governor / Lieutenant Governor,OTH,state_house,47,2222.0
+2026-general,Governor / Lieutenant Governor,REP,state_house,47,20750.0
+2026-general,Governor / Lieutenant Governor,DEM,state_house,48,17336.0
+2026-general,Governor / Lieutenant Governor,OTH,state_house,48,2606.0
+2026-general,Governor / Lieutenant Governor,REP,state_house,48,17592.0
+2026-general,Governor / Lieutenant Governor,DEM,state_house,49,36981.0
+2026-general,Governor / Lieutenant Governor,OTH,state_house,49,2644.0
+2026-general,Governor / Lieutenant Governor,REP,state_house,49,13623.0
+2026-general,Governor / Lieutenant Governor,DEM,state_house,50,12919.0
+2026-general,Governor / Lieutenant Governor,OTH,state_house,50,1522.0
+2026-general,Governor / Lieutenant Governor,REP,state_house,50,7217.0
+2026-general,Governor / Lieutenant Governor,DEM,state_house,51,26640.0
+2026-general,Governor / Lieutenant Governor,OTH,state_house,51,2908.0
+2026-general,Governor / Lieutenant Governor,REP,state_house,51,18522.0
+2026-general,Governor / Lieutenant Governor,DEM,state_house,52,34358.0
+2026-general,Governor / Lieutenant Governor,OTH,state_house,52,2404.0
+2026-general,Governor / Lieutenant Governor,REP,state_house,52,11087.0
+2026-general,Governor / Lieutenant Governor,DEM,state_house,53,32165.0
+2026-general,Governor / Lieutenant Governor,OTH,state_house,53,1790.0
+2026-general,Governor / Lieutenant Governor,REP,state_house,53,6022.0
+2026-general,Governor / Lieutenant Governor,DEM,state_house,54,15112.0
+2026-general,Governor / Lieutenant Governor,OTH,state_house,54,2218.0
+2026-general,Governor / Lieutenant Governor,REP,state_house,54,26989.0
+2026-general,Governor / Lieutenant Governor,DEM,state_house,55,20373.0
+2026-general,Governor / Lieutenant Governor,OTH,state_house,55,2147.0
+2026-general,Governor / Lieutenant Governor,REP,state_house,55,20168.0
+2026-general,Governor / Lieutenant Governor,DEM,state_house,56,14275.0
+2026-general,Governor / Lieutenant Governor,OTH,state_house,56,4492.0
+2026-general,Governor / Lieutenant Governor,REP,state_house,56,29712.0
+2026-general,Governor / Lieutenant Governor,DEM,state_house,57,24398.0
+2026-general,Governor / Lieutenant Governor,OTH,state_house,57,1507.0
+2026-general,Governor / Lieutenant Governor,REP,state_house,57,12604.0
+2026-general,Governor / Lieutenant Governor,DEM,state_house,58,23909.0
+2026-general,Governor / Lieutenant Governor,OTH,state_house,58,2240.0
+2026-general,Governor / Lieutenant Governor,REP,state_house,58,22479.0
+2026-general,Governor / Lieutenant Governor,DEM,state_house,59,27602.0
+2026-general,Governor / Lieutenant Governor,OTH,state_house,59,1928.0
+2026-general,Governor / Lieutenant Governor,REP,state_house,59,17747.0
+2026-general,Governor / Lieutenant Governor,DEM,state_house,60,15715.0
+2026-general,Governor / Lieutenant Governor,OTH,state_house,60,2374.0
+2026-general,Governor / Lieutenant Governor,REP,state_house,60,26672.0
+2026-general,Governor / Lieutenant Governor,DEM,state_house,61,26915.0
+2026-general,Governor / Lieutenant Governor,OTH,state_house,61,2605.0
+2026-general,Governor / Lieutenant Governor,REP,state_house,61,14612.0
+2026-general,Governor / Lieutenant Governor,DEM,state_house,62,18489.0
+2026-general,Governor / Lieutenant Governor,OTH,state_house,62,1921.0
+2026-general,Governor / Lieutenant Governor,REP,state_house,62,12355.0
+2026-general,Governor / Lieutenant Governor,DEM,state_house,63,9049.0
+2026-general,Governor / Lieutenant Governor,OTH,state_house,63,2962.0
+2026-general,Governor / Lieutenant Governor,REP,state_house,63,23255.0
+2026-general,Governor / Lieutenant Governor,DEM,state_house,64,22341.0
+2026-general,Governor / Lieutenant Governor,OTH,state_house,64,3356.0
+2026-general,Governor / Lieutenant Governor,REP,state_house,64,22977.0
+2026-general,Governor / Lieutenant Governor,DEM,state_house,65,25998.0
+2026-general,Governor / Lieutenant Governor,OTH,state_house,65,3649.0
+2026-general,Governor / Lieutenant Governor,REP,state_house,65,26505.0
+2026-general,Governor / Lieutenant Governor,DEM,state_senate,1,24356.0
+2026-general,Governor / Lieutenant Governor,OTH,state_senate,1,5539.0
+2026-general,Governor / Lieutenant Governor,REP,state_senate,1,42329.0
+2026-general,Governor / Lieutenant Governor,DEM,state_senate,2,43771.0
+2026-general,Governor / Lieutenant Governor,OTH,state_senate,2,6277.0
+2026-general,Governor / Lieutenant Governor,REP,state_senate,2,41185.0
+2026-general,Governor / Lieutenant Governor,DEM,state_senate,3,35677.0
+2026-general,Governor / Lieutenant Governor,OTH,state_senate,3,3525.0
+2026-general,Governor / Lieutenant Governor,REP,state_senate,3,29330.0
+2026-general,Governor / Lieutenant Governor,DEM,state_senate,4,42331.0
+2026-general,Governor / Lieutenant Governor,OTH,state_senate,4,6212.0
+2026-general,Governor / Lieutenant Governor,REP,state_senate,4,46896.0
+2026-general,Governor / Lieutenant Governor,DEM,state_senate,5,42021.0
+2026-general,Governor / Lieutenant Governor,OTH,state_senate,5,3361.0
+2026-general,Governor / Lieutenant Governor,REP,state_senate,5,31877.0
+2026-general,Governor / Lieutenant Governor,DEM,state_senate,6,44873.0
+2026-general,Governor / Lieutenant Governor,OTH,state_senate,6,3618.0
+2026-general,Governor / Lieutenant Governor,REP,state_senate,6,32906.0
+2026-general,Governor / Lieutenant Governor,DEM,state_senate,7,33350.0
+2026-general,Governor / Lieutenant Governor,OTH,state_senate,7,3999.0
+2026-general,Governor / Lieutenant Governor,REP,state_senate,7,42002.0
+2026-general,Governor / Lieutenant Governor,DEM,state_senate,8,45399.0
+2026-general,Governor / Lieutenant Governor,OTH,state_senate,8,4344.0
+2026-general,Governor / Lieutenant Governor,REP,state_senate,8,27162.0
+2026-general,Governor / Lieutenant Governor,DEM,state_senate,9,41823.0
+2026-general,Governor / Lieutenant Governor,OTH,state_senate,9,6001.0
+2026-general,Governor / Lieutenant Governor,REP,state_senate,9,43380.0
+2026-general,Governor / Lieutenant Governor,DEM,state_senate,10,37823.0
+2026-general,Governor / Lieutenant Governor,OTH,state_senate,10,4965.0
+2026-general,Governor / Lieutenant Governor,REP,state_senate,10,33291.0
+2026-general,Governor / Lieutenant Governor,DEM,state_senate,11,28893.0
+2026-general,Governor / Lieutenant Governor,OTH,state_senate,11,3051.0
+2026-general,Governor / Lieutenant Governor,REP,state_senate,11,16425.0
+2026-general,Governor / Lieutenant Governor,DEM,state_senate,12,36973.0
+2026-general,Governor / Lieutenant Governor,OTH,state_senate,12,4024.0
+2026-general,Governor / Lieutenant Governor,REP,state_senate,12,23078.0
+2026-general,Governor / Lieutenant Governor,DEM,state_senate,13,28478.0
+2026-general,Governor / Lieutenant Governor,OTH,state_senate,13,3603.0
+2026-general,Governor / Lieutenant Governor,REP,state_senate,13,20115.0
+2026-general,Governor / Lieutenant Governor,DEM,state_senate,14,59908.0
+2026-general,Governor / Lieutenant Governor,OTH,state_senate,14,3734.0
+2026-general,Governor / Lieutenant Governor,REP,state_senate,14,14567.0
+2026-general,Governor / Lieutenant Governor,DEM,state_senate,15,53234.0
+2026-general,Governor / Lieutenant Governor,OTH,state_senate,15,5332.0
+2026-general,Governor / Lieutenant Governor,REP,state_senate,15,32668.0
+2026-general,Governor / Lieutenant Governor,DEM,state_senate,16,56029.0
+2026-general,Governor / Lieutenant Governor,OTH,state_senate,16,6265.0
+2026-general,Governor / Lieutenant Governor,REP,state_senate,16,29302.0
+2026-general,Governor / Lieutenant Governor,DEM,state_senate,17,66994.0
+2026-general,Governor / Lieutenant Governor,OTH,state_senate,17,4322.0
+2026-general,Governor / Lieutenant Governor,REP,state_senate,17,18489.0
+2026-general,Governor / Lieutenant Governor,DEM,state_senate,18,71035.0
+2026-general,Governor / Lieutenant Governor,OTH,state_senate,18,2758.0
+2026-general,Governor / Lieutenant Governor,REP,state_senate,18,8016.0
+2026-general,Governor / Lieutenant Governor,DEM,state_senate,19,57175.0
+2026-general,Governor / Lieutenant Governor,OTH,state_senate,19,5105.0
+2026-general,Governor / Lieutenant Governor,REP,state_senate,19,25223.0
+2026-general,Governor / Lieutenant Governor,DEM,state_senate,20,59135.0
+2026-general,Governor / Lieutenant Governor,OTH,state_senate,20,6186.0
+2026-general,Governor / Lieutenant Governor,REP,state_senate,20,28578.0
+2026-general,Governor / Lieutenant Governor,DEM,state_senate,21,37609.0
+2026-general,Governor / Lieutenant Governor,OTH,state_senate,21,3921.0
+2026-general,Governor / Lieutenant Governor,REP,state_senate,21,18637.0
+2026-general,Governor / Lieutenant Governor,DEM,state_senate,22,54166.0
+2026-general,Governor / Lieutenant Governor,OTH,state_senate,22,4398.0
+2026-general,Governor / Lieutenant Governor,REP,state_senate,22,16065.0
+2026-general,Governor / Lieutenant Governor,DEM,state_senate,23,46030.0
+2026-general,Governor / Lieutenant Governor,OTH,state_senate,23,6137.0
+2026-general,Governor / Lieutenant Governor,REP,state_senate,23,42636.0
+2026-general,Governor / Lieutenant Governor,DEM,state_senate,24,41211.0
+2026-general,Governor / Lieutenant Governor,OTH,state_senate,24,3799.0
+2026-general,Governor / Lieutenant Governor,REP,state_senate,24,21497.0
+2026-general,Governor / Lieutenant Governor,DEM,state_senate,25,54342.0
+2026-general,Governor / Lieutenant Governor,OTH,state_senate,25,4111.0
+2026-general,Governor / Lieutenant Governor,REP,state_senate,25,21678.0
+2026-general,Governor / Lieutenant Governor,DEM,state_senate,26,47809.0
+2026-general,Governor / Lieutenant Governor,OTH,state_senate,26,3734.0
+2026-general,Governor / Lieutenant Governor,REP,state_senate,26,15720.0
+2026-general,Governor / Lieutenant Governor,DEM,state_senate,27,48973.0
+2026-general,Governor / Lieutenant Governor,OTH,state_senate,27,4601.0
+2026-general,Governor / Lieutenant Governor,REP,state_senate,27,23965.0
+2026-general,Governor / Lieutenant Governor,DEM,state_senate,28,35765.0
+2026-general,Governor / Lieutenant Governor,OTH,state_senate,28,2518.0
+2026-general,Governor / Lieutenant Governor,REP,state_senate,28,10382.0
+2026-general,Governor / Lieutenant Governor,DEM,state_senate,29,38825.0
+2026-general,Governor / Lieutenant Governor,OTH,state_senate,29,2949.0
+2026-general,Governor / Lieutenant Governor,REP,state_senate,29,12269.0
+2026-general,Governor / Lieutenant Governor,DEM,state_senate,30,54897.0
+2026-general,Governor / Lieutenant Governor,OTH,state_senate,30,5830.0
+2026-general,Governor / Lieutenant Governor,REP,state_senate,30,37259.0
+2026-general,Governor / Lieutenant Governor,DEM,state_senate,31,73000.0
+2026-general,Governor / Lieutenant Governor,OTH,state_senate,31,3054.0
+2026-general,Governor / Lieutenant Governor,REP,state_senate,31,8367.0
+2026-general,Governor / Lieutenant Governor,DEM,state_senate,32,51269.0
+2026-general,Governor / Lieutenant Governor,OTH,state_senate,32,2913.0
+2026-general,Governor / Lieutenant Governor,REP,state_senate,32,9669.0
+2026-general,Governor / Lieutenant Governor,DEM,state_senate,33,56353.0
+2026-general,Governor / Lieutenant Governor,OTH,state_senate,33,2061.0
+2026-general,Governor / Lieutenant Governor,REP,state_senate,33,5714.0
+2026-general,Governor / Lieutenant Governor,DEM,state_senate,34,60342.0
+2026-general,Governor / Lieutenant Governor,OTH,state_senate,34,2664.0
+2026-general,Governor / Lieutenant Governor,REP,state_senate,34,6831.0
+2026-general,Governor / Lieutenant Governor,DEM,state_senate,35,26362.0
+2026-general,Governor / Lieutenant Governor,OTH,state_senate,35,6478.0
+2026-general,Governor / Lieutenant Governor,REP,state_senate,35,52224.0
+2026-general,Secretary of State,DEM,congressional,1,255779.0
+2026-general,Secretary of State,OTH,congressional,1,6786.0
+2026-general,Secretary of State,REP,congressional,1,44438.0
+2026-general,Secretary of State,DEM,congressional,2,268965.0
+2026-general,Secretary of State,OTH,congressional,2,11455.0
+2026-general,Secretary of State,REP,congressional,2,89074.0
+2026-general,Secretary of State,DEM,congressional,3,163932.0
+2026-general,Secretary of State,OTH,congressional,3,10376.0
+2026-general,Secretary of State,REP,congressional,3,158054.0
+2026-general,Secretary of State,DEM,congressional,4,167404.0
+2026-general,Secretary of State,OTH,congressional,4,11640.0
+2026-general,Secretary of State,REP,congressional,4,199893.0
+2026-general,Secretary of State,DEM,congressional,5,153394.0
+2026-general,Secretary of State,OTH,congressional,5,11482.0
+2026-general,Secretary of State,REP,congressional,5,143820.0
+2026-general,Secretary of State,DEM,congressional,6,193175.0
+2026-general,Secretary of State,OTH,congressional,6,8256.0
+2026-general,Secretary of State,REP,congressional,6,94028.0
+2026-general,Secretary of State,DEM,congressional,7,230860.0
+2026-general,Secretary of State,OTH,congressional,7,11690.0
+2026-general,Secretary of State,REP,congressional,7,133022.0
+2026-general,Secretary of State,DEM,congressional,8,163818.0
+2026-general,Secretary of State,OTH,congressional,8,10152.0
+2026-general,Secretary of State,REP,congressional,8,112395.0
+2026-general,Secretary of State,DEM,state_house,1,22371.0
+2026-general,Secretary of State,OTH,state_house,1,804.0
+2026-general,Secretary of State,REP,state_house,1,7300.0
+2026-general,Secretary of State,DEM,state_house,2,37569.0
+2026-general,Secretary of State,OTH,state_house,2,960.0
+2026-general,Secretary of State,REP,state_house,2,9014.0
+2026-general,Secretary of State,DEM,state_house,3,25071.0
+2026-general,Secretary of State,OTH,state_house,3,920.0
+2026-general,Secretary of State,REP,state_house,3,9202.0
+2026-general,Secretary of State,DEM,state_house,4,31900.0
+2026-general,Secretary of State,OTH,state_house,4,870.0
+2026-general,Secretary of State,REP,state_house,4,4600.0
+2026-general,Secretary of State,DEM,state_house,5,32183.0
+2026-general,Secretary of State,OTH,state_house,5,818.0
+2026-general,Secretary of State,REP,state_house,5,3766.0
+2026-general,Secretary of State,DEM,state_house,6,36132.0
+2026-general,Secretary of State,OTH,state_house,6,843.0
+2026-general,Secretary of State,REP,state_house,6,4043.0
+2026-general,Secretary of State,DEM,state_house,7,22930.0
+2026-general,Secretary of State,OTH,state_house,7,590.0
+2026-general,Secretary of State,REP,state_house,7,3659.0
+2026-general,Secretary of State,DEM,state_house,8,39576.0
+2026-general,Secretary of State,OTH,state_house,8,903.0
+2026-general,Secretary of State,REP,state_house,8,3485.0
+2026-general,Secretary of State,DEM,state_house,9,27797.0
+2026-general,Secretary of State,OTH,state_house,9,835.0
+2026-general,Secretary of State,REP,state_house,9,6490.0
+2026-general,Secretary of State,DEM,state_house,10,32207.0
+2026-general,Secretary of State,OTH,state_house,10,1204.0
+2026-general,Secretary of State,REP,state_house,10,3144.0
+2026-general,Secretary of State,DEM,state_house,11,31796.0
+2026-general,Secretary of State,OTH,state_house,11,1297.0
+2026-general,Secretary of State,REP,state_house,11,9202.0
+2026-general,Secretary of State,DEM,state_house,12,40002.0
+2026-general,Secretary of State,OTH,state_house,12,1326.0
+2026-general,Secretary of State,REP,state_house,12,8266.0
+2026-general,Secretary of State,DEM,state_house,13,28108.0
+2026-general,Secretary of State,OTH,state_house,13,1639.0
+2026-general,Secretary of State,REP,state_house,13,18504.0
+2026-general,Secretary of State,DEM,state_house,14,24393.0
+2026-general,Secretary of State,OTH,state_house,14,1592.0
+2026-general,Secretary of State,REP,state_house,14,25522.0
+2026-general,Secretary of State,DEM,state_house,15,19726.0
+2026-general,Secretary of State,OTH,state_house,15,1526.0
+2026-general,Secretary of State,REP,state_house,15,17854.0
+2026-general,Secretary of State,DEM,state_house,16,20475.0
+2026-general,Secretary of State,OTH,state_house,16,1389.0
+2026-general,Secretary of State,REP,state_house,16,13647.0
+2026-general,Secretary of State,DEM,state_house,17,14047.0
+2026-general,Secretary of State,OTH,state_house,17,970.0
+2026-general,Secretary of State,REP,state_house,17,6571.0
+2026-general,Secretary of State,DEM,state_house,18,24373.0
+2026-general,Secretary of State,OTH,state_house,18,1331.0
+2026-general,Secretary of State,REP,state_house,18,15614.0
+2026-general,Secretary of State,DEM,state_house,19,30325.0
+2026-general,Secretary of State,OTH,state_house,19,1822.0
+2026-general,Secretary of State,REP,state_house,19,19575.0
+2026-general,Secretary of State,DEM,state_house,20,17865.0
+2026-general,Secretary of State,OTH,state_house,20,1761.0
+2026-general,Secretary of State,REP,state_house,20,30925.0
+2026-general,Secretary of State,DEM,state_house,21,11938.0
+2026-general,Secretary of State,OTH,state_house,21,1100.0
+2026-general,Secretary of State,REP,state_house,21,10806.0
+2026-general,Secretary of State,DEM,state_house,22,19102.0
+2026-general,Secretary of State,OTH,state_house,22,1591.0
+2026-general,Secretary of State,REP,state_house,22,18826.0
+2026-general,Secretary of State,DEM,state_house,23,31353.0
+2026-general,Secretary of State,OTH,state_house,23,1406.0
+2026-general,Secretary of State,REP,state_house,23,12142.0
+2026-general,Secretary of State,DEM,state_house,24,30810.0
+2026-general,Secretary of State,OTH,state_house,24,1526.0
+2026-general,Secretary of State,REP,state_house,24,16292.0
+2026-general,Secretary of State,DEM,state_house,25,30753.0
+2026-general,Secretary of State,OTH,state_house,25,1625.0
+2026-general,Secretary of State,REP,state_house,25,21204.0
+2026-general,Secretary of State,DEM,state_house,26,22642.0
+2026-general,Secretary of State,OTH,state_house,26,1295.0
+2026-general,Secretary of State,REP,state_house,26,16778.0
+2026-general,Secretary of State,DEM,state_house,27,30961.0
+2026-general,Secretary of State,OTH,state_house,27,1466.0
+2026-general,Secretary of State,REP,state_house,27,15817.0
+2026-general,Secretary of State,DEM,state_house,28,26576.0
+2026-general,Secretary of State,OTH,state_house,28,1352.0
+2026-general,Secretary of State,REP,state_house,28,16740.0
+2026-general,Secretary of State,DEM,state_house,29,29229.0
+2026-general,Secretary of State,OTH,state_house,29,1387.0
+2026-general,Secretary of State,REP,state_house,29,13786.0
+2026-general,Secretary of State,DEM,state_house,30,26301.0
+2026-general,Secretary of State,OTH,state_house,30,1187.0
+2026-general,Secretary of State,REP,state_house,30,9736.0
+2026-general,Secretary of State,DEM,state_house,31,18380.0
+2026-general,Secretary of State,OTH,state_house,31,953.0
+2026-general,Secretary of State,REP,state_house,31,8402.0
+2026-general,Secretary of State,DEM,state_house,32,20341.0
+2026-general,Secretary of State,OTH,state_house,32,1015.0
+2026-general,Secretary of State,REP,state_house,32,9244.0
+2026-general,Secretary of State,DEM,state_house,33,32406.0
+2026-general,Secretary of State,OTH,state_house,33,1350.0
+2026-general,Secretary of State,REP,state_house,33,15680.0
+2026-general,Secretary of State,DEM,state_house,34,22846.0
+2026-general,Secretary of State,OTH,state_house,34,1241.0
+2026-general,Secretary of State,REP,state_house,34,13442.0
+2026-general,Secretary of State,DEM,state_house,35,20136.0
+2026-general,Secretary of State,OTH,state_house,35,987.0
+2026-general,Secretary of State,REP,state_house,35,6631.0
+2026-general,Secretary of State,DEM,state_house,36,21426.0
+2026-general,Secretary of State,OTH,state_house,36,876.0
+2026-general,Secretary of State,REP,state_house,36,7115.0
+2026-general,Secretary of State,DEM,state_house,37,26517.0
+2026-general,Secretary of State,OTH,state_house,37,1018.0
+2026-general,Secretary of State,REP,state_house,37,15272.0
+2026-general,Secretary of State,DEM,state_house,38,29167.0
+2026-general,Secretary of State,OTH,state_house,38,1468.0
+2026-general,Secretary of State,REP,state_house,38,17486.0
+2026-general,Secretary of State,DEM,state_house,39,26422.0
+2026-general,Secretary of State,OTH,state_house,39,1423.0
+2026-general,Secretary of State,REP,state_house,39,27944.0
+2026-general,Secretary of State,DEM,state_house,40,24336.0
+2026-general,Secretary of State,OTH,state_house,40,1108.0
+2026-general,Secretary of State,REP,state_house,40,10579.0
+2026-general,Secretary of State,DEM,state_house,41,21974.0
+2026-general,Secretary of State,OTH,state_house,41,904.0
+2026-general,Secretary of State,REP,state_house,41,7807.0
+2026-general,Secretary of State,DEM,state_house,42,15357.0
+2026-general,Secretary of State,OTH,state_house,42,543.0
+2026-general,Secretary of State,REP,state_house,42,3719.0
+2026-general,Secretary of State,DEM,state_house,43,26578.0
+2026-general,Secretary of State,OTH,state_house,43,1173.0
+2026-general,Secretary of State,REP,state_house,43,19780.0
+2026-general,Secretary of State,DEM,state_house,44,22096.0
+2026-general,Secretary of State,OTH,state_house,44,1346.0
+2026-general,Secretary of State,REP,state_house,44,21923.0
+2026-general,Secretary of State,DEM,state_house,45,22518.0
+2026-general,Secretary of State,OTH,state_house,45,1497.0
+2026-general,Secretary of State,REP,state_house,45,26435.0
+2026-general,Secretary of State,DEM,state_house,46,20812.0
+2026-general,Secretary of State,OTH,state_house,46,1081.0
+2026-general,Secretary of State,REP,state_house,46,16186.0
+2026-general,Secretary of State,DEM,state_house,47,14275.0
+2026-general,Secretary of State,OTH,state_house,47,1123.0
+2026-general,Secretary of State,REP,state_house,47,21303.0
+2026-general,Secretary of State,DEM,state_house,48,17071.0
+2026-general,Secretary of State,OTH,state_house,48,1396.0
+2026-general,Secretary of State,REP,state_house,48,18891.0
+2026-general,Secretary of State,DEM,state_house,49,35563.0
+2026-general,Secretary of State,OTH,state_house,49,1790.0
+2026-general,Secretary of State,REP,state_house,49,15108.0
+2026-general,Secretary of State,DEM,state_house,50,12913.0
+2026-general,Secretary of State,OTH,state_house,50,900.0
+2026-general,Secretary of State,REP,state_house,50,7739.0
+2026-general,Secretary of State,DEM,state_house,51,25671.0
+2026-general,Secretary of State,OTH,state_house,51,1659.0
+2026-general,Secretary of State,REP,state_house,51,20163.0
+2026-general,Secretary of State,DEM,state_house,52,33356.0
+2026-general,Secretary of State,OTH,state_house,52,1419.0
+2026-general,Secretary of State,REP,state_house,52,12312.0
+2026-general,Secretary of State,DEM,state_house,53,31482.0
+2026-general,Secretary of State,OTH,state_house,53,1187.0
+2026-general,Secretary of State,REP,state_house,53,6662.0
+2026-general,Secretary of State,DEM,state_house,54,14709.0
+2026-general,Secretary of State,OTH,state_house,54,1611.0
+2026-general,Secretary of State,REP,state_house,54,27565.0
+2026-general,Secretary of State,DEM,state_house,55,19554.0
+2026-general,Secretary of State,OTH,state_house,55,1598.0
+2026-general,Secretary of State,REP,state_house,55,20963.0
+2026-general,Secretary of State,DEM,state_house,56,13787.0
+2026-general,Secretary of State,OTH,state_house,56,1774.0
+2026-general,Secretary of State,REP,state_house,56,32552.0
+2026-general,Secretary of State,DEM,state_house,57,23737.0
+2026-general,Secretary of State,OTH,state_house,57,1026.0
+2026-general,Secretary of State,REP,state_house,57,13421.0
+2026-general,Secretary of State,DEM,state_house,58,23252.0
+2026-general,Secretary of State,OTH,state_house,58,1455.0
+2026-general,Secretary of State,REP,state_house,58,23440.0
+2026-general,Secretary of State,DEM,state_house,59,27024.0
+2026-general,Secretary of State,OTH,state_house,59,1331.0
+2026-general,Secretary of State,REP,state_house,59,18246.0
+2026-general,Secretary of State,DEM,state_house,60,15342.0
+2026-general,Secretary of State,OTH,state_house,60,1374.0
+2026-general,Secretary of State,REP,state_house,60,27597.0
+2026-general,Secretary of State,DEM,state_house,61,26067.0
+2026-general,Secretary of State,OTH,state_house,61,1087.0
+2026-general,Secretary of State,REP,state_house,61,16628.0
+2026-general,Secretary of State,DEM,state_house,62,18727.0
+2026-general,Secretary of State,OTH,state_house,62,1006.0
+2026-general,Secretary of State,REP,state_house,62,12801.0
+2026-general,Secretary of State,DEM,state_house,63,8418.0
+2026-general,Secretary of State,OTH,state_house,63,1110.0
+2026-general,Secretary of State,REP,state_house,63,25468.0
+2026-general,Secretary of State,DEM,state_house,64,21553.0
+2026-general,Secretary of State,OTH,state_house,64,1771.0
+2026-general,Secretary of State,REP,state_house,64,25029.0
+2026-general,Secretary of State,DEM,state_house,65,25003.0
+2026-general,Secretary of State,OTH,state_house,65,1902.0
+2026-general,Secretary of State,REP,state_house,65,28681.0
+2026-general,Secretary of State,DEM,state_senate,1,23103.0
+2026-general,Secretary of State,OTH,state_senate,1,2359.0
+2026-general,Secretary of State,REP,state_senate,1,46322.0
+2026-general,Secretary of State,DEM,state_senate,2,41819.0
+2026-general,Secretary of State,OTH,state_senate,2,2688.0
+2026-general,Secretary of State,REP,state_senate,2,45317.0
+2026-general,Secretary of State,DEM,state_senate,3,36287.0
+2026-general,Secretary of State,OTH,state_senate,3,2039.0
+2026-general,Secretary of State,REP,state_senate,3,30011.0
+2026-general,Secretary of State,DEM,state_senate,4,41149.0
+2026-general,Secretary of State,OTH,state_senate,4,3109.0
+2026-general,Secretary of State,REP,state_senate,4,50240.0
+2026-general,Secretary of State,DEM,state_senate,5,40857.0
+2026-general,Secretary of State,OTH,state_senate,5,2253.0
+2026-general,Secretary of State,REP,state_senate,5,33463.0
+2026-general,Secretary of State,DEM,state_senate,6,44014.0
+2026-general,Secretary of State,OTH,state_senate,6,2265.0
+2026-general,Secretary of State,REP,state_senate,6,34101.0
+2026-general,Secretary of State,DEM,state_senate,7,32180.0
+2026-general,Secretary of State,OTH,state_senate,7,2924.0
+2026-general,Secretary of State,REP,state_senate,7,43260.0
+2026-general,Secretary of State,DEM,state_senate,8,43539.0
+2026-general,Secretary of State,OTH,state_senate,8,2535.0
+2026-general,Secretary of State,REP,state_senate,8,29622.0
+2026-general,Secretary of State,DEM,state_senate,9,40853.0
+2026-general,Secretary of State,OTH,state_senate,9,2929.0
+2026-general,Secretary of State,REP,state_senate,9,46927.0
+2026-general,Secretary of State,DEM,state_senate,10,37468.0
+2026-general,Secretary of State,OTH,state_senate,10,2942.0
+2026-general,Secretary of State,REP,state_senate,10,35114.0
+2026-general,Secretary of State,DEM,state_senate,11,29215.0
+2026-general,Secretary of State,OTH,state_senate,11,2110.0
+2026-general,Secretary of State,REP,state_senate,11,16788.0
+2026-general,Secretary of State,DEM,state_senate,12,36368.0
+2026-general,Secretary of State,OTH,state_senate,12,2327.0
+2026-general,Secretary of State,REP,state_senate,12,24909.0
+2026-general,Secretary of State,DEM,state_senate,13,28287.0
+2026-general,Secretary of State,OTH,state_senate,13,2051.0
+2026-general,Secretary of State,REP,state_senate,13,21648.0
+2026-general,Secretary of State,DEM,state_senate,14,58445.0
+2026-general,Secretary of State,OTH,state_senate,14,2360.0
+2026-general,Secretary of State,REP,state_senate,14,16136.0
+2026-general,Secretary of State,DEM,state_senate,15,51351.0
+2026-general,Secretary of State,OTH,state_senate,15,3128.0
+2026-general,Secretary of State,REP,state_senate,15,35670.0
+2026-general,Secretary of State,DEM,state_senate,16,53848.0
+2026-general,Secretary of State,OTH,state_senate,16,2694.0
+2026-general,Secretary of State,REP,state_senate,16,34434.0
+2026-general,Secretary of State,DEM,state_senate,17,65424.0
+2026-general,Secretary of State,OTH,state_senate,17,2671.0
+2026-general,Secretary of State,REP,state_senate,17,20766.0
+2026-general,Secretary of State,DEM,state_senate,18,68506.0
+2026-general,Secretary of State,OTH,state_senate,18,2388.0
+2026-general,Secretary of State,REP,state_senate,18,9640.0
+2026-general,Secretary of State,DEM,state_senate,19,55750.0
+2026-general,Secretary of State,OTH,state_senate,19,2754.0
+2026-general,Secretary of State,REP,state_senate,19,28388.0
+2026-general,Secretary of State,DEM,state_senate,20,57622.0
+2026-general,Secretary of State,OTH,state_senate,20,2754.0
+2026-general,Secretary of State,REP,state_senate,20,32972.0
+2026-general,Secretary of State,DEM,state_senate,21,37630.0
+2026-general,Secretary of State,OTH,state_senate,21,2106.0
+2026-general,Secretary of State,REP,state_senate,21,20144.0
+2026-general,Secretary of State,DEM,state_senate,22,53394.0
+2026-general,Secretary of State,OTH,state_senate,22,2344.0
+2026-general,Secretary of State,REP,state_senate,22,18447.0
+2026-general,Secretary of State,DEM,state_senate,23,44535.0
+2026-general,Secretary of State,OTH,state_senate,23,3402.0
+2026-general,Secretary of State,REP,state_senate,23,45922.0
+2026-general,Secretary of State,DEM,state_senate,24,40503.0
+2026-general,Secretary of State,OTH,state_senate,24,2100.0
+2026-general,Secretary of State,REP,state_senate,24,23475.0
+2026-general,Secretary of State,DEM,state_senate,25,52996.0
+2026-general,Secretary of State,OTH,state_senate,25,2412.0
+2026-general,Secretary of State,REP,state_senate,25,24086.0
+2026-general,Secretary of State,DEM,state_senate,26,46033.0
+2026-general,Secretary of State,OTH,state_senate,26,1668.0
+2026-general,Secretary of State,REP,state_senate,26,19130.0
+2026-general,Secretary of State,DEM,state_senate,27,47639.0
+2026-general,Secretary of State,OTH,state_senate,27,1976.0
+2026-general,Secretary of State,REP,state_senate,27,27346.0
+2026-general,Secretary of State,DEM,state_senate,28,35591.0
+2026-general,Secretary of State,OTH,state_senate,28,1443.0
+2026-general,Secretary of State,REP,state_senate,28,11438.0
+2026-general,Secretary of State,DEM,state_senate,29,38248.0
+2026-general,Secretary of State,OTH,state_senate,29,1588.0
+2026-general,Secretary of State,REP,state_senate,29,13871.0
+2026-general,Secretary of State,DEM,state_senate,30,51654.0
+2026-general,Secretary of State,OTH,state_senate,30,2403.0
+2026-general,Secretary of State,REP,state_senate,30,42377.0
+2026-general,Secretary of State,DEM,state_senate,31,71115.0
+2026-general,Secretary of State,OTH,state_senate,31,1688.0
+2026-general,Secretary of State,REP,state_senate,31,11219.0
+2026-general,Secretary of State,DEM,state_senate,32,50195.0
+2026-general,Secretary of State,OTH,state_senate,32,1524.0
+2026-general,Secretary of State,REP,state_senate,32,11732.0
+2026-general,Secretary of State,DEM,state_senate,33,55844.0
+2026-general,Secretary of State,OTH,state_senate,33,1343.0
+2026-general,Secretary of State,REP,state_senate,33,6564.0
+2026-general,Secretary of State,DEM,state_senate,34,60039.0
+2026-general,Secretary of State,OTH,state_senate,34,1575.0
+2026-general,Secretary of State,REP,state_senate,34,7943.0
+2026-general,Secretary of State,DEM,state_senate,35,25826.0
+2026-general,Secretary of State,OTH,state_senate,35,2985.0
+2026-general,Secretary of State,REP,state_senate,35,55302.0
+2026-general,State Treasurer,DEM,congressional,1,247666.0
+2026-general,State Treasurer,OTH,congressional,1,6073.0
+2026-general,State Treasurer,REP,congressional,1,49023.0
+2026-general,State Treasurer,DEM,congressional,2,262543.0
+2026-general,State Treasurer,OTH,congressional,2,8945.0
+2026-general,State Treasurer,REP,congressional,2,95204.0
+2026-general,State Treasurer,DEM,congressional,3,160076.0
+2026-general,State Treasurer,OTH,congressional,3,9010.0
+2026-general,State Treasurer,REP,congressional,3,160681.0
+2026-general,State Treasurer,DEM,congressional,4,160723.0
+2026-general,State Treasurer,OTH,congressional,4,9155.0
+2026-general,State Treasurer,REP,congressional,4,206542.0
+2026-general,State Treasurer,DEM,congressional,5,148702.0
+2026-general,State Treasurer,OTH,congressional,5,9478.0
+2026-general,State Treasurer,REP,congressional,5,149043.0
+2026-general,State Treasurer,DEM,congressional,6,188840.0
+2026-general,State Treasurer,OTH,congressional,6,7384.0
+2026-general,State Treasurer,REP,congressional,6,98791.0
+2026-general,State Treasurer,DEM,congressional,7,222137.0
+2026-general,State Treasurer,OTH,congressional,7,10148.0
+2026-general,State Treasurer,REP,congressional,7,140514.0
+2026-general,State Treasurer,DEM,congressional,8,159710.0
+2026-general,State Treasurer,OTH,congressional,8,9040.0
+2026-general,State Treasurer,REP,congressional,8,116004.0
+2026-general,State Treasurer,DEM,state_house,1,21732.0
+2026-general,State Treasurer,OTH,state_house,1,787.0
+2026-general,State Treasurer,REP,state_house,1,7588.0
+2026-general,State Treasurer,DEM,state_house,2,36026.0
+2026-general,State Treasurer,OTH,state_house,2,740.0
+2026-general,State Treasurer,REP,state_house,2,10166.0
+2026-general,State Treasurer,DEM,state_house,3,24529.0
+2026-general,State Treasurer,OTH,state_house,3,824.0
+2026-general,State Treasurer,REP,state_house,3,9647.0
+2026-general,State Treasurer,DEM,state_house,4,30747.0
+2026-general,State Treasurer,OTH,state_house,4,779.0
+2026-general,State Treasurer,REP,state_house,4,5298.0
+2026-general,State Treasurer,DEM,state_house,5,31065.0
+2026-general,State Treasurer,OTH,state_house,5,858.0
+2026-general,State Treasurer,REP,state_house,5,4262.0
+2026-general,State Treasurer,DEM,state_house,6,34967.0
+2026-general,State Treasurer,OTH,state_house,6,741.0
+2026-general,State Treasurer,REP,state_house,6,4578.0
+2026-general,State Treasurer,DEM,state_house,7,22407.0
+2026-general,State Treasurer,OTH,state_house,7,511.0
+2026-general,State Treasurer,REP,state_house,7,3938.0
+2026-general,State Treasurer,DEM,state_house,8,38514.0
+2026-general,State Treasurer,OTH,state_house,8,791.0
+2026-general,State Treasurer,REP,state_house,8,4091.0
+2026-general,State Treasurer,DEM,state_house,9,27120.0
+2026-general,State Treasurer,OTH,state_house,9,710.0
+2026-general,State Treasurer,REP,state_house,9,6939.0
+2026-general,State Treasurer,DEM,state_house,10,31830.0
+2026-general,State Treasurer,OTH,state_house,10,695.0
+2026-general,State Treasurer,REP,state_house,10,3720.0
+2026-general,State Treasurer,DEM,state_house,11,31265.0
+2026-general,State Treasurer,OTH,state_house,11,1109.0
+2026-general,State Treasurer,REP,state_house,11,9765.0
+2026-general,State Treasurer,DEM,state_house,12,39094.0
+2026-general,State Treasurer,OTH,state_house,12,994.0
+2026-general,State Treasurer,REP,state_house,12,9206.0
+2026-general,State Treasurer,DEM,state_house,13,27295.0
+2026-general,State Treasurer,OTH,state_house,13,1466.0
+2026-general,State Treasurer,REP,state_house,13,19083.0
+2026-general,State Treasurer,DEM,state_house,14,23339.0
+2026-general,State Treasurer,OTH,state_house,14,1238.0
+2026-general,State Treasurer,REP,state_house,14,26690.0
+2026-general,State Treasurer,DEM,state_house,15,19140.0
+2026-general,State Treasurer,OTH,state_house,15,1260.0
+2026-general,State Treasurer,REP,state_house,15,18535.0
+2026-general,State Treasurer,DEM,state_house,16,19978.0
+2026-general,State Treasurer,OTH,state_house,16,1185.0
+2026-general,State Treasurer,REP,state_house,16,14071.0
+2026-general,State Treasurer,DEM,state_house,17,13768.0
+2026-general,State Treasurer,OTH,state_house,17,870.0
+2026-general,State Treasurer,REP,state_house,17,6834.0
+2026-general,State Treasurer,DEM,state_house,18,23681.0
+2026-general,State Treasurer,OTH,state_house,18,1160.0
+2026-general,State Treasurer,REP,state_house,18,16282.0
+2026-general,State Treasurer,DEM,state_house,19,29412.0
+2026-general,State Treasurer,OTH,state_house,19,1488.0
+2026-general,State Treasurer,REP,state_house,19,20540.0
+2026-general,State Treasurer,DEM,state_house,20,17007.0
+2026-general,State Treasurer,OTH,state_house,20,1330.0
+2026-general,State Treasurer,REP,state_house,20,32002.0
+2026-general,State Treasurer,DEM,state_house,21,11744.0
+2026-general,State Treasurer,OTH,state_house,21,987.0
+2026-general,State Treasurer,REP,state_house,21,11036.0
+2026-general,State Treasurer,DEM,state_house,22,18595.0
+2026-general,State Treasurer,OTH,state_house,22,1272.0
+2026-general,State Treasurer,REP,state_house,22,19483.0
+2026-general,State Treasurer,DEM,state_house,23,30190.0
+2026-general,State Treasurer,OTH,state_house,23,1372.0
+2026-general,State Treasurer,REP,state_house,23,12960.0
+2026-general,State Treasurer,DEM,state_house,24,29698.0
+2026-general,State Treasurer,OTH,state_house,24,1323.0
+2026-general,State Treasurer,REP,state_house,24,17241.0
+2026-general,State Treasurer,DEM,state_house,25,29365.0
+2026-general,State Treasurer,OTH,state_house,25,1379.0
+2026-general,State Treasurer,REP,state_house,25,22507.0
+2026-general,State Treasurer,DEM,state_house,26,21872.0
+2026-general,State Treasurer,OTH,state_house,26,1070.0
+2026-general,State Treasurer,REP,state_house,26,17375.0
+2026-general,State Treasurer,DEM,state_house,27,29679.0
+2026-general,State Treasurer,OTH,state_house,27,1277.0
+2026-general,State Treasurer,REP,state_house,27,16880.0
+2026-general,State Treasurer,DEM,state_house,28,25456.0
+2026-general,State Treasurer,OTH,state_house,28,1158.0
+2026-general,State Treasurer,REP,state_house,28,17704.0
+2026-general,State Treasurer,DEM,state_house,29,28365.0
+2026-general,State Treasurer,OTH,state_house,29,1173.0
+2026-general,State Treasurer,REP,state_house,29,14575.0
+2026-general,State Treasurer,DEM,state_house,30,25437.0
+2026-general,State Treasurer,OTH,state_house,30,1115.0
+2026-general,State Treasurer,REP,state_house,30,10343.0
+2026-general,State Treasurer,DEM,state_house,31,17953.0
+2026-general,State Treasurer,OTH,state_house,31,953.0
+2026-general,State Treasurer,REP,state_house,31,8667.0
+2026-general,State Treasurer,DEM,state_house,32,19917.0
+2026-general,State Treasurer,OTH,state_house,32,955.0
+2026-general,State Treasurer,REP,state_house,32,9563.0
+2026-general,State Treasurer,DEM,state_house,33,31432.0
+2026-general,State Treasurer,OTH,state_house,33,1091.0
+2026-general,State Treasurer,REP,state_house,33,16629.0
+2026-general,State Treasurer,DEM,state_house,34,22351.0
+2026-general,State Treasurer,OTH,state_house,34,1127.0
+2026-general,State Treasurer,REP,state_house,34,13857.0
+2026-general,State Treasurer,DEM,state_house,35,19713.0
+2026-general,State Treasurer,OTH,state_house,35,903.0
+2026-general,State Treasurer,REP,state_house,35,6954.0
+2026-general,State Treasurer,DEM,state_house,36,21076.0
+2026-general,State Treasurer,OTH,state_house,36,797.0
+2026-general,State Treasurer,REP,state_house,36,7413.0
+2026-general,State Treasurer,DEM,state_house,37,25688.0
+2026-general,State Treasurer,OTH,state_house,37,841.0
+2026-general,State Treasurer,REP,state_house,37,16264.0
+2026-general,State Treasurer,DEM,state_house,38,28288.0
+2026-general,State Treasurer,OTH,state_house,38,1270.0
+2026-general,State Treasurer,REP,state_house,38,18518.0
+2026-general,State Treasurer,DEM,state_house,39,25221.0
+2026-general,State Treasurer,OTH,state_house,39,1127.0
+2026-general,State Treasurer,REP,state_house,39,29233.0
+2026-general,State Treasurer,DEM,state_house,40,23788.0
+2026-general,State Treasurer,OTH,state_house,40,1063.0
+2026-general,State Treasurer,REP,state_house,40,11094.0
+2026-general,State Treasurer,DEM,state_house,41,21739.0
+2026-general,State Treasurer,OTH,state_house,41,848.0
+2026-general,State Treasurer,REP,state_house,41,8093.0
+2026-general,State Treasurer,DEM,state_house,42,15191.0
+2026-general,State Treasurer,OTH,state_house,42,540.0
+2026-general,State Treasurer,REP,state_house,42,3803.0
+2026-general,State Treasurer,DEM,state_house,43,25518.0
+2026-general,State Treasurer,OTH,state_house,43,896.0
+2026-general,State Treasurer,REP,state_house,43,20957.0
+2026-general,State Treasurer,DEM,state_house,44,21112.0
+2026-general,State Treasurer,OTH,state_house,44,1058.0
+2026-general,State Treasurer,REP,state_house,44,23009.0
+2026-general,State Treasurer,DEM,state_house,45,21506.0
+2026-general,State Treasurer,OTH,state_house,45,1141.0
+2026-general,State Treasurer,REP,state_house,45,27657.0
+2026-general,State Treasurer,DEM,state_house,46,20497.0
+2026-general,State Treasurer,OTH,state_house,46,958.0
+2026-general,State Treasurer,REP,state_house,46,16465.0
+2026-general,State Treasurer,DEM,state_house,47,13852.0
+2026-general,State Treasurer,OTH,state_house,47,963.0
+2026-general,State Treasurer,REP,state_house,47,21441.0
+2026-general,State Treasurer,DEM,state_house,48,16651.0
+2026-general,State Treasurer,OTH,state_house,48,1208.0
+2026-general,State Treasurer,REP,state_house,48,19320.0
+2026-general,State Treasurer,DEM,state_house,49,34824.0
+2026-general,State Treasurer,OTH,state_house,49,1318.0
+2026-general,State Treasurer,REP,state_house,49,15941.0
+2026-general,State Treasurer,DEM,state_house,50,12641.0
+2026-general,State Treasurer,OTH,state_house,50,796.0
+2026-general,State Treasurer,REP,state_house,50,7990.0
+2026-general,State Treasurer,DEM,state_house,51,24981.0
+2026-general,State Treasurer,OTH,state_house,51,1364.0
+2026-general,State Treasurer,REP,state_house,51,20798.0
+2026-general,State Treasurer,DEM,state_house,52,32345.0
+2026-general,State Treasurer,OTH,state_house,52,1118.0
+2026-general,State Treasurer,REP,state_house,52,13214.0
+2026-general,State Treasurer,DEM,state_house,53,30700.0
+2026-general,State Treasurer,OTH,state_house,53,1006.0
+2026-general,State Treasurer,REP,state_house,53,7218.0
+2026-general,State Treasurer,DEM,state_house,54,14343.0
+2026-general,State Treasurer,OTH,state_house,54,1269.0
+2026-general,State Treasurer,REP,state_house,54,28002.0
+2026-general,State Treasurer,DEM,state_house,55,19217.0
+2026-general,State Treasurer,OTH,state_house,55,1175.0
+2026-general,State Treasurer,REP,state_house,55,21504.0
+2026-general,State Treasurer,DEM,state_house,56,13431.0
+2026-general,State Treasurer,OTH,state_house,56,1356.0
+2026-general,State Treasurer,REP,state_house,56,33149.0
+2026-general,State Treasurer,DEM,state_house,57,23129.0
+2026-general,State Treasurer,OTH,state_house,57,1104.0
+2026-general,State Treasurer,REP,state_house,57,13776.0
+2026-general,State Treasurer,DEM,state_house,58,22705.0
+2026-general,State Treasurer,OTH,state_house,58,1286.0
+2026-general,State Treasurer,REP,state_house,58,23772.0
+2026-general,State Treasurer,DEM,state_house,59,26320.0
+2026-general,State Treasurer,OTH,state_house,59,1180.0
+2026-general,State Treasurer,REP,state_house,59,18495.0
+2026-general,State Treasurer,DEM,state_house,60,14551.0
+2026-general,State Treasurer,OTH,state_house,60,1088.0
+2026-general,State Treasurer,REP,state_house,60,28422.0
+2026-general,State Treasurer,DEM,state_house,61,25357.0
+2026-general,State Treasurer,OTH,state_house,61,981.0
+2026-general,State Treasurer,REP,state_house,61,17449.0
+2026-general,State Treasurer,DEM,state_house,62,18153.0
+2026-general,State Treasurer,OTH,state_house,62,938.0
+2026-general,State Treasurer,REP,state_house,62,12997.0
+2026-general,State Treasurer,DEM,state_house,63,8047.0
+2026-general,State Treasurer,OTH,state_house,63,859.0
+2026-general,State Treasurer,REP,state_house,63,25355.0
+2026-general,State Treasurer,DEM,state_house,64,20791.0
+2026-general,State Treasurer,OTH,state_house,64,1502.0
+2026-general,State Treasurer,REP,state_house,64,25772.0
+2026-general,State Treasurer,DEM,state_house,65,24052.0
+2026-general,State Treasurer,OTH,state_house,65,1492.0
+2026-general,State Treasurer,REP,state_house,65,29672.0
+2026-general,State Treasurer,DEM,state_senate,1,22289.0
+2026-general,State Treasurer,OTH,state_senate,1,1912.0
+2026-general,State Treasurer,REP,state_senate,1,46675.0
+2026-general,State Treasurer,DEM,state_senate,2,40003.0
+2026-general,State Treasurer,OTH,state_senate,2,2084.0
+2026-general,State Treasurer,REP,state_senate,2,47435.0
+2026-general,State Treasurer,DEM,state_senate,3,35662.0
+2026-general,State Treasurer,OTH,state_senate,3,1804.0
+2026-general,State Treasurer,REP,state_senate,3,30592.0
+2026-general,State Treasurer,DEM,state_senate,4,39433.0
+2026-general,State Treasurer,OTH,state_senate,4,2474.0
+2026-general,State Treasurer,REP,state_senate,4,52051.0
+2026-general,State Treasurer,DEM,state_senate,5,39833.0
+2026-general,State Treasurer,OTH,state_senate,5,2159.0
+2026-general,State Treasurer,REP,state_senate,5,34067.0
+2026-general,State Treasurer,DEM,state_senate,6,42718.0
+2026-general,State Treasurer,OTH,state_senate,6,2046.0
+2026-general,State Treasurer,REP,state_senate,6,34494.0
+2026-general,State Treasurer,DEM,state_senate,7,31556.0
+2026-general,State Treasurer,OTH,state_senate,7,2221.0
+2026-general,State Treasurer,REP,state_senate,7,44210.0
+2026-general,State Treasurer,DEM,state_senate,8,42119.0
+2026-general,State Treasurer,OTH,state_senate,8,2213.0
+2026-general,State Treasurer,REP,state_senate,8,30661.0
+2026-general,State Treasurer,DEM,state_senate,9,39134.0
+2026-general,State Treasurer,OTH,state_senate,9,2223.0
+2026-general,State Treasurer,REP,state_senate,9,48917.0
+2026-general,State Treasurer,DEM,state_senate,10,36420.0
+2026-general,State Treasurer,OTH,state_senate,10,2476.0
+2026-general,State Treasurer,REP,state_senate,10,36266.0
+2026-general,State Treasurer,DEM,state_senate,11,28566.0
+2026-general,State Treasurer,OTH,state_senate,11,1812.0
+2026-general,State Treasurer,REP,state_senate,11,17434.0
+2026-general,State Treasurer,DEM,state_senate,12,35504.0
+2026-general,State Treasurer,OTH,state_senate,12,2072.0
+2026-general,State Treasurer,REP,state_senate,12,25749.0
+2026-general,State Treasurer,DEM,state_senate,13,27605.0
+2026-general,State Treasurer,OTH,state_senate,13,1806.0
+2026-general,State Treasurer,REP,state_senate,13,22285.0
+2026-general,State Treasurer,DEM,state_senate,14,56890.0
+2026-general,State Treasurer,OTH,state_senate,14,1914.0
+2026-general,State Treasurer,REP,state_senate,14,17376.0
+2026-general,State Treasurer,DEM,state_senate,15,50054.0
+2026-general,State Treasurer,OTH,state_senate,15,2492.0
+2026-general,State Treasurer,REP,state_senate,15,36956.0
+2026-general,State Treasurer,DEM,state_senate,16,52056.0
+2026-general,State Treasurer,OTH,state_senate,16,2268.0
+2026-general,State Treasurer,REP,state_senate,16,36411.0
+2026-general,State Treasurer,DEM,state_senate,17,64024.0
+2026-general,State Treasurer,OTH,state_senate,17,2176.0
+2026-general,State Treasurer,REP,state_senate,17,22250.0
+2026-general,State Treasurer,DEM,state_senate,18,67369.0
+2026-general,State Treasurer,OTH,state_senate,18,1465.0
+2026-general,State Treasurer,REP,state_senate,18,11085.0
+2026-general,State Treasurer,DEM,state_senate,19,53832.0
+2026-general,State Treasurer,OTH,state_senate,19,2401.0
+2026-general,State Treasurer,REP,state_senate,19,30018.0
+2026-general,State Treasurer,DEM,state_senate,20,55114.0
+2026-general,State Treasurer,OTH,state_senate,20,2377.0
+2026-general,State Treasurer,REP,state_senate,20,35123.0
+2026-general,State Treasurer,DEM,state_senate,21,36887.0
+2026-general,State Treasurer,OTH,state_senate,21,1912.0
+2026-general,State Treasurer,REP,state_senate,21,20731.0
+2026-general,State Treasurer,DEM,state_senate,22,51471.0
+2026-general,State Treasurer,OTH,state_senate,22,2302.0
+2026-general,State Treasurer,REP,state_senate,22,19748.0
+2026-general,State Treasurer,DEM,state_senate,23,42857.0
+2026-general,State Treasurer,OTH,state_senate,23,2813.0
+2026-general,State Treasurer,REP,state_senate,23,47599.0
+2026-general,State Treasurer,DEM,state_senate,24,39538.0
+2026-general,State Treasurer,OTH,state_senate,24,1965.0
+2026-general,State Treasurer,REP,state_senate,24,24230.0
+2026-general,State Treasurer,DEM,state_senate,25,51564.0
+2026-general,State Treasurer,OTH,state_senate,25,2022.0
+2026-general,State Treasurer,REP,state_senate,25,25447.0
+2026-general,State Treasurer,DEM,state_senate,26,44968.0
+2026-general,State Treasurer,OTH,state_senate,26,1474.0
+2026-general,State Treasurer,REP,state_senate,26,20068.0
+2026-general,State Treasurer,DEM,state_senate,27,46283.0
+2026-general,State Treasurer,OTH,state_senate,27,1793.0
+2026-general,State Treasurer,REP,state_senate,27,28782.0
+2026-general,State Treasurer,DEM,state_senate,28,35016.0
+2026-general,State Treasurer,OTH,state_senate,28,1346.0
+2026-general,State Treasurer,REP,state_senate,28,11883.0
+2026-general,State Treasurer,DEM,state_senate,29,37770.0
+2026-general,State Treasurer,OTH,state_senate,29,1528.0
+2026-general,State Treasurer,REP,state_senate,29,14400.0
+2026-general,State Treasurer,DEM,state_senate,30,49392.0
+2026-general,State Treasurer,OTH,state_senate,30,1880.0
+2026-general,State Treasurer,REP,state_senate,30,44794.0
+2026-general,State Treasurer,DEM,state_senate,31,68502.0
+2026-general,State Treasurer,OTH,state_senate,31,1439.0
+2026-general,State Treasurer,REP,state_senate,31,12754.0
+2026-general,State Treasurer,DEM,state_senate,32,48747.0
+2026-general,State Treasurer,OTH,state_senate,32,1346.0
+2026-general,State Treasurer,REP,state_senate,32,12571.0
+2026-general,State Treasurer,DEM,state_senate,33,54465.0
+2026-general,State Treasurer,OTH,state_senate,33,1152.0
+2026-general,State Treasurer,REP,state_senate,33,7363.0
+2026-general,State Treasurer,DEM,state_senate,34,57906.0
+2026-general,State Treasurer,OTH,state_senate,34,1548.0
+2026-general,State Treasurer,REP,state_senate,34,9049.0
+2026-general,State Treasurer,DEM,state_senate,35,24850.0
+2026-general,State Treasurer,OTH,state_senate,35,2318.0
+2026-general,State Treasurer,REP,state_senate,35,56328.0
+2026-general,United States Senator,DEM,congressional,1,256458.0
+2026-general,United States Senator,OTH,congressional,1,11978.0
+2026-general,United States Senator,REP,congressional,1,39647.0
+2026-general,United States Senator,DEM,congressional,2,275095.0
+2026-general,United States Senator,OTH,congressional,2,16325.0
+2026-general,United States Senator,REP,congressional,2,84621.0
+2026-general,United States Senator,DEM,congressional,3,168919.0
+2026-general,United States Senator,OTH,congressional,3,12579.0
+2026-general,United States Senator,REP,congressional,3,155602.0
+2026-general,United States Senator,DEM,congressional,4,173376.0
+2026-general,United States Senator,OTH,congressional,4,18416.0
+2026-general,United States Senator,REP,congressional,4,194816.0
+2026-general,United States Senator,DEM,congressional,5,156463.0
+2026-general,United States Senator,OTH,congressional,5,14151.0
+2026-general,United States Senator,REP,congressional,5,141311.0
+2026-general,United States Senator,DEM,congressional,6,196169.0
+2026-general,United States Senator,OTH,congressional,6,14700.0
+2026-general,United States Senator,REP,congressional,6,88789.0
+2026-general,United States Senator,DEM,congressional,7,233723.0
+2026-general,United States Senator,OTH,congressional,7,18934.0
+2026-general,United States Senator,REP,congressional,7,127989.0
+2026-general,United States Senator,DEM,congressional,8,166387.0
+2026-general,United States Senator,OTH,congressional,8,14609.0
+2026-general,United States Senator,REP,congressional,8,108567.0
+2026-general,United States Senator,DEM,state_house,1,22343.0
+2026-general,United States Senator,OTH,state_house,1,1388.0
+2026-general,United States Senator,REP,state_house,1,6861.0
+2026-general,United States Senator,DEM,state_house,2,38666.0
+2026-general,United States Senator,OTH,state_house,2,1870.0
+2026-general,United States Senator,REP,state_house,2,7571.0
+2026-general,United States Senator,DEM,state_house,3,25381.0
+2026-general,United States Senator,OTH,state_house,3,1725.0
+2026-general,United States Senator,REP,state_house,3,8490.0
+2026-general,United States Senator,DEM,state_house,4,31947.0
+2026-general,United States Senator,OTH,state_house,4,1420.0
+2026-general,United States Senator,REP,state_house,4,4148.0
+2026-general,United States Senator,DEM,state_house,5,31776.0
+2026-general,United States Senator,OTH,state_house,5,1489.0
+2026-general,United States Senator,REP,state_house,5,3445.0
+2026-general,United States Senator,DEM,state_house,6,35716.0
+2026-general,United States Senator,OTH,state_house,6,1491.0
+2026-general,United States Senator,REP,state_house,6,3560.0
+2026-general,United States Senator,DEM,state_house,7,22955.0
+2026-general,United States Senator,OTH,state_house,7,923.0
+2026-general,United States Senator,REP,state_house,7,3441.0
+2026-general,United States Senator,DEM,state_house,8,39605.0
+2026-general,United States Senator,OTH,state_house,8,1413.0
+2026-general,United States Senator,REP,state_house,8,3036.0
+2026-general,United States Senator,DEM,state_house,9,28108.0
+2026-general,United States Senator,OTH,state_house,9,1555.0
+2026-general,United States Senator,REP,state_house,9,5780.0
+2026-general,United States Senator,DEM,state_house,10,32897.0
+2026-general,United States Senator,OTH,state_house,10,1361.0
+2026-general,United States Senator,REP,state_house,10,2883.0
+2026-general,United States Senator,DEM,state_house,11,31926.0
+2026-general,United States Senator,OTH,state_house,11,2085.0
+2026-general,United States Senator,REP,state_house,11,8729.0
+2026-general,United States Senator,DEM,state_house,12,40644.0
+2026-general,United States Senator,OTH,state_house,12,2090.0
+2026-general,United States Senator,REP,state_house,12,7611.0
+2026-general,United States Senator,DEM,state_house,13,29238.0
+2026-general,United States Senator,OTH,state_house,13,2265.0
+2026-general,United States Senator,REP,state_house,13,17806.0
+2026-general,United States Senator,DEM,state_house,14,24971.0
+2026-general,United States Senator,OTH,state_house,14,2135.0
+2026-general,United States Senator,REP,state_house,14,25042.0
+2026-general,United States Senator,DEM,state_house,15,19888.0
+2026-general,United States Senator,OTH,state_house,15,1770.0
+2026-general,United States Senator,REP,state_house,15,17773.0
+2026-general,United States Senator,DEM,state_house,16,20903.0
+2026-general,United States Senator,OTH,state_house,16,1709.0
+2026-general,United States Senator,REP,state_house,16,13232.0
+2026-general,United States Senator,DEM,state_house,17,14054.0
+2026-general,United States Senator,OTH,state_house,17,1112.0
+2026-general,United States Senator,REP,state_house,17,6544.0
+2026-general,United States Senator,DEM,state_house,18,25122.0
+2026-general,United States Senator,OTH,state_house,18,1690.0
+2026-general,United States Senator,REP,state_house,18,15045.0
+2026-general,United States Senator,DEM,state_house,19,30952.0
+2026-general,United States Senator,OTH,state_house,19,2628.0
+2026-general,United States Senator,REP,state_house,19,18979.0
+2026-general,United States Senator,DEM,state_house,20,18363.0
+2026-general,United States Senator,OTH,state_house,20,2134.0
+2026-general,United States Senator,REP,state_house,20,30592.0
+2026-general,United States Senator,DEM,state_house,21,12105.0
+2026-general,United States Senator,OTH,state_house,21,1318.0
+2026-general,United States Senator,REP,state_house,21,10599.0
+2026-general,United States Senator,DEM,state_house,22,19539.0
+2026-general,United States Senator,OTH,state_house,22,2026.0
+2026-general,United States Senator,REP,state_house,22,18452.0
+2026-general,United States Senator,DEM,state_house,23,31538.0
+2026-general,United States Senator,OTH,state_house,23,2462.0
+2026-general,United States Senator,REP,state_house,23,11392.0
+2026-general,United States Senator,DEM,state_house,24,31203.0
+2026-general,United States Senator,OTH,state_house,24,2538.0
+2026-general,United States Senator,REP,state_house,24,15491.0
+2026-general,United States Senator,DEM,state_house,25,31456.0
+2026-general,United States Senator,OTH,state_house,25,2784.0
+2026-general,United States Senator,REP,state_house,25,20194.0
+2026-general,United States Senator,DEM,state_house,26,23924.0
+2026-general,United States Senator,OTH,state_house,26,1661.0
+2026-general,United States Senator,REP,state_house,26,16032.0
+2026-general,United States Senator,DEM,state_house,27,31392.0
+2026-general,United States Senator,OTH,state_house,27,2575.0
+2026-general,United States Senator,REP,state_house,27,14899.0
+2026-general,United States Senator,DEM,state_house,28,26768.0
+2026-general,United States Senator,OTH,state_house,28,2454.0
+2026-general,United States Senator,REP,state_house,28,16053.0
+2026-general,United States Senator,DEM,state_house,29,29650.0
+2026-general,United States Senator,OTH,state_house,29,2112.0
+2026-general,United States Senator,REP,state_house,29,13172.0
+2026-general,United States Senator,DEM,state_house,30,26277.0
+2026-general,United States Senator,OTH,state_house,30,1949.0
+2026-general,United States Senator,REP,state_house,30,9308.0
+2026-general,United States Senator,DEM,state_house,31,18478.0
+2026-general,United States Senator,OTH,state_house,31,1458.0
+2026-general,United States Senator,REP,state_house,31,8054.0
+2026-general,United States Senator,DEM,state_house,32,20425.0
+2026-general,United States Senator,OTH,state_house,32,1509.0
+2026-general,United States Senator,REP,state_house,32,8894.0
+2026-general,United States Senator,DEM,state_house,33,32810.0
+2026-general,United States Senator,OTH,state_house,33,2413.0
+2026-general,United States Senator,REP,state_house,33,14933.0
+2026-general,United States Senator,DEM,state_house,34,23178.0
+2026-general,United States Senator,OTH,state_house,34,1974.0
+2026-general,United States Senator,REP,state_house,34,12761.0
+2026-general,United States Senator,DEM,state_house,35,20193.0
+2026-general,United States Senator,OTH,state_house,35,1376.0
+2026-general,United States Senator,REP,state_house,35,6328.0
+2026-general,United States Senator,DEM,state_house,36,21459.0
+2026-general,United States Senator,OTH,state_house,36,1374.0
+2026-general,United States Senator,REP,state_house,36,6760.0
+2026-general,United States Senator,DEM,state_house,37,27440.0
+2026-general,United States Senator,OTH,state_house,37,2053.0
+2026-general,United States Senator,REP,state_house,37,14141.0
+2026-general,United States Senator,DEM,state_house,38,29944.0
+2026-general,United States Senator,OTH,state_house,38,2580.0
+2026-general,United States Senator,REP,state_house,38,16510.0
+2026-general,United States Senator,DEM,state_house,39,27661.0
+2026-general,United States Senator,OTH,state_house,39,2455.0
+2026-general,United States Senator,REP,state_house,39,27079.0
+2026-general,United States Senator,DEM,state_house,40,24396.0
+2026-general,United States Senator,OTH,state_house,40,1876.0
+2026-general,United States Senator,REP,state_house,40,10179.0
+2026-general,United States Senator,DEM,state_house,41,22205.0
+2026-general,United States Senator,OTH,state_house,41,1525.0
+2026-general,United States Senator,REP,state_house,41,7300.0
+2026-general,United States Senator,DEM,state_house,42,15380.0
+2026-general,United States Senator,OTH,state_house,42,902.0
+2026-general,United States Senator,REP,state_house,42,3484.0
+2026-general,United States Senator,DEM,state_house,43,27776.0
+2026-general,United States Senator,OTH,state_house,43,1946.0
+2026-general,United States Senator,REP,state_house,43,19067.0
+2026-general,United States Senator,DEM,state_house,44,22790.0
+2026-general,United States Senator,OTH,state_house,44,2263.0
+2026-general,United States Senator,REP,state_house,44,21398.0
+2026-general,United States Senator,DEM,state_house,45,23211.0
+2026-general,United States Senator,OTH,state_house,45,2595.0
+2026-general,United States Senator,REP,state_house,45,25771.0
+2026-general,United States Senator,DEM,state_house,46,21187.0
+2026-general,United States Senator,OTH,state_house,46,1477.0
+2026-general,United States Senator,REP,state_house,46,15616.0
+2026-general,United States Senator,DEM,state_house,47,14750.0
+2026-general,United States Senator,OTH,state_house,47,1453.0
+2026-general,United States Senator,REP,state_house,47,21073.0
+2026-general,United States Senator,DEM,state_house,48,17495.0
+2026-general,United States Senator,OTH,state_house,48,2018.0
+2026-general,United States Senator,REP,state_house,48,18289.0
+2026-general,United States Senator,DEM,state_house,49,36682.0
+2026-general,United States Senator,OTH,state_house,49,2200.0
+2026-general,United States Senator,REP,state_house,49,14603.0
+2026-general,United States Senator,DEM,state_house,50,13095.0
+2026-general,United States Senator,OTH,state_house,50,1102.0
+2026-general,United States Senator,REP,state_house,50,7601.0
+2026-general,United States Senator,DEM,state_house,51,26296.0
+2026-general,United States Senator,OTH,state_house,51,2396.0
+2026-general,United States Senator,REP,state_house,51,19578.0
+2026-general,United States Senator,DEM,state_house,52,33959.0
+2026-general,United States Senator,OTH,state_house,52,2231.0
+2026-general,United States Senator,REP,state_house,52,11820.0
+2026-general,United States Senator,DEM,state_house,53,31749.0
+2026-general,United States Senator,OTH,state_house,53,1708.0
+2026-general,United States Senator,REP,state_house,53,6371.0
+2026-general,United States Senator,DEM,state_house,54,15213.0
+2026-general,United States Senator,OTH,state_house,54,1674.0
+2026-general,United States Senator,REP,state_house,54,27563.0
+2026-general,United States Senator,DEM,state_house,55,20396.0
+2026-general,United States Senator,OTH,state_house,55,1776.0
+2026-general,United States Senator,REP,state_house,55,20662.0
+2026-general,United States Senator,DEM,state_house,56,14218.0
+2026-general,United States Senator,OTH,state_house,56,2622.0
+2026-general,United States Senator,REP,state_house,56,31892.0
+2026-general,United States Senator,DEM,state_house,57,24657.0
+2026-general,United States Senator,OTH,state_house,57,1367.0
+2026-general,United States Senator,REP,state_house,57,12811.0
+2026-general,United States Senator,DEM,state_house,58,24016.0
+2026-general,United States Senator,OTH,state_house,58,1698.0
+2026-general,United States Senator,REP,state_house,58,23170.0
+2026-general,United States Senator,DEM,state_house,59,27827.0
+2026-general,United States Senator,OTH,state_house,59,1539.0
+2026-general,United States Senator,REP,state_house,59,18194.0
+2026-general,United States Senator,DEM,state_house,60,15879.0
+2026-general,United States Senator,OTH,state_house,60,1678.0
+2026-general,United States Senator,REP,state_house,60,27460.0
+2026-general,United States Senator,DEM,state_house,61,26537.0
+2026-general,United States Senator,OTH,state_house,61,2077.0
+2026-general,United States Senator,REP,state_house,61,15850.0
+2026-general,United States Senator,DEM,state_house,62,18948.0
+2026-general,United States Senator,OTH,state_house,62,1309.0
+2026-general,United States Senator,REP,state_house,62,12626.0
+2026-general,United States Senator,DEM,state_house,63,9042.0
+2026-general,United States Senator,OTH,state_house,63,1666.0
+2026-general,United States Senator,REP,state_house,63,24874.0
+2026-general,United States Senator,DEM,state_house,64,22215.0
+2026-general,United States Senator,OTH,state_house,64,2496.0
+2026-general,United States Senator,REP,state_house,64,24411.0
+2026-general,United States Senator,DEM,state_house,65,25776.0
+2026-general,United States Senator,OTH,state_house,65,2774.0
+2026-general,United States Senator,REP,state_house,65,28059.0
+2026-general,United States Senator,DEM,state_senate,1,24276.0
+2026-general,United States Senator,OTH,state_senate,1,3487.0
+2026-general,United States Senator,REP,state_senate,1,45141.0
+2026-general,United States Senator,DEM,state_senate,2,43094.0
+2026-general,United States Senator,OTH,state_senate,2,4566.0
+2026-general,United States Senator,REP,state_senate,2,44227.0
+2026-general,United States Senator,DEM,state_senate,3,36749.0
+2026-general,United States Senator,OTH,state_senate,3,2696.0
+2026-general,United States Senator,REP,state_senate,3,29203.0
+2026-general,United States Senator,DEM,state_senate,4,42476.0
+2026-general,United States Senator,OTH,state_senate,4,4219.0
+2026-general,United States Senator,REP,state_senate,4,49454.0
+2026-general,United States Senator,DEM,state_senate,5,42356.0
+2026-general,United States Senator,OTH,state_senate,5,2774.0
+2026-general,United States Senator,REP,state_senate,5,32609.0
+2026-general,United States Senator,DEM,state_senate,6,45256.0
+2026-general,United States Senator,OTH,state_senate,6,2755.0
+2026-general,United States Senator,REP,state_senate,6,33883.0
+2026-general,United States Senator,DEM,state_senate,7,33437.0
+2026-general,United States Senator,OTH,state_senate,7,3156.0
+2026-general,United States Senator,REP,state_senate,7,42990.0
+2026-general,United States Senator,DEM,state_senate,8,45838.0
+2026-general,United States Senator,OTH,state_senate,8,3409.0
+2026-general,United States Senator,REP,state_senate,8,28262.0
+2026-general,United States Senator,DEM,state_senate,9,41942.0
+2026-general,United States Senator,OTH,state_senate,9,3823.0
+2026-general,United States Senator,REP,state_senate,9,46060.0
+2026-general,United States Senator,DEM,state_senate,10,38166.0
+2026-general,United States Senator,OTH,state_senate,10,3668.0
+2026-general,United States Senator,REP,state_senate,10,34483.0
+2026-general,United States Senator,DEM,state_senate,11,29308.0
+2026-general,United States Senator,OTH,state_senate,11,2438.0
+2026-general,United States Senator,REP,state_senate,11,16685.0
+2026-general,United States Senator,DEM,state_senate,12,37325.0
+2026-general,United States Senator,OTH,state_senate,12,2908.0
+2026-general,United States Senator,REP,state_senate,12,24069.0
+2026-general,United States Senator,DEM,state_senate,13,28768.0
+2026-general,United States Senator,OTH,state_senate,13,2745.0
+2026-general,United States Senator,REP,state_senate,13,21048.0
+2026-general,United States Senator,DEM,state_senate,14,59124.0
+2026-general,United States Senator,OTH,state_senate,14,3520.0
+2026-general,United States Senator,REP,state_senate,14,15476.0
+2026-general,United States Senator,DEM,state_senate,15,52694.0
+2026-general,United States Senator,OTH,state_senate,15,4358.0
+2026-general,United States Senator,REP,state_senate,15,34608.0
+2026-general,United States Senator,DEM,state_senate,16,55141.0
+2026-general,United States Senator,OTH,state_senate,16,4892.0
+2026-general,United States Senator,REP,state_senate,16,32558.0
+2026-general,United States Senator,DEM,state_senate,17,66072.0
+2026-general,United States Senator,OTH,state_senate,17,4238.0
+2026-general,United States Senator,REP,state_senate,17,19724.0
+2026-general,United States Senator,DEM,state_senate,18,70099.0
+2026-general,United States Senator,OTH,state_senate,18,3019.0
+2026-general,United States Senator,REP,state_senate,18,8832.0
+2026-general,United States Senator,DEM,state_senate,19,56343.0
+2026-general,United States Senator,OTH,state_senate,19,4550.0
+2026-general,United States Senator,REP,state_senate,19,27084.0
+2026-general,United States Senator,DEM,state_senate,20,58394.0
+2026-general,United States Senator,OTH,state_senate,20,4922.0
+2026-general,United States Senator,REP,state_senate,20,31349.0
+2026-general,United States Senator,DEM,state_senate,21,37814.0
+2026-general,United States Senator,OTH,state_senate,21,3101.0
+2026-general,United States Senator,REP,state_senate,21,19374.0
+2026-general,United States Senator,DEM,state_senate,22,53556.0
+2026-general,United States Senator,OTH,state_senate,22,3913.0
+2026-general,United States Senator,REP,state_senate,22,17442.0
+2026-general,United States Senator,DEM,state_senate,23,45776.0
+2026-general,United States Senator,OTH,state_senate,23,4844.0
+2026-general,United States Senator,REP,state_senate,23,44949.0
+2026-general,United States Senator,DEM,state_senate,24,41044.0
+2026-general,United States Senator,OTH,state_senate,24,3376.0
+2026-general,United States Senator,REP,state_senate,24,22376.0
+2026-general,United States Senator,DEM,state_senate,25,53683.0
+2026-general,United States Senator,OTH,state_senate,25,3885.0
+2026-general,United States Senator,REP,state_senate,25,22859.0
+2026-general,United States Senator,DEM,state_senate,26,46902.0
+2026-general,United States Senator,OTH,state_senate,26,3203.0
+2026-general,United States Senator,REP,state_senate,26,17568.0
+2026-general,United States Senator,DEM,state_senate,27,48321.0
+2026-general,United States Senator,OTH,state_senate,27,3711.0
+2026-general,United States Senator,REP,state_senate,27,26032.0
+2026-general,United States Senator,DEM,state_senate,28,35635.0
+2026-general,United States Senator,OTH,state_senate,28,2266.0
+2026-general,United States Senator,REP,state_senate,28,10891.0
+2026-general,United States Senator,DEM,state_senate,29,38524.0
+2026-general,United States Senator,OTH,state_senate,29,2714.0
+2026-general,United States Senator,REP,state_senate,29,13090.0
+2026-general,United States Senator,DEM,state_senate,30,53963.0
+2026-general,United States Senator,OTH,state_senate,30,4116.0
+2026-general,United States Senator,REP,state_senate,30,40894.0
+2026-general,United States Senator,DEM,state_senate,31,71493.0
+2026-general,United States Senator,OTH,state_senate,31,3114.0
+2026-general,United States Senator,REP,state_senate,31,9568.0
+2026-general,United States Senator,DEM,state_senate,32,50524.0
+2026-general,United States Senator,OTH,state_senate,32,2692.0
+2026-general,United States Senator,REP,state_senate,32,10616.0
+2026-general,United States Senator,DEM,state_senate,33,55990.0
+2026-general,United States Senator,OTH,state_senate,33,2092.0
+2026-general,United States Senator,REP,state_senate,33,5953.0
+2026-general,United States Senator,DEM,state_senate,34,59703.0
+2026-general,United States Senator,OTH,state_senate,34,2725.0
+2026-general,United States Senator,REP,state_senate,34,7199.0
+2026-general,United States Senator,DEM,state_senate,35,26804.0
+2026-general,United States Senator,OTH,state_senate,35,3797.0
+2026-general,United States Senator,REP,state_senate,35,54786.0

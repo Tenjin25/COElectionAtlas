@@ -1,0 +1,114 @@
+{
+  "year": 2026,
+  "scope": "congressional",
+  "contest_type": "governor",
+  "meta": {
+    "source": "Colorado Political Data 2026 precinct and district exports, from Colorado Secretary of State Clarity ENR #127407",
+    "source_url": "https://coloradopoliticaldata.com/data/",
+    "district_source_url": "https://coloradopoliticaldata.com/data/district_results.csv",
+    "precinct_source_url": "https://coloradopoliticaldata.com/data/results_precinct.csv.gz",
+    "source_retrieved": "2026-11-25",
+    "coverage": "64 counties; only votes reported in precincts are assigned to districts",
+    "countywide_unassigned_votes": 4075
+  },
+  "general": {
+    "results": {
+      "1": {
+        "dem_votes": 260102,
+        "rep_votes": 36289,
+        "other_votes": 12181,
+        "total_votes": 308572,
+        "dem_candidate": "Phil Weiser",
+        "rep_candidate": "Victor Marx",
+        "margin": -223813,
+        "margin_pct": -72.5318564224881,
+        "winner": "DEM",
+        "color": "#08306b"
+      },
+      "2": {
+        "dem_votes": 277675,
+        "rep_votes": 79487,
+        "other_votes": 17693,
+        "total_votes": 374855,
+        "dem_candidate": "Phil Weiser",
+        "rep_candidate": "Victor Marx",
+        "margin": -198188,
+        "margin_pct": -52.870576622960876,
+        "winner": "DEM",
+        "color": "#08306b"
+      },
+      "3": {
+        "dem_votes": 166656,
+        "rep_votes": 152739,
+        "other_votes": 16271,
+        "total_votes": 335666,
+        "dem_candidate": "Phil Weiser",
+        "rep_candidate": "Victor Marx",
+        "margin": -13917,
+        "margin_pct": -4.1460856923251095,
+        "winner": "DEM",
+        "color": "#c6dbef"
+      },
+      "4": {
+        "dem_votes": 175564,
+        "rep_votes": 181261,
+        "other_votes": 26866,
+        "total_votes": 383691,
+        "dem_candidate": "Phil Weiser",
+        "rep_candidate": "Victor Marx",
+        "margin": 5697,
+        "margin_pct": 1.484788540778908,
+        "winner": "REP",
+        "color": "#fcae91"
+      },
+      "5": {
+        "dem_votes": 155135,
+        "rep_votes": 135485,
+        "other_votes": 20042,
+        "total_votes": 310662,
+        "dem_candidate": "Phil Weiser",
+        "rep_candidate": "Victor Marx",
+        "margin": -19650,
+        "margin_pct": -6.325202309905944,
+        "winner": "DEM",
+        "color": "#9ecae1"
+      },
+      "6": {
+        "dem_votes": 198583,
+        "rep_votes": 81221,
+        "other_votes": 17681,
+        "total_votes": 297485,
+        "dem_candidate": "Phil Weiser",
+        "rep_candidate": "Victor Marx",
+        "margin": -117362,
+        "margin_pct": -39.4514009109703,
+        "winner": "DEM",
+        "color": "#08519c"
+      },
+      "7": {
+        "dem_votes": 236218,
+        "rep_votes": 119444,
+        "other_votes": 22702,
+        "total_votes": 378364,
+        "dem_candidate": "Phil Weiser",
+        "rep_candidate": "Victor Marx",
+        "margin": -116774,
+        "margin_pct": -30.86287278916599,
+        "winner": "DEM",
+        "color": "#08519c"
+      },
+      "8": {
+        "dem_votes": 166298,
+        "rep_votes": 103806,
+        "other_votes": 17953,
+        "total_votes": 288057,
+        "dem_candidate": "Phil Weiser",
+        "rep_candidate": "Victor Marx",
+        "margin": -62492,
+        "margin_pct": -21.69431744411696,
+        "winner": "DEM",
+        "color": "#3182bd"
+      }
+    }
+  }
+}
